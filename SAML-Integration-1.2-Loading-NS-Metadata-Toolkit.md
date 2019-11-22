@@ -15,7 +15,7 @@ Run the following command:
 
 Load the NS Metadata Toolkit
 4. Open a web browser
-6. Navigate to the following URL: 
+5. Navigate to the following URL: 
 
 http://localhost:8080/
 
