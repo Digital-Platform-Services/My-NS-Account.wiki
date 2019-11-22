@@ -5,14 +5,15 @@ The Toolkit is a Java-based application that runs in your web browser; allowing 
 1. Ensure the Java Runtime Environment (JRE) is installed on your computer
 https://java.com/en/download/help/update_runtime_settings.xml
 2. Once you confirm the JRE is installed, start the NS Metadata Toolkit
-a. Open a command prompt or terminal window
-b. Run the following command:
+3. Open a command prompt or terminal window
+
+Run the following command:
 
 ```java -jar <path to the NS Metadata Toolkit>\NS_Metadata_Toolkit.jar```
 
-3. Next, load the NS Metadata Toolkit
-a. Open a web browser
-b. Navigate to the following URL: 
+Load the NS Metadata Toolkit
+6. Open a web browser
+7. Navigate to the following URL: 
 
 http://localhost:8080/
 
