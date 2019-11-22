@@ -14,6 +14,7 @@ Run the following command:
 ```java -jar <path to the NS Metadata Toolkit>\NS_Metadata_Toolkit.jar```
 
 Load the NS Metadata Toolkit
+
 4. Open a web browser
 5. Navigate to the following URL: 
 
