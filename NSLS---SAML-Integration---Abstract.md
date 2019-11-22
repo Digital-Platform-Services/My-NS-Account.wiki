@@ -1,0 +1,1 @@
+In order to connect to the Nova Scotia Login System (NSLS) there are several cryptographic elements that need to be created in order to ensure secure communication between the Identity Provider (IdP) and your application (also known as a relying party (RP)). 
