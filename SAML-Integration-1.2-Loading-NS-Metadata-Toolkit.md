@@ -8,7 +8,9 @@ https://java.com/en/download/help/update_runtime_settings.xml
 a. Open a command prompt or terminal window
 b. Run the following command:
 
-`java -jar <path to the NS Metadata Toolkit>\NS_Metadata_Toolkit.jar`
+`
+java -jar <path to the NS Metadata Toolkit>\NS_Metadata_Toolkit.jar
+`
 
 3. Next, load the NS Metadata Toolkit
 a. Open a web browser
