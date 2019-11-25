@@ -30,7 +30,7 @@ Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML messag
 ## Important
 Please save these files to a safe location. **It is important to store both private keys securely** (by using a password _**and**_ storing them in a safe location).
 
-_**Only**_ the CSR files will need to be sent to the Digital Platform Services team who will use them to produce signed certificates for you. Contact: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
+_**Only**_ the CSR files must be sent to the Digital Platform Services team, who will use them to produce signed certificates for you. Contact: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
 
 
 
