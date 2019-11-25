@@ -1,9 +1,55 @@
 ## Note
-If you've already created a JKS for use with your application, creating a PKCS12 keystore file is not required (optional).
+If you've already created a JKS keystore for use with your application, creating a PKCS12 keystore file is not required (optional).
 
 ## About PKCS12
 This implementation of a keystore was developed by RSA Security LLC to support their RSA public key cryptosystem from which most of our public key infrastructure is based. It is used by many cryptographic implementations for storing keys and certificates, comes with the file extension of .P12 or .PFX and is used in ASP.Net, PHP.
 
-## Creating a PKCS12 keystore
+## Before you start
+The creation of a PKCS12 keystore requires a tool such as OpenSSL. 
+For Windows you can download these binaries here:
+https://wiki.openssl.org/index.php/Binaries
 
+## Creating a PKCS12 keystore
+1. Open a command prompt or terminal window
+2. Run the following command for the **signing key** and repeat for the **signing certificate**:
+
+` 
+openssl pkcs12 -export -CSP “Microsoft Enhanced RSA and AES Cryptographic Provider”
+-out XXX-pppp.pfx -inkey XXX-pppp.key -in xxx-pppp.pem
+ ` 
+
+Where: 
+XXX = Application Name
+pppp = Purpose i.e. Sign for signing or Enc for Encryption
+
+4.	Repeat Step 2 for the encryption key and encryption certificate
+This should result in a separate file for the signing And encryption keys/certificates. 
+If you require: 
+a)	Both signing and encryption key/certificates in the same keystore
+
+This is not typically done using OpenSSL and is presently not widely supported. Consider generating a private key / CSR with the dual purpose of signing and encryption in Section 1c and then use that key/certificate pair in a single PKCS12 container.
+
+b)	An alias for your key/certificate pair: 
+	
+Add the argument below to the command in Step 3 where “alias” is your desired alias
+
+-name “alias”
+
+c)	Conversion of a .cer file to a .pem file: 
+
+Run the following command: 
+
+openssl x509 -in certificate.cer -inform DER -out certificate.pem
+
+d)	Joining multiple certificates into one certificate chain file
+
+Using Windows Powershell, run the following command
+
+cat root_ca.pem sub_ca.pem >> certchain.pem
+
+e)	The trust chain added to your PKCS12 file: 
+
+Run the following command to add the certificate chain to your keystore:
+
+openssl pkcs12 -export -in certchain.pem -out mykeystore.pfx
 
