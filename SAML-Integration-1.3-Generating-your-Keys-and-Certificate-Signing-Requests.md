@@ -20,13 +20,13 @@ https://en.wikipedia.org/wiki/Public-key_cryptography
 https://en.wikipedia.org/wiki/Public_key_infrastructure
 
 
-About Private Keys
+## About Private Keys
 The private key is a hexadecimal number that must be closely guarded. 
 The private key is used initially to generate a Certificate Signing Request (CSR), and later to secure and verify connections using the certificates created per that request. 
 The private key is used to create a digital signature. 
 
-About Public Keys
+## About Public Keys
 A public key is created at the same time as the private key and can be openly distributed without compromising security.
 
-About Public Certificates
+## About Public Certificates
 A public certificate is an electronic document used to prove the ownership of a public key.
