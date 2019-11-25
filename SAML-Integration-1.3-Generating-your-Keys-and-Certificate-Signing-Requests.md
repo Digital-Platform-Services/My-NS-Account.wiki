@@ -13,7 +13,7 @@ You should get a screen (below) noting that the Keys and CSRs were successfully 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-02.png?raw=true)
 
 Next, open File Explorer (My Computer) and navigate to the folder noted on the screen. The folder should be:  
-> **C:\Users\<Username>\2K-Toolkit\**
+**> C:\Users\<Username>\2K-Toolkit\**
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-03](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-03.png?raw=true)
 
