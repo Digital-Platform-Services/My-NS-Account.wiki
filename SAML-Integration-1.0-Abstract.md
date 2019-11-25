@@ -1,3 +1,6 @@
 In order to connect your application to the Nova Scotia Login System (NSLS) there are several cryptographic elements that need to be created in order to ensure secure communication between the Identity Provider (IdP) and your application (also known as a relying party (RP)).
 
 Securing communication between the Nova Scotia Login Service (IdP) and your application (RP) involves both digital encryption and signing. Encryption is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. Signing ensures that the messages sent came from people or systems that we trust.
+
+## SAML 
+Security Assertion Markup Language (SAML, pronounced SAM-el) is an open standard for exchanging authentication and authorization data between parties, in particular, between an identity provider (IdP) and a service provider (SP). SAML is an XML-based markup language for security assertions (statements that service providers use to make access-control decisions).
