@@ -22,13 +22,15 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
     * In the **Key** password row, enter the **Encryption Key** password
     * In the **Certificate** row, click **Browse** and select the Encryption Certificate (*sign.pem)
 
-5. In the Container details section
-    * Leave the Container Type as Java KeyStore
-    * In the Container containing key and certificate pairs for both Signing and Encryption
-        * Enter a password for the container in Container Password section
-        * Re-enter the same password in the Confirm Password section
+5. In the **Container details** section
+    * Leave the **Container Type** as **Java KeyStore**
+    * In **the Container containing key and certificate pairs for both Signing and Encryption**
+        * Enter a password for the container in **Container Password** section
+        * Re-enter the same password in the **Confirm Password** section
 
-6. Once the form is completed as per below, click Create.
+6. Once the form is completed as per below, click **Create**.
+
+![SAML Integration 1.5 Keystores-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-02.png?raw=true)
 
 You should get a screen (below) noting that the Keys and CSRs were successfully generated and saved to your computer 
 
