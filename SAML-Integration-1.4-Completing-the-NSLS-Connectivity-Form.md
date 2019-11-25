@@ -39,11 +39,11 @@ i.	The DPS will return to you 2 Certificates, one for signing and one for encryp
 Securing communication between the Nova Scotia Login Service (IdP) and your application (RP) involves both digital signing and encryption. Encryption is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. Signing ensures that the messages are sent from people or systems that we trust.
 
 ## Private Keys
-First, you will need to generate **2 private keys**.  
+First, you will need to generate **2 private keys**.
 See page: 
 
 ## Public Certificates
-Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need to generate certificate signing requests (CSRs) and complete the Certificate Signing Request Form. Once
+Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need to generate certificate signing requests (CSRs) and complete the Certificate Signing Request Form.
 See page:
 
 Contact: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
