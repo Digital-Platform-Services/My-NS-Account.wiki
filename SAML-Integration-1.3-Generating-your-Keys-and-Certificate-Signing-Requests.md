@@ -34,4 +34,4 @@ Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML messag
 CSR files must be sent to the Digital Platform Services team, who will use them to produce signed certificates for you. 
 
 ## Next Steps
-[Completing the NSLS Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Integration-1.4-Completing-the-NSLS-Connectivity-Form)
+Complete the NSLS Connectivity Form and sent it, along with both CSR files, to the Digital Platforms Team for processing.
