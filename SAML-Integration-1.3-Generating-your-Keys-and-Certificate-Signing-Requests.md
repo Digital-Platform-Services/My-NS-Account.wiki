@@ -19,7 +19,7 @@ Next, open File Explorer (My Computer) and navigate to the folder noted on the s
 
 Inside the folder, you should see 4 files: 
 
-Key Type | File Name Format | Usage
+File Type | File Name Format | Usage
 --- | --- | ---
 Signing	Private Key | _AppName_-_UniqueID_-_sign.key_ | Digitally sign a SAML message
 Signing CSR | _AppName_-_UniqueID_-_sign.csr_ | Request a certificate for signing
