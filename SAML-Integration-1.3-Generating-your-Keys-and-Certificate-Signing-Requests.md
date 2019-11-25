@@ -21,12 +21,12 @@ Next, open File Explorer (My Computer) and navigate to the folder noted on the s
 
 Inside the folder, you should now have 4 files: 
 
-X | File Type | File Name Format | Usage
---- | --- | --- | ---
-1 | Signing CSR | _AppName_-_UniqueID_-sign.csr | Request a certificate for signing
-2 | Signing	Private Key | _AppName_-_UniqueID_-sign.key | Digitally sign a SAML message
-3 | Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encrypting
-4 | Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
+File Type | File Name Format | Usage
+--- | --- | ---
+Signing CSR | _AppName_-_UniqueID_-sign.csr | Request a certificate for signing
+Signing	Private Key | _AppName_-_UniqueID_-sign.key | Digitally sign a SAML message
+Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encrypting
+Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
 
 ## Important
 **It is important to keep both private keys safe** - move the .key files to a secure location **_and_** encrypt them with a password.
