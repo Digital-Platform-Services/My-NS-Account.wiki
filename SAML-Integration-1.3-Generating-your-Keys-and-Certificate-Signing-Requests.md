@@ -26,6 +26,8 @@ Signing	Private Key | _AppName_-_UniqueID_-sign.key | Digitally sign a SAML mess
 Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encrypting
 Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
 
+## Important
+Please copy these files to a safe location
 
 
 
