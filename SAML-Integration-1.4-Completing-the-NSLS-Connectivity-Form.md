@@ -4,25 +4,8 @@ Securing communication between the Nova Scotia Login Service (IdP) and your appl
 ## Private Keys
 First, you will need to generate **2 private keys**.  
 
-INSTRUCTIONS FOR HOW TO GENERATE AND SECURE PRIVATE KEYS
-
-1. Select the Generate Keys and CSRs tab
-2. Enter the Common Name of your application. This should be the name of your application, for example, _NS_Online_ or _NSOnlineDev_ or _Nova Scotia Online_
-3. In the Signing Key section, enter a strong password for your Key Password and re-enter it in the following Confirm Password field
-4. In the Encryption Key section, enter a strong password for your Key Password and re-enter it in the following Confirm Password field
-5. Once the form is completed as per below, click Generate
-
-IMG
-
-You should get a screen (below) noting that the Keys and CSRs were successfully generated and saved to your computer. It is important to keep these 2 private keys _secure_ (using a password and storing them in a secure location).
-
-
-
-
 ## Public Certificates
 Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need certificate signing requests (CSRs). 
-
-INSTRUCTIONS FOR HOW TO GENERATE PUBLIC SIGNATURES.
 
 These CSRs will need to be sent to the Digital Platform Services team who will use them to produce signed certificates for you. 
 
