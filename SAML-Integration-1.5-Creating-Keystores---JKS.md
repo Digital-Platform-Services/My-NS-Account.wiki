@@ -13,14 +13,14 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
 ![SAML Integration 1.5 Keystores-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-01.png?raw=true)
 
 3. Signing Key and Certificate section
- * In the Key row, click Browse and select the Signing Key (*-sign.key) file 
- * In the Key password row, enter the Signing Key password 
- * In the Certificate row, click Browse and select the Signing Certificate (*sign.pem) 
+   * In the Key row, click Browse and select the Signing Key (*-sign.key) file 
+   * In the Key password row, enter the Signing Key password 
+   * In the Certificate row, click Browse and select the Signing Certificate (*sign.pem) 
 
 4. In the Encryption Key and Certificate section
-  * In the Key row, click Browse and select the Encryption Key (*-enc.key)
-  * In the Key password row, enter the Encryption Key password
-  * In the Certificate row, click Browse and select the Encryption Certificate (*sign.pem)
+    * In the Key row, click Browse and select the Encryption Key (*-enc.key)
+    * In the Key password row, enter the Encryption Key password
+    * In the Certificate row, click Browse and select the Encryption Certificate (*sign.pem)
 
 5.	In the Container details section
 a.	Leave the Container Type as Java KeyStore
