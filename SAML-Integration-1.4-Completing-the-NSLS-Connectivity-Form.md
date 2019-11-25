@@ -40,11 +40,11 @@ Securing communication between the Nova Scotia Login Service (IdP) and your appl
 
 ## Private Keys
 First, you will need to generate **2 private keys**.  
+See page: 
 
 ## Public Certificates
-Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need certificate signing requests (CSRs). 
-
-These CSRs will need to be sent to the Digital Platform Services team who will use them to produce signed certificates for you. 
+Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need to generate certificate signing requests (CSRs) and complete the Certificate Signing Request Form. Once
+See page:
 
 Contact: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
 
