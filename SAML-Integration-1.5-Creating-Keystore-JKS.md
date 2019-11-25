@@ -51,3 +51,8 @@ Inside the folder, you should see a new JKS file.
 File Type | File Name Format | Usage
 --- | --- | ---
 Java KeyStore | _AppName_-_UniqueID_-Combined-mykeystore.jks | Contains Signing and Encryption Private Keys and Certificates
+
+## Important
+**It is important to keep your keystore file in a secure location**.
+
+## Next Steps
