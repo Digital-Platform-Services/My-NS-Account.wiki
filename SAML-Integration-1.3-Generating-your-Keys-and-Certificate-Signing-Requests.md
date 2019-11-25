@@ -28,7 +28,7 @@ Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encryp
 Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
 
 ## Important
-Please save these files to a safe location. **It is important to store both private keys securely** (by using a password _**and**_ storing them in a safe location).
+Please save these files to a safe location. **It is important to keep both private keys safe** (by using a password _**and**_ storing them in a secure location).
 
 _**Only**_ the CSR files must be sent to the Digital Platform Services team, who will use them to produce signed certificates for you. 
 
