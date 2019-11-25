@@ -1,7 +1,5 @@
 With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and certificate signing requests (CSRs). The Toolkit will generate 2 private keys and the 2 CSRs for you.
 
-INSTRUCTIONS FOR HOW TO GENERATE AND SECURE PRIVATE KEYS
-
 1. Select the **Generate Keys and CSRs** tab
 2. Enter the **Common Name** of your application. This should be the name of your application, for example, _NS_Online_ or _NSOnlineDev_ or _Nova Scotia Online_
 3. In the **Signing Key** section, enter a strong password for your **Key Password** and re-enter it in the following **Confirm Password** field
@@ -13,3 +11,25 @@ INSTRUCTIONS FOR HOW TO GENERATE AND SECURE PRIVATE KEYS
 You should get a screen (below) noting that the Keys and CSRs were successfully generated and saved to your computer.
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-02.png?raw=true)
+
+Next, open File Explorer (My Computer) and navigate to the folder noted on the screen. The folder should be: 
+
+> C:\Users\<Username>\2K-Toolkit\
+
+![SAML Integration 1.3 Loading NS Metadata Toolkit-03](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-03.png?raw=true)
+
+Inside the folder, you should see 4 files: 
+
+Key Type | File Name Format | Usage
+--- | --- | ---
+Signing	Private Key | <AppName>-<UniqueID>-sign.key | Digitally sign a SAML message
+Signing CSR | <AppName>-<UniqueID>-sign.csr | Request a certificate for signing
+Encryption Private Key | <AppName>-<UniqueID>-enc.key | Decrypting a SAML message
+Encryption CSR | <AppName>-<UniqueID>-sign.csr | Request a certificate for encrypting
+
+
+
+
+
+
+
