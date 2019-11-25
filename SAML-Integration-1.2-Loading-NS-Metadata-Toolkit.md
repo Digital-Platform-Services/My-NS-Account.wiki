@@ -13,5 +13,7 @@ The Toolkit is a Java-based application that runs in your web browser; allowing 
 4. Next, load the NS Metadata Toolkit by opening a web browser and navigating to URL: http://localhost:8080/
 
 6. You should see the following webpage load: 
+
+![NS Metadata Toolkit Launch](SAML Integration Images/SAML Integration 1.2 Loading NS Metadata Toolkit-01.png)
  
 
