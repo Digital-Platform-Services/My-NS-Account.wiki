@@ -22,11 +22,8 @@ Inside the folder, you should see 4 files:
 Key Type | File Name Format | Usage
 --- | --- | ---
 Signing	Private Key | _AppName_-_UniqueID_-_sign.key_ | Digitally sign a SAML message
-
 Signing CSR | _AppName_-_UniqueID_-_sign.csr_ | Request a certificate for signing
-
 Encryption Private Key | _AppName_-_UniqueID_-_enc.key_ | Decrypting a SAML message
-
 Encryption CSR | _AppName_-_UniqueID_-_sign.csr_ | Request a certificate for encrypting
 
 
