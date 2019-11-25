@@ -33,4 +33,5 @@ Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML messag
 
 _**Only**_ the CSR files must be sent to the Digital Platform Services team, who will use the CSR files and a Certificate Signing Request form to produce signed certificates for you. 
 
-## Next
+## Next Steps
+Completing the NSLS Connectivity Form
