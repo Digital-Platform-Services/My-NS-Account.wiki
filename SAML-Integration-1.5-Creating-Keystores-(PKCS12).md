@@ -13,17 +13,15 @@ https://wiki.openssl.org/index.php/Binaries
 1. Open a command prompt or terminal window
 2. Run the following command for the **signing key** and repeat for the **signing certificate**:
 
-` 
-openssl pkcs12 -export -CSP “Microsoft Enhanced RSA and AES Cryptographic Provider”
--out XXX-pppp.pfx -inkey XXX-pppp.key -in xxx-pppp.pem
- ` 
+`openssl pkcs12 -export -CSP “Microsoft Enhanced RSA and AES Cryptographic Provider”`
+`-out XXX-pppp.pfx -inkey XXX-pppp.key -in xxx-pppp.pem`
 
 Where: 
 XXX = Application Name
 pppp = Purpose i.e. Sign for signing or Enc for Encryption
 
-4.	Repeat Step 2 for the encryption key and encryption certificate
-This should result in a separate file for the signing And encryption keys/certificates. 
+3. Repeat Step 2 for the encryption key and encryption certificate. This should result in a separate file for the signing And encryption keys/certificates.
+
 If you require: 
 a)	Both signing and encryption key/certificates in the same keystore
 
