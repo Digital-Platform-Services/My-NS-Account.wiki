@@ -1,7 +1,3 @@
-SAML Integration 1.3 Generating your Keys and Certificate Signing Requests
-
-With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and certificate signing requests (CSRs). The Toolkit will generate 2 private keys and the 2 CSRs for you.
-
 ## Generate Private Keys and Certificate Signing Requests (CSRs)
 Securing communication between the Nova Scotia Login Service (IdP) and your application (RP) involves both digital signing and encryption. Encryption is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. Signing ensures that the messages are sent from people or systems that we trust.
 
