@@ -1,4 +1,4 @@
-Open NS Connectivity Form.xlsm in Excel.
+Open [Nova Scotia RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Nova%20Scotia%20RFC%20Forms.xlsm) in Excel.
  
 You may encounter the following message (to continue, click **Enable Editing**).
 
