@@ -44,6 +44,8 @@ The folder should be:
 
 ![SAML Integration 1.5 Keystores-04](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-04.png?raw=true)
 
+## Generated Keystore
+
 Inside the folder, you should see a new JKS file.
 
 File Type | File Name Format | Usage
