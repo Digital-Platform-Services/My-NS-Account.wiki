@@ -30,6 +30,6 @@ Send the Signing CSR, Encryption CSR and the completed NS Connectivity Form to D
 
 The timeframe for turnaround on generating the Certificates are as follows: 
 
-[Insert Timeframes Here]
+[**Insert Timeframes Here**]
 
 The Digital Platform Services team will return to you 2 Certificates, one for signing and one for encryption. 
