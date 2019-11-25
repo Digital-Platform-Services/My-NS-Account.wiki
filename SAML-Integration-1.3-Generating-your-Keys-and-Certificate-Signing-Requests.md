@@ -19,7 +19,7 @@ Next, open File Explorer (My Computer) and navigate to the folder noted on the s
 
 ## Generated Files
 
-Inside the folder, you should see 4 files: 
+Inside the folder, you should now have 4 files: 
 
 File Type | File Name Format | Usage
 --- | --- | ---
