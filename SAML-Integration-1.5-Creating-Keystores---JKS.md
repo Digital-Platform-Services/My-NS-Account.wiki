@@ -32,12 +32,14 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
 
 ![SAML Integration 1.5 Keystores-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-02.png?raw=true)
 
-You should get a screen (below) noting that the Keys and CSRs were successfully generated and saved to your computer 
+You should get a screen (below) noting that the Keys and CSRs were successfully generated and saved to your computer. 
 
-7. Open File Explorer (My Computer) and navigate to the folder noted 
+7. Open **File Explorer** (**My Computer**) and navigate to the folder noted 
 
 The folder should be: 
 
 > C:\Users\<Username>\2K-Toolkit\
+
+![SAML Integration 1.5 Keystores-03](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-03.png?raw=true)
 
 Inside the folder, you should see a new JKS file
