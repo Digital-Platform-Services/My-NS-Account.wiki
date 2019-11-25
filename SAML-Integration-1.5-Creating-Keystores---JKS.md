@@ -8,7 +8,9 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
 
 1. Open the NS Metadata Toolkit (localhost:8080 see section 1) 
 
-2. Select the Create JKS or P12 File section, you should see the page below AppName><UniqueID>sign.pem
+2. Select the Create JKS or P12 File section, you should see the page below [AppName][UniqueID]-sign.pem
+
+![SAML Integration 1.5 Keystores-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-01.png?raw=true)
 
 3. In the Signing Key and Certificate section
 
