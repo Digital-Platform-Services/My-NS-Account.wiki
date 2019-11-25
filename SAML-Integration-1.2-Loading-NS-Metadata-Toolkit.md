@@ -14,6 +14,6 @@ The Toolkit is a Java-based application that runs in your web browser; allowing 
 
 6. You should see the following webpage load: 
 
-![NS Metadata Toolkit Launch](SAML Integration Images/SAML Integration 1.2 Loading NS Metadata Toolkit-01.png)
+
  
 
