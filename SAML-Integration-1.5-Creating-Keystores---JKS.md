@@ -14,8 +14,7 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
 
 3. Signing Key and Certificate section
 ..* In the Key row, click Browse and select the Signing Key (*-sign.key) file.
-..* In the Key password row, enter the Signing Key password.
-..* In the Certificate row, click Browse and select the Signing Certificate (*sign.pem).
+
 
 4.	In the Encryption Key and Certificate section
 a.	In the Key row, click Browse and select the Encryption Key (*-enc.key) from Section 1a
