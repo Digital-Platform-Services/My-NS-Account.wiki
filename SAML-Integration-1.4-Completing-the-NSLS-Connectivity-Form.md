@@ -9,6 +9,17 @@ Next, you will need to acquire **2 public certificates**. In order to acquire th
 
 These CSRs will need to be sent to the Digital Platform Services team who will use them to produce signed certificates for you. 
 
+Contact: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
+
+
+***
+
+
+
+
+
+
+
 ## About Private and Public Keys
 The private key is a hexadecimal number that must be closely guarded. 
 The private key is used initially to generate a Certificate Signing Request (CSR), and later to secure and verify connections using the certificates created per that request. 
