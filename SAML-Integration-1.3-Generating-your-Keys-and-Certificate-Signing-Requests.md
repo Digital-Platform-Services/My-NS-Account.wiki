@@ -21,7 +21,7 @@ Next, open File Explorer (My Computer) and navigate to the folder noted on the s
 
 Inside the folder, you should now have 4 files: 
 
-X | File Type | File Name Format | Usage
+     | File Type | File Name Format | Usage
 --- | --- | --- | ---
 1 | Signing CSR | _AppName_-_UniqueID_-sign.csr | Request a certificate for signing
 2 | Signing	Private Key | _AppName_-_UniqueID_-sign.key | Digitally sign a SAML message
