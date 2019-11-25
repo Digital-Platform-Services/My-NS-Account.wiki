@@ -8,9 +8,11 @@ Next, where this Excel workbook contains macros, you will need to click **Enable
  
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-05](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-05.png?raw=true)
 
-From the Select Form Type drop-down, select **Certificate Signing Request Form (CSR)**.
+From the **Select Form Type** drop-down, select **Certificate Signing Request Form (CSR)**.
 
-Next, select **Test** environment, then add the name of your application.
+From the **Select Environment** drop-down, select **TEST** 
+
+Next, add the name of your application to the **Application Name** field.
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-06](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-06.png?raw=true)
 
