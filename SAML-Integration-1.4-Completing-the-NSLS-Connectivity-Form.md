@@ -16,8 +16,8 @@ Next, add the name of your application to the **Application Name** field.
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-06](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-06.png?raw=true)
 
-Once completed, click Create Form to generate the form. This should bring you to the CSR Workbook in a worksheet named **CSR-[Env]-[AppName]**
-Complete this form with your application and contact information.
+Once completed, click **Create Form** to generate the form. This should bring you to the CSR Workbook in a worksheet named **CSR-[Env]-[AppName]** Complete this form with your application and contact information.
+
 The Certificate Type will be **One Signing and One Encryption Certificate** unless you have a specific need otherwise. 
  
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-07](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-07.png?raw=true)
