@@ -24,8 +24,6 @@ The Certificate Type will be **One Signing and One Encryption Certificate** unle
 
 **Save** and **close** the Workbook.
 
-## Next steps
-
 Send the Signing CSR, Encryption CSR and the completed NS Connectivity Form to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
 
 The timeframe for turnaround on generating the Certificates are as follows: 
@@ -33,3 +31,12 @@ The timeframe for turnaround on generating the Certificates are as follows:
 [**Insert Timeframes Here**]
 
 The Digital Platform Services team will return to you 2 Certificates, one for signing and one for encryption. 
+
+Certificate Type | File Name Format
+--- | ---
+Signing Certificate | AppName-UniqueID-sign.pem
+Encryption Certificate | AppName-UniqueID-enc.pem
+
+## Next steps
+
+Creating KeyStores
