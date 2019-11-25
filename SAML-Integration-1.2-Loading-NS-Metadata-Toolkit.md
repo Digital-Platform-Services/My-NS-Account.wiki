@@ -4,7 +4,7 @@ The Toolkit is a Java-based application that runs in your web browser; allowing 
 
 1. Ensure the Java Runtime Environment (JRE) is installed on your computer:
 
-https://java.com/en/download/help/update_runtime_settings.xml
+> https://java.com/en/download/help/update_runtime_settings.xml
 
 2. Once you confirm the JRE is installed, start the NS Metadata Toolkit
 
