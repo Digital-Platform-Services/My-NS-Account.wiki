@@ -7,6 +7,7 @@ Securing communication between the Nova Scotia Login Service (IdP) and your appl
 First, you will need to generate **2 private keys**.  It is important to keep these 2 private keys _secure_ (using a password and storing in a secure location).
 
 INSTRUCTIONS FOR HOW TO GENERATE AND SECURE THE PRIVATE KEYS
+
 The NS Metadata Toolkit will generate the 2 private keys and the 2 CSRs for you.
 
 ## Public Certificates
