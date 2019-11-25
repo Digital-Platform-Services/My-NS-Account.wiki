@@ -16,5 +16,5 @@ The Toolkit is a Java-based application that runs in your web browser; allowing 
 
 ![NS Metadata Toolkit Launch](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.2%20Loading%20NS%20Metadata%20Toolkit-01.png?raw=true)
 
-##Next Steps
+## Next Steps
 Once the Toolkit is loaded into a web browser, the next steps will show you how to generate private keys and a certificate signing request.
