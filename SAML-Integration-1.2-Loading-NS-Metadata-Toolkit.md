@@ -15,5 +15,3 @@ The Toolkit is a Java-based application that runs in your web browser; allowing 
 6. You should see the following webpage load: 
 
 ![NS Metadata Toolkit Launch](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.2%20Loading%20NS%20Metadata%20Toolkit-01.png?raw=true)
- 
-
