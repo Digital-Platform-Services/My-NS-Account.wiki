@@ -23,7 +23,7 @@ File Type | File Name Format | Usage
 --- | --- | ---
 Signing CSR | _AppName_-_UniqueID_-sign.csr | Request a certificate for signing
 Signing	Private Key | _AppName_-_UniqueID_-sign.key | Digitally sign a SAML message
-Encryption CSR | _AppName_-_UniqueID_-sign.csr | Request a certificate for encrypting
+Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encrypting
 Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
 
 
