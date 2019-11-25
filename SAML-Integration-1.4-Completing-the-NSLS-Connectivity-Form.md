@@ -34,8 +34,8 @@ The Digital Platform Services team will return to you 2 Certificates, one for si
 
 Certificate Type | File Name Format
 --- | ---
-Signing Certificate | _AppName_-_UniqueID_-sign.pem
-Encryption Certificate | _AppName_-_UniqueID_-enc.pem
+Signing Certificate | _AppNameUniqueID_-sign.pem
+Encryption Certificate | _AppNameUniqueID_-enc.pem
 
 ## Next steps
 
