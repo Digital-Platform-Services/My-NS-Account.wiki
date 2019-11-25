@@ -1,27 +1,18 @@
 With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and a certificate signing request.
 
 ## Generate Private Keys and Certificate Signing Requests (CSRs)
+Securing communication between the Nova Scotia Login Service (IdP) and your application (RP) involves both digital signing and encryption. Encryption is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. Signing ensures that the messages are sent from people or systems that we trust.
 
-To secure communication between your application and the Nova Scotia Login Service, 
-In order to sign and encrypt communications between the IdP and your RP
+First, you will need to generate **2 private keys**.  It is important to keep these 2 private keys **secure** both in a secure location but also with a password. 
 
-you will need to generate **2 private keys** and **2 public certificates**. 
-you will need 2 private keys and 2 public certificates. 
+INSTRUCTIONS FOR HOW TO GENERATE AND SECURE THE PRIVATE KEYS
+The NS Metadata Toolkit will generate the 2 private keys and the 2 CSRs for you.
 
-It is important to keep these 2 private keys **secure** both in a secure location but also with a password. 
+Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need certificate signing requests (CSRs). 
 
-In order to acquire the two certificates, you will need certificate signing requests (CSRs). 
-
-
-
-
-
-
-As part of the integration…
+INSTRUCTIONS FOR HOW TO GENERATE THE DIGITAL SIGNATURES.
 
 These CSRs will need to be sent to the Digital Platform Services team who will use them to produce signed certificates for you. 
-
-The NS Metadata Toolkit will generate the 2 private keys and the 2 CSRs for you.
 
 ## About Private Keys
 The private key is a hexadecimal number that must be closely guarded. 
