@@ -1,14 +1,25 @@
-With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and a certificate signing request.
+With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and certificate signing requests (CSRs). The Toolkit will generate 2 private keys and the 2 CSRs for you.
 
 ## Generate Private Keys and Certificate Signing Requests (CSRs)
 Securing communication between the Nova Scotia Login Service (IdP) and your application (RP) involves both digital signing and encryption. Encryption is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. Signing ensures that the messages are sent from people or systems that we trust.
 
 ## Private Keys
-First, you will need to generate **2 private keys**.  It is important to keep these 2 private keys _secure_ (using a password and storing in a secure location).
+First, you will need to generate **2 private keys**.  
 
 INSTRUCTIONS FOR HOW TO GENERATE AND SECURE PRIVATE KEYS
 
-The NS Metadata Toolkit will generate the 2 private keys and the 2 CSRs for you.
+1. Select the Generate Keys and CSRs tab
+2. Enter the Common Name of your application. This should be the name of your application, for example, _NS_Online_ or _NSOnlineDev_ or _Nova Scotia Online_
+3. In the Signing Key section, enter a strong password for your Key Password and re-enter it in the following Confirm Password field
+4. In the Encryption Key section, enter a strong password for your Key Password and re-enter it in the following Confirm Password field
+5. Once the form is completed as per below, click Generate
+
+IMG
+
+You should get a screen (below) noting that the Keys and CSRs were successfully generated and saved to your computer. It is important to keep these 2 private keys _secure_ (using a password and storing them in a secure location).
+
+
+
 
 ## Public Certificates
 Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need certificate signing requests (CSRs). 
