@@ -20,33 +20,33 @@ Where:
 XXX = Application Name
 pppp = Purpose i.e. Sign for signing or Enc for Encryption
 
-3. Repeat Step 2 for the encryption key and encryption certificate. This should result in a separate file for the signing And encryption keys/certificates.
+Repeat Step 2 for the encryption key and encryption certificate. This should result in a separate file for the signing And encryption keys/certificates.
 
 If you require:
  
-a) Both signing and encryption key/certificates in the same keystore
++ Both signing and encryption key/certificates in the same keystore
 
 This is not typically done using OpenSSL and is presently not widely supported. Consider generating a private key / CSR with the dual purpose of signing and encryption in Section 1c and then use that key/certificate pair in a single PKCS12 container.
 
-b) An alias for your key/certificate pair: 
++ An alias for your key/certificate pair: 
 	
 Add the argument below to the command in Step 2 where “alias” is your desired alias
 
 `-name “alias”`
 
-c) Conversion of a ._cer_ file to a ._pem_ file: 
++ Conversion of a ._cer_ file to a ._pem_ file: 
 
 Run the following command: 
 
 `openssl x509 -in certificate.cer -inform DER -out certificate.pem`
 
-d) Joining multiple certificates into one certificate chain file
++ Joining multiple certificates into one certificate chain file
 
 Using Windows Powershell, run the following command
 
 `cat root_ca.pem sub_ca.pem >> certchain.pem`
 
-e) The trust chain added to your PKCS12 file: 
++ The trust chain added to your PKCS12 file: 
 
 Run the following command to add the certificate chain to your keystore:
 
