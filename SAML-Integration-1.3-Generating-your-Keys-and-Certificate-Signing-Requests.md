@@ -1,4 +1,4 @@
-With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and certificate signing requests (CSRs). The Toolkit will generate 2 private key (._key_) and 2 Certificate signing request (._csr_) files.
+With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and Certificate signing requests (CSRs). The Toolkit will generate 2 private key (._key_) and 2 Certificate signing request (._csr_) files.
 
 1. From the Toolkit, select the **Generate Keys and CSRs** tab
 
