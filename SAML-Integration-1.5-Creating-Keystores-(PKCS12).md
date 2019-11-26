@@ -51,3 +51,5 @@ Run the following command to add the certificate chain to your keystore:
 
 openssl pkcs12 -export -in certchain.pem -out mykeystore.pfx
 
+## Next Steps
+Creating the SAML metadata file
