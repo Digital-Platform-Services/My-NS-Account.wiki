@@ -1,8 +1,6 @@
 Now that you've generated your private keys and CSR files, you'll need to fill out the NSLS Connectivity form.
 
-1. Open [Nova Scotia RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Nova%20Scotia%20RFC%20Forms.xlsm) in Excel.
-
-You may encounter the following message (to continue, click **Enable Editing**).
+1. Open [Nova Scotia RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Nova%20Scotia%20RFC%20Forms.xlsm) in Excel. You may encounter the following message (to continue, click **Enable Editing**).
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-04](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
  
