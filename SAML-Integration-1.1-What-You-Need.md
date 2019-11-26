@@ -10,3 +10,6 @@ Optional
 First, you will need to generate **2 private keys**.
 
 Next, you will need to acquire **2 public certificates**. In order to acquire the two certificates, you will need to generate certificate signing requests (CSRs) and complete the Certificate Signing Request Form.
+
+## Next steps
+Run the NS Metadata Toolkit to generate 2 private keys.
