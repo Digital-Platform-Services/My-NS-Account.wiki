@@ -12,7 +12,7 @@ Now that you've generated your private keys and CSR files, you'll need to comple
 
 3. From the **Select Environment** drop-down, select **TEST** 
 
-4. Next, add the name of your application to the **Application Name** field.
+4. Next, add the name of _your_ application to the **Application Name** field.
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-06](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-06.png?raw=true)
 
