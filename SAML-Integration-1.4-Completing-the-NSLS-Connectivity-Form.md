@@ -16,17 +16,15 @@ Now that you've generated your private keys and CSR files, you'll need to comple
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-06](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-06.png?raw=true)
 
-Once completed, click **Create Form** to generate the form. 
++ Once completed, click **Create Form** to generate the form. This should bring you to the CSR Workbook in a worksheet named **CSR-[Env]-[AppName]**.
 
-This should bring you to the CSR Workbook in a worksheet named **CSR-[Env]-[AppName]**. Complete this form (ensure to include your application details and contact information).
-
-The Certificate Type will be **One Signing and One Encryption Certificate** unless you have a specific need otherwise. 
+5. Complete the CSR Workbook (ensure to include your application details and contact information). The Certificate Type will be **One Signing and One Encryption Certificate** unless you have a specific need otherwise. 
  
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-07](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-07.png?raw=true)
 
-**Save** and **close** the Workbook.
+6. **Save** and **close** the Workbook.
 
-Send the Signing CSR, Encryption CSR and the completed NS Connectivity Form to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
+7. Send the Signing CSR, Encryption CSR and the completed NS Connectivity Form to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
 
 The timeframe for turnaround on generating the Certificates are as follows: 
 
