@@ -1,5 +1,4 @@
 Welcome to the Nova-Scotia-Login-Service wiki!
 
 ## Future Enhancements
-+ Graphical process infographic
-+ Onboarding time lines
++ Onboarding process infographic (steps and timelines)
