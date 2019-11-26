@@ -15,6 +15,7 @@ https://wiki.openssl.org/index.php/Binaries
 2. Run the following command for the **signing key** and repeat for the **signing certificate**:
 
 `openssl pkcs12 -export -CSP “Microsoft Enhanced RSA and AES Cryptographic Provider”`
+
 `-out XXX-pppp.pfx -inkey XXX-pppp.key -in xxx-pppp.pem`
 
 Where: 
