@@ -13,7 +13,9 @@ With the Toolkit loaded into your web browser, the next steps will show you how 
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-01.png?raw=true)
 
+
 After clicking 'Generate' you should get a message noting both the Keys and CSRs were successfully generated and saved to your computer.
+
 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-02.png?raw=true)
 
