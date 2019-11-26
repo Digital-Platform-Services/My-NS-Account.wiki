@@ -44,7 +44,7 @@ Run the following command:
 
 **Joining multiple certificates into one certificate chain file**
 
-Using Windows Powershell, run the following command
+Using Windows Powershell, run the following command:
 
 `cat root_ca.pem sub_ca.pem >> certchain.pem`
 
