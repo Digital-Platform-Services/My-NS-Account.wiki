@@ -6,7 +6,7 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
  
 ## Creating a Java KeyStore
 
-1. Open the **NS Metadata Toolkit** (localhost:8080) 
+1. Open the **NS Metadata Toolkit** (http://localhost:8080/) 
 
 2. Select the **Create JKS** or **P12 File** menu item (along the top of the page).
 
