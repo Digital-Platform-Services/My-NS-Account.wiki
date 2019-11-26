@@ -1,6 +1,6 @@
 With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and certificate signing requests (CSRs). The Toolkit will generate 2 private key (._key_) and 2 Certificate signing request (._csr_) files.
 
-1. Select the **Generate Keys and CSRs** tab
+1. From the Toolkit, select the **Generate Keys and CSRs** tab
 
 2. Enter the **Common Name** of your application. This should be the name of your application, for example, _NS_Online_ or _NSOnlineDev_ or _Nova Scotia Online_
 
