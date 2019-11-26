@@ -39,7 +39,9 @@ Encryption Certificate | _AppNameUniqueID_-enc.pem
 
 ### Timeframe
 The timeframe for turnaround on generating the Certificates are as follows: 
-[**Insert Timeframes Here**]
+
++ Test environment (TE) [**Insert Timeframes Here**]
++ Production environment (PE) [**Insert Timeframes Here**]
 
 ## Next steps
 Create a KeyStore for your application.
