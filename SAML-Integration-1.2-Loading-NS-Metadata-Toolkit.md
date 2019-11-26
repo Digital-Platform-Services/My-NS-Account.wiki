@@ -1,4 +1,6 @@
-What is the NS Metadata Toolkit (the Toolkit)? The Toolkit is a Java-based application that runs in your web browser; allowing you to complete all the steps required to make your integration a success. Follow these steps to get the Toolkit running on your computer:
+What is the NS Metadata Toolkit (the Toolkit)? 
+
+The Toolkit is a Java-based application that runs in your web browser; allowing you to complete all the steps required to make your integration a success. Follow these steps to get the Toolkit running on your computer:
 
 1. Ensure the Java Runtime Environment (JRE) is installed on your computer:
 
