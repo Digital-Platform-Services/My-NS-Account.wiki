@@ -1,18 +1,5 @@
 Now that you've generated your private keys and CSR files, you'll need to fill out the NSLS Connectivity form.
 
-
-As part of the integration process, 
-complete the NSLS Connectivity Form 
-Certificate signing request.
-
-Complete the NSLS Connectivity Form as part of the Certificate signing request.
-
-A CSR is needed when applying for a digital certificate. The CSR is a message sent from an applicant to a certificate authority in order to apply for a digital identity certificate.
-
-
-
-
-
 1. Open [Nova Scotia RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Nova%20Scotia%20RFC%20Forms.xlsm) in Excel.
 
 You may encounter the following message (to continue, click **Enable Editing**).
