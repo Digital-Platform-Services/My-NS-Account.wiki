@@ -26,6 +26,8 @@ Now that you've generated your private keys and CSR files, you'll need to comple
 
 7. Send the Signing CSR, Encryption CSR and the completed NS Connectivity Form to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
 
+### Timeframe
+
 The timeframe for turnaround on generating the Certificates are as follows: 
 
 [**Insert Timeframes Here**]
