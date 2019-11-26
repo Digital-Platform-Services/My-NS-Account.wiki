@@ -24,23 +24,20 @@ No matter how you go about generating your metadata file, there are a few minimu
 
 4. In the SPSSODescriptor:
    + AuthnRequestsSigned must be true
-   + WantAssertionsSigned must be true
-   + NameIDFormat must be persistent
-   + KeyDescriptors 
 
-i.	Signing and Encryption use must be supplied 
-ii.	If you have a dual purpose certificate you can use one “undefined” KeyDescriptor or use the certificate in both Signing and Encryption sections.
-e.	The following protocols and bindings shall be included: 
-i.	SingleLogoutService
-The following bindings are supported: 
-HTTP-Redirect
-SOAP
-ii.	ManageNameIDService
- 	The following bindings are supported: 
-		SOAP
-iii.	AssertionConsumerService
-The following bindings are supported: 
-	HTTP-POST
-iv.	Extensions > ChangeNotifyService
-The following bindings are supported: 
-SOAP
+   + WantAssertionsSigned must be true
+
+   + NameIDFormat must be persistent
+
+   + KeyDescriptors 
+        + Signing and Encryption use must be supplied 
+        + If you have a dual-purpose certificate you can use one “undefined” KeyDescriptor or use the certificate in both Signing and Encryption sections.
+
+   + The following protocols and bindings shall be included: 
+
+Protocol | Binding
+--- | ---
+SingleLogoutService | _HTTP-Redirect_ and _SOAP_
+ManageNameIDService | SOAP
+AssertionConsumerService | HTTP-POST
+Extensions > ChangeNotifyService | SOAP
