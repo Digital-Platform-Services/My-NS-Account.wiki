@@ -6,7 +6,7 @@ In order to accomplish this task, metadata will need to be exchanged on both sid
 
 Some applications are capable of producing their own metadata files while others rely on you building your own custom file from scratch. We have a template ready for those in the later example. 
 
-## Having your application create a metadata file
+### Having your application create a metadata file
 There are many applications/frameworks/modules that have the ability to allow SAML integration and automatically create a metadata file.
 
 ## Creating a custom metadata file
