@@ -25,9 +25,7 @@ Now that you've generated your private keys and CSR files, you'll need to comple
 
 6. **Save** and **close** the Workbook.
 
-7. Along with the 2 CSR files you generated, send the completed Certificate Signing Request form to the Digital Platform Services team, who will use them to produce signed certificates for you. Send the Signing CSR, Encryption CSR and the completed NS Connectivity Form to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
-
-The Digital Platform Services team will send you 2 Certificates, one for signing and one for encryption. 
++ Send the Signing CSR, Encryption CSR and the completed Certificate Signing Request form to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca). The Digital Platform Services team will send you 2 Certificates, one for signing and one for encryption. 
 
 Certificate Type | File Name Format
 --- | ---
@@ -39,4 +37,4 @@ The timeframe for turnaround on generating the Certificates are as follows:
 [**Insert Timeframes Here**]
 
 ## Next steps
-Additional documentation follows, detailing how to create KeyStores for your application.
+Create a KeyStore for your application.
