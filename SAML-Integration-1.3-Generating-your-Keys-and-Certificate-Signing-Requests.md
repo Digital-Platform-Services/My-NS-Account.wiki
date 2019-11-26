@@ -36,9 +36,7 @@ Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encryp
 Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
 
 ## Important
-**It is important to keep both private keys safe!** Store your private key files and their passwords in a secure location.
-
-CSR files must be sent to the Digital Platform Services team, who will use them to produce signed certificates for you. 
+**It is important to keep both private keys safe!** Store your private key files and their passwords in a secure location. 
 
 ## Next Steps
 Complete the NSLS Connectivity Form and send it, along with both CSR files to the Digital Platforms Team for processing.
