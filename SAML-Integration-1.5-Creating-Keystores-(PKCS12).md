@@ -14,9 +14,9 @@ https://wiki.openssl.org/index.php/Binaries
 
 2. Run the following command for the **signing key** and repeat for the **signing certificate**:
 
-`openssl pkcs12 -export -CSP “Microsoft Enhanced RSA and AES Cryptographic Provider”`
+` openssl pkcs12 -export -CSP “Microsoft Enhanced RSA and AES Cryptographic Provider” `
 
-`-out XXX-pppp.pfx -inkey XXX-pppp.key -in xxx-pppp.pem`
+` -out XXX-pppp.pfx -inkey XXX-pppp.key -in xxx-pppp.pem `
 
 Where: 
 XXX = Application Name
@@ -35,25 +35,25 @@ Consider generating a private key / CSR with the dual purpose of signing and enc
 	
 Add the argument below to the command in Step 2 where “alias” is your desired alias
 
-`-name “alias”`
+` -name “alias” `
 
 **Conversion of a ._cer_ file to a ._pem_ file** 
 
 Run the following command: 
 
-`openssl x509 -in certificate.cer -inform DER -out certificate.pem`
+` openssl x509 -in certificate.cer -inform DER -out certificate.pem `
 
 **Joining multiple certificates into one certificate chain file**
 
 Using Windows Powershell, run the following command:
 
-`cat root_ca.pem sub_ca.pem >> certchain.pem`
+` cat root_ca.pem sub_ca.pem >> certchain.pem `
 
 **The trust chain added to your PKCS12 file** 
 
 Run the following command to add the certificate chain to your keystore:
 
-`openssl pkcs12 -export -in certchain.pem -out mykeystore.pfx`
+` openssl pkcs12 -export -in certchain.pem -out mykeystore.pfx `
 
 ## Next Steps
 Creating the SAML metadata file
