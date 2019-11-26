@@ -27,7 +27,8 @@ Repeat Step 2 for the encryption key and encryption certificate. This should res
  
 + Both signing and encryption key/certificates in the same keystore
 
-This is not typically done using OpenSSL and is presently not widely supported. Consider generating a private key / CSR with the dual purpose of signing and encryption in Section 1c and then use that key/certificate pair in a single PKCS12 container.
+This is not typically done using OpenSSL and is presently not widely supported. 
+Consider generating a private key / CSR with the dual purpose of signing and encryption and then use that key/certificate pair in a single PKCS12 container.
 
 + An alias for your key/certificate pair: 
 	
