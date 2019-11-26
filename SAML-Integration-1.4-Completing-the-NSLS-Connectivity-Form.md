@@ -18,7 +18,8 @@ Now that you've generated your private keys and CSR files, you'll need to comple
 
 + Once completed, click **Create Form** to generate the form. This should bring you to the CSR Workbook in a worksheet named **CSR-[Env]-[AppName]**.
 
-5. Complete the CSR Workbook (ensure to include your application details and contact information). The Certificate Type will be **One Signing and One Encryption Certificate** unless you have a specific need otherwise. 
+5. Complete the CSR Workbook (ensure to include your application details and contact information). 
++ **Tip**: the Certificate Type will be **One Signing and One Encryption Certificate** unless you have a specific need otherwise. 
  
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-07](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-07.png?raw=true)
 
