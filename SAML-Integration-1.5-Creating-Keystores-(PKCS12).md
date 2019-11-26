@@ -34,11 +34,11 @@ Add the argument below to the command in Step 3 where “alias” is your desire
 
 -name “alias”
 
-c) Conversion of a .cer file to a .pem file: 
+c) Conversion of a ._cer_ file to a ._pem_ file: 
 
 Run the following command: 
 
-openssl x509 -in certificate.cer -inform DER -out certificate.pem
+> openssl x509 -in certificate.cer -inform DER -out certificate.pem
 
 d) Joining multiple certificates into one certificate chain file
 
