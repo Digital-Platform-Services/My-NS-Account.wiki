@@ -28,9 +28,9 @@ Now that you've generated your private keys and CSR files, you'll need to comple
 
 
 ### Certificates
-+ Send the completed Certificate Signing Request form, Signing ._csr_ and Encryption ._csr_ files to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca). 
++ Send the completed Certificate Signing Request form, Signing ._csr_ and Encryption ._csr_ files to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
 
-+ The Digital Platform Services team will send you 2 Certificates, one for signing and one for encryption.
++ The Digital Platform Services team will send you 2 Certificates, one for signing and one for encryption
 
 Certificate Type | File Name Format
 --- | ---
