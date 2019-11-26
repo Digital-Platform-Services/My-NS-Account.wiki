@@ -41,3 +41,6 @@ SingleLogoutService | _HTTP-Redirect_ and _SOAP_
 ManageNameIDService | SOAP
 AssertionConsumerService | HTTP-POST
 Extensions > ChangeNotifyService | SOAP
+
+## Next steps
+Signing your metadata file.
