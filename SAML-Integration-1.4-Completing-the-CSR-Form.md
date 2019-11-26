@@ -1,11 +1,8 @@
 Now that you've generated your private keys and CSR files, you'll need to complete the CSR form.
 
-1. Open [Nova Scotia RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Nova%20Scotia%20RFC%20Forms.xlsm) in Excel. You may encounter the following message (to continue, click **Enable Editing**).
-
-![SAML Integration 1.3 Loading NS Metadata Toolkit-04](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
+1. Open [Nova Scotia RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Nova%20Scotia%20RFC%20Forms.xlsm) in Excel. You may encounter the following message (to continue, click **Enable Editing**). ![SAML Integration 1.3 Loading NS Metadata Toolkit-04](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
  
 + Next, where this Excel workbook contains macros, you will need to click **Enable Content** to allow macros to run.
- 
 ![SAML Integration 1.3 Loading NS Metadata Toolkit-05](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-05.png?raw=true)
 
 2. From the **Select Form Type** drop-down, select **Certificate Signing Request Form (CSR)**.
