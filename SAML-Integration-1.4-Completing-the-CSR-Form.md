@@ -1,4 +1,4 @@
-Now that you've generated your private keys and CSR files, you'll need to complete the Certificate Signing Request form.
+Now that you've generated your private keys and CSR files, you'll need to complete the CSR form.
 
 1. Open [Nova Scotia RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Nova%20Scotia%20RFC%20Forms.xlsm) in Excel. You may encounter the following message (to continue, click **Enable Editing**).
 
