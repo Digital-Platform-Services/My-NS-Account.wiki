@@ -1,20 +1,17 @@
 ### About Single Sign-on and Metadata
 
-In order for Single Sign-on to work it requires the agreement of two parties to allow their servers to pass information between one another. 
-This agreement takes the form of a metadata file exchange whereby the **identity provider** (**IdP**) defines how a party that wishes to access user identity information may communicate it. 
-In exchange the party that wishes to consume the user identity (_your application_, also known as a **relying party** (**RP**)) also provides communication details explaining how the IdP may return the requested information to it. 
+In order for Single Sign-on to work it requires the agreement of two parties to allow their servers to pass information between one another. This agreement takes the form of a metadata file exchange whereby the **identity provider** (**IdP**) defines how a party that wishes to access user identity information may communicate it. In exchange the party that wishes to consume the user identity (_your application_, also known as a **relying party** (**RP**)) also provides communication details explaining how the IdP may return the requested information to it. 
 
 Creating a SAML connection is dependent on two different sides exchanging information to verify a User who is going to login. In order to accomplish this task, metadata will need to be exchanged on both sides to describe both the RP and the IdP and their endpoints. 
 
 ### NSLS Integration - IdP Metadata
 
 As part of the NSLS integration process, we provide you with the IdP metadata, which defines how our service is configured and how best to communicate with it. It will be used to configure your application to securely exchange data with our IdP. 
-You also provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection.
 
 
 ### NSLS Integration - RP Metadata
 
-There are many applications/frameworks/modules that have the ability to automatically create a metadata file for SAML integration. In cases where you have to build your own metadata file from scratch, our metadata template is a freely available resource to assist you.
+To complete the integration with NSLS, you provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection. There are many applications/frameworks/modules that have the ability to automatically create a metadata file for SAML integration. In cases where you have to build your own metadata file from scratch, our metadata template is a freely available resource to assist you.
 
 
 ## Creating a custom metadata file
