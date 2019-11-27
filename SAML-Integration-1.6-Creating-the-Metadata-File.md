@@ -5,6 +5,7 @@ This agreement takes the form of a metadata file exchange whereby the **identity
 In exchange the party that wishes to consume the user identity (_your application_, also known as a **relying party** (**RP**)) also provides communication details explaining how the IdP may return the requested information to it. 
 
 Creating a SAML connection is dependent on two different sides exchanging information to verify a User who is going to login. 
+
 In order to accomplish this task, metadata will need to be exchanged on both sides to describe both the RP and the IdP and their end points. 
 We will provide you with the IdP metadata, which will define how our service is configured and how best to communicate with it. It will be used to configure your application to securely exchange data with our IdP. 
 You also provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection.
