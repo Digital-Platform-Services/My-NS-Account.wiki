@@ -1,4 +1,4 @@
-What are Metadata Files?
+## About Single Sign-on and Metadata
 
 In order for Single Sign-on to work it requires the agreement of two parties to allow their servers to pass information between one another. 
 This agreement takes the form of a metadata file exchange whereby the **identity provider** (**IdP**) defines how a party that wishes to access user identity information may communicate it. 
