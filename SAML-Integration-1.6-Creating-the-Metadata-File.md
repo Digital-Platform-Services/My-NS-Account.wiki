@@ -12,7 +12,7 @@ You also provide us with XML data about your application that will define your a
 
 ### Having your application create a metadata file
 
-There are many applications/frameworks/modules that have the ability to allow SAML integration and automatically create a metadata file. In cases where you have to build your own metadata file from scratch, our metadata template is an excellent resource to assist you.
+There are many applications/frameworks/modules that have the ability to automatically create a metadata file for SAML integration. In cases where you have to build your own metadata file from scratch, our metadata template is an excellent resource to assist you.
 
 
 ## Creating a custom metadata file
