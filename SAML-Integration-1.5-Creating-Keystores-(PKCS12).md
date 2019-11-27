@@ -22,7 +22,7 @@ https://wiki.openssl.org/index.php/Binaries
 Where: 
 XXX = Application Name
 
-pppp = Purpose i.e. Sign for signing or Enc for Encryption
+pppp = Purpose i.e. ` Sign ` for signing or ` Enc ` for Encryption
 
 Repeat Step 2 for the encryption key and encryption certificate. This should result in a separate file for the signing And encryption keys/certificates.
 
