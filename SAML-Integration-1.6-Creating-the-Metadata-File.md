@@ -6,11 +6,13 @@ In exchange the party that wishes to consume the user identity (_your applicatio
 
 Creating a SAML connection is dependent on two different sides exchanging information to verify a User who is going to login. In order to accomplish this task, metadata will need to be exchanged on both sides to describe both the RP and the IdP and their endpoints. 
 
-We will provide you with the IdP metadata, which will define how our service is configured and how best to communicate with it. It will be used to configure your application to securely exchange data with our IdP. 
+### NSLS Integration - IdP Metadata
+
+As part of the NSLS integration process, we provide you with the IdP metadata, which defines how our service is configured and how best to communicate with it. It will be used to configure your application to securely exchange data with our IdP. 
 You also provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection.
 
 
-### Having your application create a metadata file
+### NSLS Integration - RP Metadata
 
 There are many applications/frameworks/modules that have the ability to automatically create a metadata file for SAML integration. In cases where you have to build your own metadata file from scratch, our metadata template is a freely available resource to assist you.
 
