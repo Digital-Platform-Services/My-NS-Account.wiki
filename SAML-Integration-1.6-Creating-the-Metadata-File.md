@@ -9,14 +9,11 @@ Creating a SAML connection is dependent on two different sides exchanging inform
 We will provide you with the IdP metadata, which will define how our service is configured and how best to communicate with it. It will be used to configure your application to securely exchange data with our IdP. 
 You also provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection.
 
-Some applications are capable of producing their own metadata files while others rely on you building your own custom file from scratch. We have a template ready for those in the later example. 
-
-
-
-
 
 ### Having your application create a metadata file
-There are many applications/frameworks/modules that have the ability to allow SAML integration and automatically create a metadata file.
+
+There are many applications/frameworks/modules that have the ability to allow SAML integration and automatically create a metadata file. In cases where you have to build your own metadata file from scratch, our metadata template is an excellent resource to assist you.
+
 
 ## Creating a custom metadata file
 ### Minimum metadata requirements
