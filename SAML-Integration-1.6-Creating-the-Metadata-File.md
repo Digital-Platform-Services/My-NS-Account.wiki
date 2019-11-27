@@ -1,10 +1,19 @@
 What are Metadata Files?
 
-Creating SAML connection is dependent on two different sides exchanging information to verify a User who is going to login. We are considered an SP initiated provider, which means that the SAML connection session starts with our URL, is redirected back to your identity provider (IDP), and then redirected when successful back to our URL where the User will take the training. When the redirect occurs, it carries with it an assertion that contains information (XML data) that will define the User that is being authenticated.
- 
-In order to accomplish this task, metadata will need to be exchanged on both sides to describe both the service provider (SP) and the identity provider (IdP) and their end points. We will provide metadata, which will define how our service is configured and how best to communicate with it. It will be used to configure your application to securely exchange data with our IdP. You also provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection.
+In order for Single Sign-on to work it requires the agreement of two parties to allow their servers to pass information between one another. 
+This agreement takes the form of a metadata file exchange whereby the **identity provider** (**IdP**) defines how a party that wishes to access user identity information may communicate it. 
+In exchange the party that wishes to consume the user identity (_your application_, also known as a **relying party** (**RP**)) also provides communication details explaining how the IdP may return the requested information to it. 
+
+Creating a SAML connection is dependent on two different sides exchanging information to verify a User who is going to login. 
+In order to accomplish this task, metadata will need to be exchanged on both sides to describe both the RP and the IdP and their end points. 
+We will provide you with the IdP metadata, which will define how our service is configured and how best to communicate with it. It will be used to configure your application to securely exchange data with our IdP. 
+You also provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection.
 
 Some applications are capable of producing their own metadata files while others rely on you building your own custom file from scratch. We have a template ready for those in the later example. 
+
+
+
+
 
 ### Having your application create a metadata file
 There are many applications/frameworks/modules that have the ability to allow SAML integration and automatically create a metadata file.
