@@ -1,10 +1,10 @@
-## Note
+### Note
 If you've already created a JKS keystore for use with your application, creating a PKCS12 keystore file is _**not required**_ (optional).
 
-## About PKCS12
+### About PKCS12
 This implementation of a keystore was developed by RSA Security LLC to support their RSA public key cryptosystem from which most of our public key infrastructure is based. It is used by many cryptographic implementations for storing keys and certificates, comes with the file extension of .P12 or .PFX and is used in ASP.Net, PHP.
 
-## Before you start
+### Before you start
 The creation of a PKCS12 keystore requires a tool such as OpenSSL. 
 
 For Windows you can download these binaries here:
