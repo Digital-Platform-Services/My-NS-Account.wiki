@@ -40,6 +40,7 @@ The signing alias is the first segment before the -sign.pem of the signing PEM f
 For example, if **_TestApp-Dev-112233445566-sign.pem_** was your signing PEM file, the signing alias would be **_TestApp-Dev-112233445566_**
 
 
+
 **Method 2 - Java Keytool Application**
 
 You can use the Java Keytool application located in Java 32 bit installations:
@@ -86,6 +87,7 @@ Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
 ```
 
 The signing alias is the Alias Name value that **does _NOT_** include the -enc or -e suffix.
+
 
 
 **Method 3 - Viewing encoded Key Store using a text editor**
