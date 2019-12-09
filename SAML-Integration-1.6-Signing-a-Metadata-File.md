@@ -23,11 +23,11 @@ https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final
 
 ### Key Store
 
-1. **File** - in the File area, select Browse and locate your Key Store file 
+1. **File** - in the File area, select _Browse_ and locate your Key Store file 
 
 2. **Password** - enter the password to your Key Store file 
 
-3. **Signing Alias** - enter the Key Store _signing_alias_ in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file. 
+3. **Signing Alias** - enter the Key Store _signing alias_ in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file (signing vs. encryption). 
 
 ### Locating your Signing Alias
 
