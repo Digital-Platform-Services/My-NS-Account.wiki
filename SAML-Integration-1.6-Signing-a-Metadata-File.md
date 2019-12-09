@@ -27,8 +27,28 @@ https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final
 
 2. **Password** - enter the password to your Key Store file 
 
-3. **Signing Alias** - enter the Key Store _signing alias_ in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file (signing vs. encryption). 
+3. **Signing Alias** - enter the Key Store signing alias in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file (signing vs. encryption). 
 
 ### Locating your Signing Alias
+
+There are 3 ways to locate your signing alias. 
+
+**Method 1 - Signing PEM file name** 
+
+The signing alias is the first segment before the -sign.pem of the signing PEM file used in your Java Key Store.
+
+i.e. If _TestApp-Dev-112233445566-sign.pem_ was your signing PEM file, the signing alias would be _TestApp-Dev-112233445566_
+
+**Method 2 - Java Keytool Application**
+
+You can use the Java Keytool application located in Java 32 bit installations:
+
+>C:\Program Files (x86)\Java\<java version>\bin\keytool.exe
+
+>i.e. C:\Program Files (x86)\Java\jre1.8.0_231\bin\keytool.exe
+
+
+
+
 
 
