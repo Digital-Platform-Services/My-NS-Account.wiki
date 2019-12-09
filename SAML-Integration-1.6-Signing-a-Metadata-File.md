@@ -16,7 +16,8 @@ From the Toolkit, select the **Metadata Validation** tab.
 
 2. **Entity Type** - choose **SP** as the entity type, from the drop-down list. SP in this case stands for Service Provider and is analogous to Relying Party. Your application is a service provider to your users and a relying party to the NSLS.
 
-3. **CATS Specification** - choose **CATS 2.0** from the drop-down list. The CATS Specification standard to which the NSLS adheres presently is the Cyber Authentication Technology Solutions 2.0: SAML 2.0 Deployment Profile Final r8.2
+3. **CATS Specification** - choose **CATS 2.0** from the drop-down list. 
+  The CATS Specification standard to which the NSLS adheres presently is the Cyber Authentication Technology Solutions 2.0: SAML 2.0 Deployment Profile Final r8.2
 https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final_r8_2_en.pdf
 
 4. **Validation Type** - ensure the blue button is set to **_Validate and Sign_**. The Validate and Sign option will (1) set the Toolkit to complete a cursory verification of compliance with the CATS and XML standards and (2) sign the metadata file.
