@@ -8,7 +8,7 @@ Start by opening the NS Metadata Toolkit. [Learn more](https://github.com/Digita
 
 Select the **Metadata Validation** section:
 
-![SAML Integration 1.7 Signing a metadata file-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/)
+![SAML Integration 1.7 Signing a metadata file-01](SAML Integration Images/SAML Integration 1.7 Signing a Metadata File-01.png)
 
 In the **Metadata Details** section, in the **File** area, select **Browse** and locate your unsigned metadata file.
 
