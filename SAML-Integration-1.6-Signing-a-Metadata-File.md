@@ -90,11 +90,17 @@ The signing alias is the Alias name value that **does _NOT_** include the -enc o
 
 **Method 3 - Viewing encoded Key Store using a text editor**
 
-You can view the encoded contents of your Java Key Store using a text editor (i.e. Notepad) and see the signing alias: 
+You can view the encoded contents of your Java Key Store using a text editor (i.e. Notepad) and see the signing alias.
+
+In the following image, you can see the signing alias appears as plain text and should have a name similar to those PEM file certificates that were loaded into the Java key store. 
+
+The signing alias **does _NOT_** include the -enc or -e suffix.
 
 ![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-02.png?raw=true)
 
-The signing alias appears as plain text and should have a name similar to those PEM file certificates that were loaded into the Java key store. The signing alias **does _NOT_** include the -enc or -e suffix.
+### Ready to validate
+
+
 
 
 
