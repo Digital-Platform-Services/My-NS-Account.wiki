@@ -37,7 +37,8 @@ There are 3 ways to locate your signing alias.
 
 The signing alias is the first segment before the -sign.pem of the signing PEM file used in your Java Key Store.
 
-For example, if _TestApp-Dev-112233445566-sign.pem_ was your signing PEM file, the signing alias would be _TestApp-Dev-112233445566_
+For example, if **_TestApp-Dev-112233445566-sign.pem_** was your signing PEM file, the signing alias would be **_TestApp-Dev-112233445566_**
+
 
 **Method 2 - Java Keytool Application**
 
@@ -67,7 +68,7 @@ Keystore provider: SUN
 Your keystore contains 2 entries;
 
 ```
-Alias name: **YOURAPP12345678**
+Alias name: YOURAPP12345678
 Creation date: 13-Nov-2019
 Entry type: PrivateKeyEntry
 Certificate chain length: 1
@@ -85,6 +86,7 @@ Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
 ```
 
 The signing alias is the Alias Name value that **does _NOT_** include the -enc or -e suffix.
+
 
 **Method 3 - Viewing encoded Key Store using a text editor**
 
