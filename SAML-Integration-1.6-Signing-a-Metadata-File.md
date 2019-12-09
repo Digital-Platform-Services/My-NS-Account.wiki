@@ -81,8 +81,9 @@ Certificate[1]:
 Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678
 
 Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
+```
 
-
+```
 Alias name: YOURAPP12345678-enc-e
 
 Creation date: 13-Nov-2019
