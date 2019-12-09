@@ -45,8 +45,58 @@ You can use the Java Keytool application located in Java 32 bit installations:
 
 >C:\Program Files (x86)\Java\<java version>\bin\keytool.exe
 
->i.e. C:\Program Files (x86)\Java\jre1.8.0_231\bin\keytool.exe
+>**i.e.** C:\Program Files (x86)\Java\jre1.8.0_231\bin\keytool.exe
 
+For 64 bit installations:
+
+>C:\Program Files\Java\<java version>\bin\keytool.exe
+
+>**i.e.** C:\Program Files\Java\jre1.8.0_231\bin\keytool.exe
+
+From a command prompt/terminal window run the following command: 
+
+` keytool -list -v -keystore keystore.jks `
+
+You should see an output like this: 
+
+` 
+Keystore type: jks 
+
+Keystore provider: SUN
+`
+
+Your keystore contains 2 entries;
+
+`
+Alias name: YOURAPP12345678
+
+Creation date: 13-Nov-2019
+
+Entry type: PrivateKeyEntry
+
+Certificate chain length: 1
+
+Certificate[1]:
+
+Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678
+
+Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
+
+
+Alias name: YOURAPP12345678-enc-e
+
+Creation date: 13-Nov-2019
+
+Entry type: PrivateKeyEntry
+
+Certificate chain length: 1
+
+Certificate[1]:
+
+Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678-enc-e
+
+Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
+`
 
 
 
