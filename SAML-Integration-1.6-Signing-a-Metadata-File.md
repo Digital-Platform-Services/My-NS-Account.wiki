@@ -6,7 +6,7 @@ Digitally signing your metadata XML file allows our Identity Provider to verify 
 
 Start by opening the NS Metadata Toolkit. [Learn more](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Integration-1.2-Loading-NS-Metadata-Toolkit)
 
-1. From the Toolkit, select the **Metadata Validation** tab.
+From the Toolkit, select the **Metadata Validation** tab.
 
 ![SAML Integration 1.7 Signing a metadata file-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01.png?raw=true)
 
