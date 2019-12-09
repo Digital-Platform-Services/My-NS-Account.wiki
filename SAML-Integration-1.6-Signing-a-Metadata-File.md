@@ -35,11 +35,9 @@ There are 3 ways to locate your signing alias.
 
 **Method 1 - Signing PEM file name** 
 
-The signing alias is the first segment before the -sign.pem of the signing PEM file used in your Java Key Store.
+The signing alias is the first segment before the -sign.pem of the signing PEM file used in your Java Key Store. For example, if **_TestApp-Dev-112233445566-sign.pem_** was your signing PEM file, the signing alias would be **_TestApp-Dev-112233445566_**
 
-For example, if **_TestApp-Dev-112233445566-sign.pem_** was your signing PEM file, the signing alias would be **_TestApp-Dev-112233445566_**
-
-
+>
 
 **Method 2 - Java Keytool Application**
 
@@ -86,9 +84,9 @@ Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678-enc-e
 Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
 ```
 
-The signing alias is the Alias Name value that **does _NOT_** include the -enc or -e suffix.
+The signing alias is the Alias name value that **does _NOT_** include the -enc or -e suffix.
 
-
+>
 
 **Method 3 - Viewing encoded Key Store using a text editor**
 
@@ -96,7 +94,7 @@ You can view the encoded contents of your Java Key Store using a text editor (i.
 
 ![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-02.png?raw=true)
 
-
+The signing alias appears as plain text and should have a name similar to those PEM file certificates that were loaded into the Java key store. The signing alias **does _NOT_** include the -enc or -e suffix.
 
 
 
