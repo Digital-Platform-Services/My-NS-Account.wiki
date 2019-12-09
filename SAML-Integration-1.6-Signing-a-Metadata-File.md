@@ -37,7 +37,7 @@ There are 3 ways to locate your signing alias.
 
 The signing alias is the first segment before the -sign.pem of the signing PEM file used in your Java Key Store.
 
-i.e. If _TestApp-Dev-112233445566-sign.pem_ was your signing PEM file, the signing alias would be _TestApp-Dev-112233445566_
+For example, if _TestApp-Dev-112233445566-sign.pem_ was your signing PEM file, the signing alias would be _TestApp-Dev-112233445566_
 
 **Method 2 - Java Keytool Application**
 
@@ -61,23 +61,20 @@ You should see an output like this:
 
 ```
 Keystore type: jks 
-
 Keystore provider: SUN
 ```
 
 Your keystore contains 2 entries;
 
 ```
-Alias name: **_YOURAPP12345678_**
+Alias name: **YOURAPP12345678**
 Creation date: 13-Nov-2019
 Entry type: PrivateKeyEntry
 Certificate chain length: 1
 Certificate[1]:
 Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678
 Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
-```
 
-```
 Alias name: YOURAPP12345678-enc-e
 Creation date: 13-Nov-2019
 Entry type: PrivateKeyEntry
@@ -89,9 +86,18 @@ Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
 
 The signing alias is the Alias Name value that **does _NOT_** include the -enc or -e suffix.
 
-**Method 3 - Viewing encoded Key Store using a text editor
+**Method 3 - Viewing encoded Key Store using a text editor**
 
 You can view the encoded contents of your Java Key Store using a text editor (i.e. Notepad) and see the signing alias: 
 
 ![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-02.png?raw=true)
+
+
+
+
+
+
+
+
+
 
