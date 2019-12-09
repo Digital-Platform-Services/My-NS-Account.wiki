@@ -59,16 +59,14 @@ From a command prompt/terminal window run the following command:
 
 You should see an output like this: 
 
-` 
-Keystore type: jks 
+```Keystore type: jks 
 
 Keystore provider: SUN
-`
+```
 
 Your keystore contains 2 entries;
 
-`
-Alias name: YOURAPP12345678
+```Alias name: YOURAPP12345678
 
 Creation date: 13-Nov-2019
 
@@ -96,7 +94,9 @@ Certificate[1]:
 Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678-enc-e
 
 Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
-`
+```
+
+
 
 
 
