@@ -48,7 +48,7 @@ You can use the Java Keytool application located in Java 32 bit installations:
 
 >**i.e.** C:\Program Files (x86)\Java\jre1.8.0_231\bin\keytool.exe
 
-For 64 bit installations:
+Or, for 64 bit installations:
 
 >C:\Program Files\Java\<java version>\bin\keytool.exe
 
@@ -56,7 +56,7 @@ For 64 bit installations:
 
 From a command prompt/terminal window run the following command: 
 
-` keytool -list -v -keystore keystore.jks `
+` keytool -list -v -keystore your-keystore-file.jks `
 
 You should see an output like this: 
 
@@ -65,7 +65,7 @@ Keystore type: jks
 Keystore provider: SUN
 ```
 
-Your keystore contains 2 entries;
+Your keystore shoudl contain at least 2 entries;
 
 ```
 Alias name: YOURAPP12345678
@@ -101,8 +101,18 @@ The signing alias **does _NOT_** include the -enc or -e suffix.
 
 ### Ready to validate
 
+Click Validate!
+
+You may be prompted for the password for your Private Signing Key. If so, enter the password to continue.
+
+Upon completion of the signing you should see the screen below which allows you to download the newly signed metadata file. 
+
+![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-03.png?raw=true)
 
 
+## Next steps
+
+Submitting your signed metadata file for integration with the NSLS.
 
 
 
