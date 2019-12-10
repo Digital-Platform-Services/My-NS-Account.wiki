@@ -36,7 +36,7 @@ There are 3 ways to locate your signing alias.
 
 **Method 1 - Signing PEM file name** 
 
-The signing alias is the first segment before the -sign.pem of the signing PEM file used in your Java Key Store. For example, if **_TestApp-Dev-112233445566-sign.pem_** was your signing PEM file, the signing alias would be **_TestApp-Dev-112233445566_**
+The signing alias is the first segment before the _-sign.pem_ of the signing PEM file used in your Java Key Store. For example, if **TestApp-Dev-112233445566-sign.pem** was your signing PEM file, the signing alias would be **TestApp-Dev-112233445566**
 
 >
 
