@@ -65,7 +65,7 @@ Keystore type: jks
 Keystore provider: SUN
 ```
 
-Your keystore shoudl contain at least 2 entries;
+Your keystore should contain at least 2 entries;
 
 ```
 Alias name: YOURAPP12345678
