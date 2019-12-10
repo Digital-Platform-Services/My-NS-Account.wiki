@@ -12,7 +12,7 @@ From the Toolkit, select the **Metadata Validation** tab.
 
 ### Metadata Details
 
-1. In the **File** tab, select **Browse** from the **File** field, to locate your unsigned metadata file
+1. In the **File** tab, select **Browse** from the **File** text field, to locate your unsigned metadata file
 
 2. **Entity Type** - choose **SP** as the entity type, from the drop-down list. SP in this case stands for Service Provider and is analogous to Relying Party. Your application is a service provider to your users and a relying party to the NSLS.
 
@@ -24,11 +24,11 @@ https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final
 
 ### Key Store
 
-1. **File** - in the File area, select _Browse_ and locate your Key Store file 
+1. From the **File** text field, select _Browse_ and locate your Key Store file 
 
-2. **Password** - enter the password to your Key Store file 
+2. In the **Password** text field, enter the password to your Key Store file 
 
-3. **Signing Alias** - enter the Key Store signing alias in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file (signing vs. encryption). 
+3. In the **Signing Alias** text field, enter the Key Store signing alias in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file (signing vs. encryption). 
 
 ### Locating your Signing Alias
 
