@@ -24,11 +24,7 @@ Now that you've signed and validiated your metadata file, you'll need to complet
 
 6. **Save** and **close** the Workbook.
 
-+ Send the Signed Metadata file and the completed NS Connectivity Form to Digital Platform Services at:
-
-DigitalPlatformServices@NovaScotia.ca
-
-The timeframe for turnaround on generating the Certificates are as follows: 
+Send the Signed Metadata file and the completed NS Connectivity Form to Digital Platform Services: DigitalPlatformServices@NovaScotia.ca
 
 ### Timeframe
 The timeframe for turnaround on generating the Certificates are as follows: 
