@@ -22,7 +22,7 @@ https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final
 
 4. **Validation Type** - ensure the blue button is set to **_Validate and Sign_**. The Validate and Sign option will (1) set the Toolkit to complete a cursory verification of compliance with the CATS and XML standards and (2) sign the metadata file.
 
-![SAML Integration 1.7 Signing a metadata file-010](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01.0.png?raw=true)
+![SAML Integration 1.7 Signing a metadata file-01a](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01-a.png?raw=true)
 
 ### Key Store
 
@@ -32,7 +32,7 @@ https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final
 
 3. In the **Signing Alias** text field, enter the Key Store signing alias in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file (signing vs. encryption). 
 
-![SAML Integration 1.7 Signing a metadata file-011](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01.1.png?raw=true)
+![SAML Integration 1.7 Signing a metadata file-01b](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01-b.png?raw=true)
 
 ### Locating your Signing Alias
 
