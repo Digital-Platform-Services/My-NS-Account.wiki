@@ -89,7 +89,7 @@ Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678-enc-e
 Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
 ```
 
-The signing alias is the Alias name value that **does _NOT_** include the -enc or -e suffix.
+In this example, the signing alias is the Alias name value that **does NOT** include the **-enc** _or_ **-e** suffix.
 
 >
 
