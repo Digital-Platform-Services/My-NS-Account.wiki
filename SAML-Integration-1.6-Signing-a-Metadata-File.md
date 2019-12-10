@@ -89,7 +89,7 @@ The signing alias is the Alias name value that **does _NOT_** include the -enc o
 
 >
 
-**Method 3 - Viewing encoded Key Store using a text editor**
+**Method 3 - Viewing an encoded Key Store using a text editor**
 
 You can view the encoded contents of your Java Key Store using a text editor (i.e. Notepad) and see the signing alias.
 
