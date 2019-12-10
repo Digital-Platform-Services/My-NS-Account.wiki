@@ -12,7 +12,7 @@ From the Toolkit, select the **Metadata Validation** tab.
 
 ### Metadata Details
 
-1. In the **File** tab, select **Browse** from the **File** text field, to locate your unsigned metadata file
+1. In the **File** tab, select _Browse_ from the **File** text field, to locate your unsigned metadata file
 
 2. **Entity Type** - choose **SP** as the entity type, from the drop-down list. SP in this case stands for Service Provider and is analogous to Relying Party. Your application is a service provider to your users and a relying party to the NSLS.
 
