@@ -101,7 +101,7 @@ The signing alias **does _NOT_** include the -enc or -e suffix.
 
 ### Ready to validate
 
-Click Validate!
+Click the Validate button to sign and validate your metadata file!
 
 You may be prompted for the password for your Private Signing Key. If so, enter the password to continue.
 
