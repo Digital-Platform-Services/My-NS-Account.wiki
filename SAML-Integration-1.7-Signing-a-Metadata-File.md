@@ -116,7 +116,11 @@ Upon completion of the signing you should see the screen below which allows you 
 
 ## Next steps
 
-Submitting your signed metadata file for integration with the NSLS.
+To complete the integration with the NSLS, submit your signed metadata file to Digital Platform Services.
+
+If you are integrating with our test environment, the signed metadata file is the last item needed.
+
+If you are integrating with our production environment, you'll also need to complete a helpdesk form. Learn more: 
 
 
 
