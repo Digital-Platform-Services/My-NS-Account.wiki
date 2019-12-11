@@ -24,15 +24,11 @@ Now that you've signed and validiated your metadata file, you'll need to complet
 
 6. **Save** and **close** the Workbook.
 
-Send the Signed Metadata file and the completed NS Connectivity Form to Digital Platform Services: DigitalPlatformServices@NovaScotia.ca
-
-### Timeframe
-The timeframe for turnaround on generating the Certificates are as follows: 
-
-+ Test environment (TE) [**Insert Timeframes Here**]
-+ Production environment (PE) [**Insert Timeframes Here**]
-
-The DPS team will inform you when your metadata file has been successfully loaded into the Nova Scotia Login System and will supply you with the NSLS metadata file for use in your application.
 
 ## Next steps
+ 
+Send the signed Metadata file and the completed RP Connectivity Form to Digital Platform Services: DigitalPlatformServices@NovaScotia.ca
+
+The DPS team will inform you when your metadata file has been successfully loaded into the Nova Scotia Login System and will supply you with the NSLS (IdP) metadata file for use in your application.
+
 If you're planning to integrate with our production environment, you'll need to complete our help desk form. Learn more.
