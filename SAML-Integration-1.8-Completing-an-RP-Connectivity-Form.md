@@ -4,7 +4,7 @@ Now that you've signed and validiated your metadata file, you'll need to complet
 
 ![SAML Integration - Submitting your Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
  
-+ Next, where this Excel workbook contains macros, you will need to click **Enable Content** to allow macros to run.
++ As this Excel workbook contains macros, you will need to click **Enable Content** to allow macros to run.
 
 ![SAML Integration - Submitting your Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-05.png?raw=true)
 
@@ -12,7 +12,7 @@ Now that you've signed and validiated your metadata file, you'll need to complet
 
 3. From the **Select Environment** drop-down, select **TEST** 
 
-4. Next, add the name of _your_ application to the **Application Name** field.
+4. Add the name of _your_ application to the **Application Name** field.
 
 ![SAML Integration - Submitting your Metadata](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/SAML%20Integration%20Images/SAML%20Integration%201.8%20RP%20Connectivity-01.png)
 
