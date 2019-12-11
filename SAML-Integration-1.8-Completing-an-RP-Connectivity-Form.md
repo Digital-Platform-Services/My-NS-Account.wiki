@@ -31,4 +31,4 @@ Send the signed Metadata file and the completed RP Connectivity Form to Digital 
 
 The DPS team will inform you when your metadata file has been successfully loaded into the Nova Scotia Login System and will supply you with the NSLS (IdP) metadata file for use in your application.
 
-If you're planning to integrate with our production environment, you'll need to complete our help desk form. Learn more.
+If you're planning to integrate with our production environment, you'll need to complete our help desk form. Learn more: ![SAML Integration 1.9 Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Integration-1.8-Submitting-your-Metadata-File).
