@@ -33,3 +33,6 @@ The timeframe for turnaround on generating the Certificates are as follows:
 + Production environment (PE) [**Insert Timeframes Here**]
 
 The DPS team will inform you when your metadata file has been successfully loaded into the Nova Scotia Login System and will supply you with the NSLS metadata file for use in your application.
+
+## Next steps
+If you're planning to integrate with our production environment, you'll need to complete a help desk form. Learn more.
