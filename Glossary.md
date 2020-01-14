@@ -1,19 +1,19 @@
-###Credential LOA 
+### Credential LOA 
 Credential Level of Assurance, or LOA, is a relative measure of the strength of the authenticator or authenticators being used to authenticate to a given system. This can range from username and password at LOA2 to strong cryptographic authentication at LOA4.
 
-###Digital Service
+### Digital Service
 The term used to describe what is being accessed and needs to be protected (e.g. NS Online).
 
-###Identity LOA
+### Identity LOA
 Identity Level of Assurance, or LOA, is a relative measure of the strength of assurance that can be placed on an identity claim. Assurance levels correspond directly to the certainty one has with respect to an identity claim.
 
-###OIDC - Open ID Connect
+### OIDC - Open ID Connect
 An authentication layer on top of OAuth 2.0, an authorization framework. The standard is controlled by the OpenID Foundation.
 
-###Relying Party (RP)
+### Relying Party (RP)
 The organization (e.g. government department) that uses (or relies upon) the identity services, e.g. Service Nova Scotia.
 
-###SAML
+### SAML
 Security Assertion Mark-up Language – An Authentication and Authorization standard developed and managed by the OASIS standards body.
 
 ## Public Key Cryptography and Public Key Infrastructure
