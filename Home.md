@@ -19,9 +19,9 @@ The system is currently being used by over 100,000 users (citizen, non-citizen a
 Individuals can create an NSLS username and password to login, while employees can use their Active Directory (STS or Health ADFS) credentials. 
 
 ## What features can the NSLS provide Department Applications?
-The system has many configurable features that Department Applications (further defined as Relying Parties) can choose from.
+In addition to the core authentication and identity management features, the NSLS has many configurable features that Department Applications (further defined as Relying Parties) can choose from.
 
-, in addition to the core authentication and identity management features. These other features include role-based access controls, Relying Party (RP) affiliations and authentication source control (citizen and/or employee).
+These other features include role-based access controls, Relying Party (RP) affiliations and authentication source control (citizen and/or employee).
 
 ## What changes need to be made in order to integrate with the NSLS?
 Relying Parties will need to implement minor front-end changes to their application to allow users to login and logout of the NSLS, as well as to access their profile. With respect to required back end changes, RPs will need to ensure their application is either SAML 2.0 or OIDC compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. 
