@@ -1,9 +1,9 @@
 Welcome to the Nova Scotia Login Service wiki!
 
 ## What is the Nova Scotia Login Service (NSLS)? 
-The Nova Scotia Login System (NSLS) is an Identity and Access Management system (IAM) designed to provide individuals access to Government of Nova Scotia digital services. 
+The NSLS is an Identity and Access Management system (IAM) designed to provide individuals access to Government of Nova Scotia digital services. 
 
-The NSLS provides a single centrally managed credential and identity to users with functionality that includes:
+The NSLS provides a single centrally managed credential and identity to users. NSLS functionality includes:
 
 * account creation
 * authentication
