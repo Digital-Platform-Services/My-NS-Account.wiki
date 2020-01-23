@@ -11,7 +11,7 @@ The NSLS provides a single, centrally managed credential and identity to users. 
 * revocation
 * single sign-on
 * global logout 
-* profile management.
+* profile management
 
 ## Who uses the NSLS?
 The system is currently being used by over 100,000 users (citizen, non-citizen and Government of Nova Scotia employees) who require access to online government services. 
