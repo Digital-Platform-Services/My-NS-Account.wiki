@@ -11,10 +11,13 @@ Identity Level of Assurance, or LOA, is a relative measure of the strength of as
 An authentication layer on top of OAuth 2.0, an authorization framework. The standard is controlled by the OpenID Foundation.
 
 ### Relying Party (RP)
-The organization (e.g. government department) that uses (or relies upon) the identity services, e.g. Service Nova Scotia.
+The organization (e.g. government department) that uses (or relies upon) the identity services, e.g. Nova Scotia Online.
 
 ### SAML
 Security Assertion Mark-up Language – An Authentication and Authorization standard developed and managed by the OASIS standards body.
+
+## Service Provider (SP)
+See Relying Party (RP). These terms are used interchangeably.
 
 ## Public Key Cryptography and Public Key Infrastructure
 
@@ -29,6 +32,28 @@ A public certificate is an electronic document used to prove the ownership of a 
 
 ### Certificate Signing Requests
 Certificate signing request (also CSR or certification request) is a message sent from an applicant to a certificate authority in order to apply for a digital identity certificate. 
+
+### ICAM
+
+### IAM
+
+### Metadata
+
+### IdP
+
+### Digital Certificate
+
+### Signing Certificate
+
+### Encryption Certificate
+
+### Identity Manager (IDM)
+
+### Claim
+
+### Assertion
+
+### Cryptography
 
 ### Learn More
 https://en.wikipedia.org/wiki/Public-key_cryptography
