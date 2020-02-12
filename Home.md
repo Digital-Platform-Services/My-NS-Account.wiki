@@ -1,5 +1,3 @@
-# Integration
-
 ### Intended Audience
 
 The intended audience for this document includes:
