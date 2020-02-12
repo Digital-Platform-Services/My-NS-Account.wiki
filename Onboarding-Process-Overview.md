@@ -19,13 +19,19 @@ Once you receive the certificate, submit the following to DigitalPlatformService
 
 For TE:
 
-* Include a Metadata file that you created and "RP Connectivity form (Select the form type as RP Connectivity form on the first tab )"
-* All documents must be submitted on Friday for deployment on Wednesday
+* Using the [NSLS Connectivity Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20RFC%20Forms.xlsm), select "RP Connectivity Form (CON)" from the *Select Form Type* drop-down on the *Create New Form" tab
+* a Metadata file that you created
 
 For PE:
 
-* Include a Metadata file, "RP Connectivity form" (Select the form type as RP Connectivity form on the first tab ) and "Helpdesk form"
-* All documents must be submitted on Monday for deployment on Sunday
+* Include a Metadata file, "RP Connectivity Form" (Select the form type as RP Connectivity form on the first tab) and
+
+* Complete and submit the [Login Support Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX)
+
+### Timelines
+
+* TE - all documents must be submitted on Friday for deployment on Wednesday
+* PE - ll documents must be submitted on Monday for deployment on Sunday
 
 ***
 ## Phase 3
