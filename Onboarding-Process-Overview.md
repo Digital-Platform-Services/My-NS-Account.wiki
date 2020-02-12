@@ -1,6 +1,3 @@
-To integrate your application with our Identity solution, please follow these steps.
-
-
 ## Phase 1
 
 1. Generate Certificate Signing Request (.CSR) files for signing and encryption. Separate CSRs must be generated for both Test and Production environments.
