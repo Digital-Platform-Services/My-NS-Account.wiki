@@ -9,4 +9,4 @@ The intended audience for this document includes:
 
 ## Wiki Highlights
 
-* (Onboarding Process Overview)[https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview]
+* [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
