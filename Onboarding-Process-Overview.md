@@ -6,8 +6,8 @@
 
 **Timelines**
 
-* For Test Environment (**TE**): submit the request by Friday and certificates are generated on Wednesday
-* For Production Environment (**PE**): submit the request by Monday and certificates are generated on Sunday
+* For Test Environment (**TE**): requests submitted by Friday will have certifcates back on Wednesday
+* For Production Environment (**PE**): requests submitted by Monday will have certifcates back on Sunday
 
 
 
