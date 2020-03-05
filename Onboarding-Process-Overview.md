@@ -6,8 +6,8 @@
 
 **Timelines**
 
-* For Test Environment (**TE**) allow minimum a week
-* For Production Environment (**PE**) allow minimum of 10 days 
+* For Test Environment (**TE**): submit the request by Friday and certificates are generated on Wednesday
+* For Production Environment (**PE**): submit the request by Monday and certificates are generated on Sunday
 
 
 
@@ -29,8 +29,8 @@ drop-down on the *Create New Form" tab. *Select Environment*: PROD
 
 **Timelines**
 
-* TE - all documents must be submitted on Friday for deployment on Wednesday
-* PE - ll documents must be submitted on Monday for deployment on Sunday
+* TE - documents must be submitted on Friday for deployment on Wednesday
+* PE - documents must be submitted on Monday for deployment on Sunday
 
 
 
