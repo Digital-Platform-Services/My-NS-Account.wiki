@@ -6,8 +6,8 @@
 
 **Timelines**
 
-* For Test Environment (**TE**) allow minimum a week
-* For Production Environment (**PE**) allow minimum of 10 days 
+* TE - documents must be submitted on Friday for deployment on Wednesday
+* PE - documents must be submitted on Monday for deployment on Sunday
 
 
 
