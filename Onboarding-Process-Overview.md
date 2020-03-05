@@ -29,8 +29,8 @@ drop-down on the *Create New Form" tab. *Select Environment*: PROD
 
 **Timelines**
 
-* TE - all documents must be submitted on Friday for deployment on Wednesday
-* PE - ll documents must be submitted on Monday for deployment on Sunday
+* TE - documents must be submitted on Friday for deployment on Wednesday
+* PE - documents must be submitted on Monday for deployment on Sunday
 
 
 
