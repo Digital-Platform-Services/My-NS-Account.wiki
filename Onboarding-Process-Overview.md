@@ -6,8 +6,8 @@
 
 **Timelines**
 
-* TE - documents must be submitted on Friday for deployment on Wednesday
-* PE - documents must be submitted on Monday for deployment on Sunday
+* For Test Environment (**TE**) allow minimum a week
+* For Production Environment (**PE**) allow minimum of 10 days 
 
 
 
@@ -29,8 +29,8 @@ drop-down on the *Create New Form" tab. *Select Environment*: PROD
 
 **Timelines**
 
-* TE - documents must be submitted on Friday for deployment on Wednesday
-* PE - documents must be submitted on Monday for deployment on Sunday
+* TE - all documents must be submitted on Friday for deployment on Wednesday
+* PE - ll documents must be submitted on Monday for deployment on Sunday
 
 
 
