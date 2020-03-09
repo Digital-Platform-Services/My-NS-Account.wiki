@@ -12,7 +12,7 @@ The following attributes will be a part of all SAML user authentication response
 |middleName|_(Optional)_ User’s Middle Name.|
 |email|Confirmed Email address of the user.|
 
-# Internal Users Assertions
+# Internal User Assertions
 
 The following attributes will be a part of all Province of Nova Scotia (NS Health and Government of Nova Scotia) SAML user authentication responses.
 
