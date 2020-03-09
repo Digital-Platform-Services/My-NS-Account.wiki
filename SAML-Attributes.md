@@ -1,6 +1,7 @@
 # General
 
 | Attribute | Descripton | 
+|-----------|------------|
 | NameID |	While not appearing as an attribute but rather as an element on its own, the NameID is the unique identifier (GUID) for user for that particular RP. The GUID generated for each user of the NSLS is 256 bits long and returned in a hexadecimal representation of 64 digits. 
 
 Some examples: 
@@ -16,5 +17,7 @@ fdff5da32ab57eeac36da7cb9995dc212ae8405bf98dd19f9c7fce1951e8a8c0
 |email|Confirmed Email address of the user.|
 
 #Internal Users
+| Attribute | Descripton | 
+|-----------|------------|
 |MemberOf|(Optional) A list of Active Directory group names to which the users belongs. These groups need to be set up under the NSAuth Active Directory application group. 
 Other Attributes may be pulled from Active Directory as required under the PIA your application.|
