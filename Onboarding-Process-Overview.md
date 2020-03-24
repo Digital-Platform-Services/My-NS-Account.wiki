@@ -25,7 +25,7 @@ For PE:
 * Using the [NSLS Connectivity Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20RFC%20Forms.xlsm), select "RP Connectivity Form (CON)" from the *Select Form Type* 
 drop-down on the *Create New Form" tab. *Select Environment*: PROD
 * a Metadata file that you created
-* Complete and submit the [Login Support Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX)
+* Complete and submit the **[Login Support Helpdesk Form]**(https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX)
 
 **Timelines**
 
