@@ -33,7 +33,7 @@ drop-down on the *Create New Form" tab. *Select Environment*: PROD
 * PE - documents must be submitted on Monday for deployment on Sunday
 
 ***
-Once your application metadata has been received and integrated, the NSLS team rep will provide the *IdP Metadata* file your application will need to facilitate secure communicate with the NSLS.
+Once your application metadata has been received and integrated, an NSLS specialist will provide the *IdP Metadata* file your application will need to facilitate secure communicate with the NSLS.
 ***
 
 ## Phase 3
