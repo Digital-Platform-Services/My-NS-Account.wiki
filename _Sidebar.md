@@ -1,15 +1,7 @@
-* [consectetur adipiscing elit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
-* [Nullam efficitur lacus id aliquam posuere](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
-* [Proin diam felis, fringilla eget fringilla eu, cursus in magna](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
-* [Morbi et semper odio](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
-* [Fusce accumsan ante mi, commodo ullamcorper nibh posuere ut](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
-* [Mauris gravida pharetra rhoncus](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
-* [Sed tellus felis, cursus eu posuere non, vestibulum ac mauris](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+# NS Metadata Toolkit
 ***
-* Aliquam commodo eros tortor, et blandit sapien luctus in
-* Maecenas tempus egestas ante nec vestibulum
-* Interdum et malesuada fames ac ante ipsum primis in faucibus
-* Aenean venenatis in augue vel varius
-* Nullam non ante sit amet ex luctus iaculis in at nunc
-* Sed at sem eget quam bibendum ultrices at venenatis felis
-* Aenean ultrices a enim non rutrum
+* [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+* [Generating Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+* [Creating Java Keystore (JKS) and PKCS12 (P12) Containers](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+* [Validating and Signing SAML Metadata Files](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+* [Validating and Signing OIDC Metadata Files](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
