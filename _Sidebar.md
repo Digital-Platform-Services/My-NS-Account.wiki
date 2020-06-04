@@ -1,5 +1,5 @@
 * [consectetur adipiscing elit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
-* Nullam efficitur lacus id aliquam posuere
+* [Nullam efficitur lacus id aliquam posuere](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 * Proin diam felis, fringilla eget fringilla eu, cursus in magna
 * Morbi et semper odio
 * Fusce accumsan ante mi, commodo ullamcorper nibh posuere ut
