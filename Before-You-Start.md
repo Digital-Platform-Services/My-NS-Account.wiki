@@ -17,7 +17,7 @@
 
 ## Integration into a Net-New System
 
-+ It’s always easier to start with a fresh and new application. Be sure to allow for the storage of the RPID from the NSLS in your user record and treat it as the identifying factor for any user authenticated through the NSLS. 
+It’s always easier to start with a fresh and new application. Be sure to allow for the storage of the RPID from the NSLS in your user record and treat it as the identifying factor for any user authenticated through the NSLS. 
 
 ## Integration into a Pre-Existing System
 
