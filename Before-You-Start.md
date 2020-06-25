@@ -30,7 +30,9 @@ It’s always easier to start with a fresh and new application. Be sure to allow
 ## User Attribute Update
 
 + At any time, a user may update one of various user attributes (See Attributes List) in the NSLS. Depending on your application, this may have various down stream effects that you want to consider. 
+
 + Updates to user attributes will not affect the RPID assigned to the user or your application. 
+
 + If you are a SAML user and your support this functionality, you can expect an update via SAML change notify message (ChangeNotifyService) informing your application of changes to a particular user record identified by RPID. There may be a business imperative to keep the user record in your application up to date and you should do so accordingly based on these update messages. 
 
 ## User Revocation / Termination of Service 
