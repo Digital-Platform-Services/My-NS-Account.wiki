@@ -41,7 +41,7 @@ It’s always easier to start with a fresh and new application. Be sure to allow
 
 + User severs their relationship with your application
 
-    + the NSLS will retain the user record but the RPID that is associated with your application will be disposed of. If your application is set up to receive SAML user revocation notices, you will receive a message when this happens informing you to revoke the user with a given RPID. If the user attempts to access your application again, a new RPID will be generated and passed along. Identity resolution may be required to match the new RPID to the previous record (if present) or a new user record will need to be generated in your application. 
+    + The NSLS will retain the user record but the RPID that is associated with your application will be disposed of. If your application is set up to receive SAML user revocation notices, you will receive a message when this happens informing you to revoke the user with a given RPID. If the user attempts to access your application again, a new RPID will be generated and passed along. Identity resolution may be required to match the new RPID to the previous record (if present) or a new user record will need to be generated in your application. 
 
 + User deletes their NSLS profile entirely
 
