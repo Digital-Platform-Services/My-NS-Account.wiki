@@ -30,7 +30,7 @@ It’s always easier to start with a fresh and new application. Be sure to allow
 
 ## User Attribute Update
 
-+ At any time, a user may update one of various user attributes (See Attributes List) in the NSLS. Depending on your application, this may have various down stream effects that you want to consider. 
++ At any time, a user may update one of various user attributes see **[Attributes List](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)** in the NSLS. Depending on your application, this may have various down stream effects that you want to consider. 
 
 + Updates to user attributes will not affect the RPID assigned to the user or your application. 
 
