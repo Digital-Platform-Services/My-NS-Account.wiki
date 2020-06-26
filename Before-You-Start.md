@@ -40,7 +40,7 @@ Identity resolution is a key element. You will need a way to map a user from the
 
 ## User Revocation / Termination of Service 
 
-At any time, a user of the NSLS may either sever their relationship with your application or delete their profile entirely. 
+At any time, a user of the NSLS may either (1) sever their relationship with your application or (2) delete their profile entirely. 
 
 1. User severs their relationship with your application
 
