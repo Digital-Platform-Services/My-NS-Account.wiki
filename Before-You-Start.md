@@ -2,13 +2,13 @@
 
 ## General Considerations
 
-+ The name of your application and a short, one (1) line description of it in both French and English. This will allow users of both languages to identify your application in the NSLS.
-
 + The NSLS uses a persistent identifier for each user for each system integrated to the NSLS. Sometimes called the RPID, it takes the form of a sixty-four (64) digit hexadecimal number and appears as the NameID in SAML or Subject (sub) in OIDC. This must be stored in your application to identify the user when they authenticate. The RPID will stay consistent for the user even if they change their name, username or email address. The only time that it changes is if their account is deleted or they choose to revoke access to your service through the NSLS. 
 
 + Attribute mapping must happen between the NSLS and your application. This equates to taking the list of all attributes supplied by the NSLS and mapping them to your application taking into account data types and size limitations between the two systems. **[The complete list of attributes supplied by the NSLS can be found here](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)**.
 
 + A link to the NSLS user profile (or Active Directory profile) is made available as an attribute to all user authentications. You may wish to share this link in your application to allow the user to update their user profile in the NSLS and subsequently your application. It should be noted that few if any attributes stored in Active Directory identities are editable for the user but the link will at least provide the user with an idea of where their identity information is stored should they wish to update this information through an internal update to their Active Directory profile. 
+
++ The NSLS is available in both English and French languages. Provide the name of your application and a short, one (1) line description of it in both French and English. This will allow users of both languages to identify your application in the NSLS.
 
 ## New User Provisioning
 
