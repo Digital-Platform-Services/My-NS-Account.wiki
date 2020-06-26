@@ -34,17 +34,17 @@ It’s always easier to start with a fresh and new application. Be sure to allow
 
 + Updates to user attributes will not affect the RPID assigned to the user or your application. 
 
-+ If you are a SAML user and your support this functionality, you can expect an update via SAML change notify message (ChangeNotifyService) informing your application of changes to a particular user record identified by RPID. There may be a business imperative to keep the user record in your application up to date and you should do so accordingly based on these update messages. 
++ If you are a SAML user and your application supports this functionality, you can expect an update via a SAML change notify message (ChangeNotifyService) informing your application of changes to a particular user record identified by RPID. There may be a business imperative to keep the user record in your application up to date and you should do so accordingly based on these update messages. 
 
 ## User Revocation / Termination of Service 
 
-+ At any time, a user of the NSLS may either sever their relationship with your application or delete their profile entirely. 
+At any time, a user of the NSLS may either sever their relationship with your application or delete their profile entirely. 
 
-+ User severs their relationship with your application
+1. User severs their relationship with your application
 
     + The NSLS will retain the user record but the RPID that is associated with your application will be disposed of. If your application is set up to receive SAML user revocation notices, you will receive a message when this happens informing you to revoke the user with a given RPID. If the user attempts to access your application again, a new RPID will be generated and passed along. Identity resolution may be required to match the new RPID to the previous record (if present) or a new user record will need to be generated in your application. 
 
-+ User deletes their NSLS profile entirely
+2. User deletes their NSLS profile entirely
 
     + The NSLS user record will be purged from the system and all relationships between federated applications and that user will be severed. If your application is set up to receive SAML user revocation notices (ManageNameIDService), you will receive a message when this happens informing you to revoke the user with a given RPID. If the user creates a new NSLS identity and attempts to access your application again, a new RPID will be generated and passed along. Identity resolution may be required to match the new RPID to the previous record (if present) or a new user record will need to be generated in your application. 
 
