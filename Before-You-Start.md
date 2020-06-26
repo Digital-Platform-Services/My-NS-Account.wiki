@@ -22,7 +22,9 @@ It’s always easier to start with a fresh and new application. Be sure to allow
 
 ## Integration into a Pre-Existing System
 
-Identity resolution is a key element. You will need a way to map a user from the NSLS to an already existing user record in your application. In all cases, we highly suggest you map the user in your application to NSLS using the RPID and that you first check for a matching RPID in your system when looking up an authenticated user. If no RPID is found in your system, here are a few different approaches but please note that this is not a one size fits all approach, depending on your business needs, there may be additional requirements or restrictions.
+Identity resolution is a key element. 
+
+You will need a way to map a user from the NSLS to an already existing user record in your application. In all cases, we highly suggest you map the user in your application to NSLS using the RPID and that you first check for a matching RPID in your system when looking up an authenticated user. If no RPID is found in your system, here are a few different approaches but please note that this is not a one size fits all approach, depending on your business needs, there may be additional requirements or restrictions.
 
 + **Email Mapping** – if your system has an email address on file, this may be the easiest method. Simply have the user authenticate to the NSLS then match the authenticated user’s email address to the email address on file and attach the RPID for the user to your application’s user record.
 
