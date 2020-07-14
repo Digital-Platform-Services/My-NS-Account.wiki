@@ -1,8 +1,7 @@
 ## Intended Audience
 
 The intended audience for this document includes:
-* Relying Party Architects, Integrators and Developers;
-* Relying Party Business stakeholders.
+* Relying Party Architects, Integrators, Developers and Business stakeholders
 
 ## Wiki Highlights
 
