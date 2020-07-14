@@ -24,4 +24,13 @@ The intended audience for this document includes:
 10. [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.9-SAML-Integration-%E2%80%93-Completing-the-Helpdesk-Form)
 
 ### OIDC 1.0 Integration Guide
-* [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.0-OIDC-Integration-%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%E2%80%93-Introduction)
+1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.0-OIDC-Integration-%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%E2%80%93-Introduction)
+2. [Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.1-OIDC-Integration-%E2%80%93-Overview)
+3. [Technology Options](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.2-OIDC-Integration-%E2%80%93-Technology-Options)
+4. [Metadata Specifications](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.3-OIDC-Integration-%E2%80%93-Metadata-Specifications)
+5. [Example Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.4-OIDC-Integration-%E2%80%93-Example-Metadata)
+6. [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.5-OIDC-Integration-%E2%80%93-NSLS-IDP-Metadata)
+
+
+
+
