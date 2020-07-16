@@ -1,3 +1,5 @@
+[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+
 ## Phase 1
 
 1. Generate Certificate Signing Request (.CSR) files for signing and encryption. Separate CSRs must be generated for both Test and Production environments.
