@@ -3,14 +3,12 @@
 The intended audience for this document includes:
 * Relying Party Architects, Integrators, Developers and Business stakeholders
 
-## Wiki Highlights
-
 ### Before You Start
 * [NSLS Integration Considerations](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Before-You-Start)
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
 
-### SAML 2.0 Integration Guide
+## SAML 2.0 Integration Guide
 1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.0-SAML-Integration-%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%E2%80%93-Introduction)
 2. [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.1-SAML-Integration-%E2%80%93-What-You-Need)
 3. [Loading the NS Metadata Toolkit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.2-SAML-Integration-%E2%80%93-Loading-NS-Metadata-Toolkit)
@@ -22,7 +20,7 @@ The intended audience for this document includes:
 9. [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.8-SAML-Integration-%E2%80%93-Completing-an-RP-Connectivity-Form)
 10. [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.9-SAML-Integration-%E2%80%93-Completing-the-Helpdesk-Form)
 
-### OIDC 1.0 Integration Guide
+## OIDC 1.0 Integration Guide
 1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.0-OIDC-Integration-%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%E2%80%93-Introduction)
 2. [Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.1-OIDC-Integration-%E2%80%93-Overview)
 3. [Technology Options](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.2-OIDC-Integration-%E2%80%93-Technology-Options)
