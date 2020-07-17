@@ -1,7 +1,6 @@
-## Intended Audience
+### Intended Audience
 
-The intended audience for this document includes:
-* Relying Party Architects, Integrators, Developers and Business stakeholders
+The intended audience for the documentation includes Relying Party Architects, Integrators, Developers and Business stakeholders.
 
 ### Before You Start
 * [NSLS Integration Considerations](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Before-You-Start)
