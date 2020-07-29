@@ -7,6 +7,9 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
 
+## Cryptographic Requirements
+1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Cryptographic-Requirements)
+
 ## SAML 2.0 Integration Guide
 1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.0-SAML-Integration-%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%E2%80%93-Introduction)
 2. [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.1-SAML-Integration-%E2%80%93-What-You-Need)
