@@ -1,6 +1,6 @@
 [`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 	
-What is the NS Metadata Toolkit (the Toolkit)? 
+What is the 2Keys Client Toolkit (the Toolkit)? 
 
 The Toolkit is a Java-based application that runs in your web browser; allowing you to generate the files you'll need to integration with the NSLS. 
 
