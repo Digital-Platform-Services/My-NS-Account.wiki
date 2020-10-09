@@ -37,7 +37,4 @@ Now that you've generated your private keys and CSR files, you'll need to comple
 |Encryption Certificate | _AppNameUniqueID_-enc.pem|
 
 ### Timeframe
-The timeframe for turnaround on generating the Certificates are generally 3 business days. 
-
-## Next steps
-Create a KeyStore for your application.
+The timeframe for turnaround on generating the Certificates are generally 3 business days.
