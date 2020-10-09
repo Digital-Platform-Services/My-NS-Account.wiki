@@ -1,3 +1,5 @@
+[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+
 ## NSLS IDP Metadata
 The IDP metadata for the Nova Scotia Login Services can be found at the following
 links.
