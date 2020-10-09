@@ -19,6 +19,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 ## SAML 2.0 Integration Guide
 1. [Introduction to SAML](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-SAML)
+2. [SAML Attributes](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)
 2. [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
 3. [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
 
