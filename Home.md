@@ -24,11 +24,11 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 
 ## OIDC 1.0 Integration Guide
-1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Introduction)
+1. [Introduction to OIDC](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-OIDC)
 2. [Integration Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Integration-Overview)
-3. [Technology Options](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Technology-Options)
+3. [Technology Options for OIDC](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Technology-Options-for-OIDC)
 4. [Metadata Specifications](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Metadata-Specifications)
-5. [Example Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Example-Metadata)
+5. [Example OIDC Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Example-OIDC-Metadata)
 6. [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-NSLS-IDP-Metadata)
 
 
