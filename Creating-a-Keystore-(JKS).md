@@ -58,6 +58,3 @@ Java KeyStore | _AppName_-_UniqueID_-Combined-mykeystore.jks | Contains Signing 
 
 ### Important
 **It is important to keep your keystore file in a secure location**.
-
-## Next Steps
-Creating the SAML metadata file
