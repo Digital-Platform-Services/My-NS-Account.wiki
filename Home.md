@@ -8,7 +8,12 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
 
 ## Cryptographic Requirements
-1. [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Cryptographic-Requirements)
+1. [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
+2. [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/What-you-Need)
+3. [Loading the Metadata Toolkit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Loading-the-Metadata-Toolkit)
+4. [Generating Private Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
+5. [Creating a Keystore (JKS)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS))
+6. [Creating a Keystore (PKCS12)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
 
 ## SAML 2.0 Integration Guide
 1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.0-SAML-Integration-%E2%80%93-Introduction)
