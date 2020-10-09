@@ -16,9 +16,9 @@ The intended audience for the documentation includes Relying Party Architects, I
 6. [Creating a Keystore (PKCS12)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
 
 ## SAML 2.0 Integration Guide
-1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.0-SAML-Integration-%E2%80%93-Introduction)
-2. [Creating a Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.6-SAML-Integration-%E2%80%93-Creating-a-Metadata-File)
-3. [Signing a Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.7-SAML-Integration-%E2%80%93-Signing-a-Metadata-File)
+1. [Introduction to SAML](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-SAML)
+2. [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
+3. [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
 
 ## OIDC 1.0 Integration Guide
 1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.0-OIDC-Integration-%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%E2%80%93-Introduction)
