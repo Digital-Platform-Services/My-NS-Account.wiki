@@ -1,3 +1,5 @@
+[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+
 ### About Single Sign-on and Metadata
 
 In order for Single Sign-on to work it requires the agreement of two parties to allow their servers to pass information between one another. This agreement takes the form of a metadata file exchange whereby the **identity provider** (**IdP**) defines how a party that wishes to access user identity information may communicate it. In exchange the party that wishes to consume the user identity (_your application_, also known as a **relying party** (**RP**)) also provides communication details explaining how the IdP may return the requested information to it. 
