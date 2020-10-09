@@ -1,3 +1,5 @@
+[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+
 ## Confidential Client
 There are several certified Confidential Client implementations available. The list can
 be found on the OpenID Foundation website at
