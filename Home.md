@@ -7,6 +7,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
 
+
 ## Cryptographic Requirements
 1. [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
 2. [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/What-you-Need)
@@ -15,18 +16,21 @@ The intended audience for the documentation includes Relying Party Architects, I
 5. [Creating a Keystore (JKS)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS))
 6. [Creating a Keystore (PKCS12)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
 
+
 ## SAML 2.0 Integration Guide
 1. [Introduction to SAML](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-SAML)
 2. [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
 3. [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
 
+
 ## OIDC 1.0 Integration Guide
-1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.0-OIDC-Integration-%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%C2%AD%E2%80%93-Introduction)
-2. [Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.1-OIDC-Integration-%E2%80%93-Overview)
-3. [Technology Options](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.2-OIDC-Integration-%E2%80%93-Technology-Options)
-4. [Metadata Specifications](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.3-OIDC-Integration-%E2%80%93-Metadata-Specifications)
-5. [Example Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.4-OIDC-Integration-%E2%80%93-Example-Metadata)
-6. [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.5-OIDC-Integration-%E2%80%93-NSLS-IDP-Metadata)
+1. [Introduction](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Introduction)
+2. [Integration Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Integration-Overview)
+3. [Technology Options](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Technology-Options)
+4. [Metadata Specifications](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Metadata-Specifications)
+5. [Example Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Example-Metadata)
+6. [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-NSLS-IDP-Metadata)
+
 
 ## NSLS Forms
 1. [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
