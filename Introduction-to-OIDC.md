@@ -1,3 +1,5 @@
+[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+
 ## Purpose
 The purpose of this document is to help Government of Nova Scotia Departments and
 Agencies to successfully integrate their program’s on-line service applications with the
