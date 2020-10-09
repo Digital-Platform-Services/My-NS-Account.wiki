@@ -29,6 +29,6 @@ The intended audience for the documentation includes Relying Party Architects, I
 6. [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.5-OIDC-Integration-%E2%80%93-NSLS-IDP-Metadata)
 
 ## NSLS Forms
-1. [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.4-SAML-Integration-%E2%80%93-Completing-a-CSR-Form)
-2. [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.8-SAML-Integration-%E2%80%93-Completing-an-RP-Connectivity-Form)
-3. [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.9-SAML-Integration-%E2%80%93-Completing-the-Helpdesk-Form)
+1. [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
+2. [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-RP-Connectivity-Form)
+3. [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-the-Helpdesk-Form)
