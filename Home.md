@@ -7,11 +7,6 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
 
-## NSLS Forms
-1. [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.4-SAML-Integration-%E2%80%93-Completing-a-CSR-Form)
-2. [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.8-SAML-Integration-%E2%80%93-Completing-an-RP-Connectivity-Form)
-3. [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.9-SAML-Integration-%E2%80%93-Completing-the-Helpdesk-Form)
-
 ## Cryptographic Requirements
 1. [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
 2. [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/What-you-Need)
@@ -32,3 +27,8 @@ The intended audience for the documentation includes Relying Party Architects, I
 4. [Metadata Specifications](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.3-OIDC-Integration-%E2%80%93-Metadata-Specifications)
 5. [Example Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.4-OIDC-Integration-%E2%80%93-Example-Metadata)
 6. [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2.5-OIDC-Integration-%E2%80%93-NSLS-IDP-Metadata)
+
+## NSLS Forms
+1. [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.4-SAML-Integration-%E2%80%93-Completing-a-CSR-Form)
+2. [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.8-SAML-Integration-%E2%80%93-Completing-an-RP-Connectivity-Form)
+3. [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.9-SAML-Integration-%E2%80%93-Completing-the-Helpdesk-Form)
