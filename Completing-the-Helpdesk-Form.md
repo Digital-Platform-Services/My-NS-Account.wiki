@@ -1,3 +1,5 @@
+[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+
 ## About Support
 
 The Helpdesk workbook is used for establishing the L1 and L2 support; 
