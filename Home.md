@@ -9,31 +9,31 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 
 ## Cryptographic Requirements
-1. [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
-2. [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/What-you-Need)
-3. [Loading the Client Toolkit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Loading-the-Client-Toolkit)
-4. [Generating Private Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
-5. [Creating a Keystore (JKS)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS))
-6. [Creating a Keystore (PKCS12)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
+* [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
+* [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/What-you-Need)
+* [Loading the Client Toolkit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Loading-the-Client-Toolkit)
+* [Generating Private Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
+* [Creating a Keystore (JKS)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS))
+* [Creating a Keystore (PKCS12)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
 
 
 ## SAML 2.0 Integration Guide
-1. [Introduction to SAML](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-SAML)
-2. [SAML Attributes](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)
-2. [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
-3. [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
+* [Introduction to SAML](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-SAML)
+* [SAML Attributes](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)
+* [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
+* [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
 
 
 ## OIDC 1.0 Integration Guide
-1. [Introduction to OIDC](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-OIDC)
-2. [Integration Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Integration-Overview)
-3. [Technology Options for OIDC](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Technology-Options-for-OIDC)
-4. [Metadata Specifications](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Metadata-Specifications)
-5. [Example OIDC Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Example-OIDC-Metadata)
-6. [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-NSLS-IDP-Metadata)
+* [Introduction to OIDC](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-OIDC)
+* [Integration Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Integration-Overview)
+* [Technology Options for OIDC](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Technology-Options-for-OIDC)
+* [Metadata Specifications](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-Metadata-Specifications)
+* [Example OIDC Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Example-OIDC-Metadata)
+* [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-NSLS-IDP-Metadata)
 
 
 ## NSLS Forms
-1. [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
-2. [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-RP-Connectivity-Form)
-3. [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-the-Helpdesk-Form)
+*  [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
+*  [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-RP-Connectivity-Form)
+*  [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-the-Helpdesk-Form)
