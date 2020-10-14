@@ -24,15 +24,11 @@ With the Toolkit loaded into your web browser, the next steps will show you how 
 
 4. In the **Encryption Key** section, enter a strong password for your **Key Password** and re-enter it in the following **Confirm Password** field
 
-5. Once the form is completed as per below, click **Create Keys**
-
+5. Once the form is completed as per below, click **Create Keys**: your browser initiate a .zip file download of both the Keys and CSRs. Save this file to your computer.
 
 ![Cryptography 2KEYS Client Tools](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-01.png)
 
-
-After clicking 'Create Keys' your browser initiate a .zip file download of both the Keys and CSRs: save this file to your computer.
-
-Next, open File Explorer (My Computer) and navigate to the folder where the .zip file was saved. 
+6. Next, open File Explorer (My Computer) and navigate to the folder where the .zip file was saved. 
 
 ![Cryptography private keys and CSR files](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-02.png)
 
@@ -47,7 +43,11 @@ Signing	Private Key | _AppName_-_UniqueID_-sign.key | Digitally sign a SAML mess
 Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encrypting
 Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
 
+***
+
 Remember, **it is critical to keep both private keys safe!** Store your private key files and their passwords in a secure location.
+
+***
 
 ### Next
 Creating a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
