@@ -51,8 +51,7 @@ Signing	Private Key | _AppName_-_UniqueID_-sign.key | Digitally sign a SAML mess
 Encryption CSR | _AppName_-_UniqueID_-enc.csr | Request a certificate for encrypting
 Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML message
 
-### Important
-**It is important to keep both private keys safe!** Store your private key files and their passwords in a secure location.
+Remember, **it is critical to keep both private keys safe!** Store your private key files and their passwords in a secure location.
 
 ### Next
 Creating a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
