@@ -53,3 +53,6 @@ Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML messag
 
 ### Important
 **It is important to keep both private keys safe!** Store your private key files and their passwords in a secure location.
+
+### Next
+Creating a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
