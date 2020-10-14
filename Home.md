@@ -1,8 +1,6 @@
-### Intended Audience
-
 The intended audience for the documentation includes Relying Party Architects, Integrators, Developers and Business stakeholders.
 
-### Before You Start
+## Before You Start
 * [NSLS Integration Considerations](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Before-You-Start)
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
@@ -15,11 +13,10 @@ The intended audience for the documentation includes Relying Party Architects, I
 * Creating a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
 
 
-## SAML 2.0 Integration Guide
-* [Introduction to SAML](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-SAML)
-* [SAML Attributes](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)
-* [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
-* [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
+## NSLS Forms
+*  [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
+*  [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-RP-Connectivity-Form)
+*  [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-the-Helpdesk-Form)
 
 
 ## OIDC 1.0 Integration Guide
@@ -31,7 +28,8 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [NSLS IdP Metadata](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/OIDC-NSLS-IDP-Metadata)
 
 
-## NSLS Forms
-*  [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
-*  [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-RP-Connectivity-Form)
-*  [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-the-Helpdesk-Form)
+## SAML 2.0 Integration Guide
+* [Introduction to SAML](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-SAML)
+* [SAML Attributes](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)
+* [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
+* [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
