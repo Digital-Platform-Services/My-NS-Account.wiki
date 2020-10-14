@@ -14,7 +14,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 
 ## NSLS Forms
-*  [Completing a CSR Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
+*  [Completing a Certificate Signing Request (CSR) Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-CSR-Form)
 *  [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-RP-Connectivity-Form)
 *  [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-the-Helpdesk-Form)
 
