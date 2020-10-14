@@ -12,11 +12,11 @@ After completing these next steps, public/private key-pairs will be generated. I
 ***
 
 
-### Generating your Certificate Signing Requests and Private Keys
+### Generating Private Keys and Certificate Signing Requests
 
 With the Toolkit loaded into your web browser, the next steps will show you how to generate private keys and Certificate signing requests (CSRs). The Toolkit will generate 2 private key (._key_) and 2 Certificate signing request (._csr_) files.
 
-1. From the Toolkit, select the **Generate Keys and CSRs** tab
+1. From the Toolkit, select the **Keys and CSRs** tab
 
 2. Enter the **Common Name** of your application. This should be the name of your application, for example, _NS_Online_ or _NSOnlineDev_ or _Nova Scotia Online_
 
@@ -24,25 +24,21 @@ With the Toolkit loaded into your web browser, the next steps will show you how 
 
 4. In the **Encryption Key** section, enter a strong password for your **Key Password** and re-enter it in the following **Confirm Password** field
 
-5. Once the form is completed as per below, click **Generate**
+5. Once the form is completed as per below, click **Create Keys**
 
 
-![SAML Integration 1.3 Loading NS Metadata Toolkit-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-01.png?raw=true)
+![Cryptography 2KEYS Client Tools](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-01.png)
 
 
-After clicking 'Generate' you should get a message noting both the Keys and CSRs were successfully generated and saved to your computer.
+After clicking 'Create Keys' your browser initiate a .zip file download of both the Keys and CSRs: save this file to your computer.
 
+Next, open File Explorer (My Computer) and navigate to the folder where the .zip file was saved. 
 
-![SAML Integration 1.3 Loading NS Metadata Toolkit-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-02.png?raw=true)
-
-Next, open File Explorer (My Computer) and navigate to the folder noted on the screen. The folder should be:  
-> C:\Users\<Username>\2K-Toolkit\
-
-![SAML Integration 1.3 Loading NS Metadata Toolkit-03](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-03.png?raw=true)
+![Cryptography private keys and CSR files](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-02.png)
 
 ## Generated Files
 
-Inside the folder, you should now have 4 files: 
+Inside the zip file, you should now have 4 files: 
 
 File Type | File Name Format | Usage
 --- | --- | ---
