@@ -20,9 +20,9 @@ With the Toolkit loaded into your web browser, the next steps will show you how 
 
 2. Enter the **Common Name** of your application. This should be the name of your application, for example, _NS_Online_ or _NSOnlineDev_ or _Nova Scotia Online_
 
-3. In the **Signing Key** section, enter a strong password for your **Key Password** and re-enter it in the following **Confirm Password** field
+3. In the **Signing Key** section, enter a strong password for your **Key Password** and re-enter it in the following **Confirm Password** field. Ensure your Signing Key password is stored in a secure location.
 
-4. In the **Encryption Key** section, enter a strong password for your **Key Password** and re-enter it in the following **Confirm Password** field
+4. In the **Encryption Key** section, enter a strong password for your **Key Password** and re-enter it in the following **Confirm Password** field. Ensure your Encryption Key password is stored in a secure location.
 
 5. Once the form is completed as per below, click **Create Keys**: your browser initiate a .zip file download of both the Keys and CSRs. Save this file to your computer.
 
@@ -45,7 +45,7 @@ Encryption Private Key | _AppName_-_UniqueID_-enc.key | Decrypting a SAML messag
 
 ***
 
-Remember, **it is critical to keep both private keys safe!** Store your private key files and their passwords in a secure location.
+Remember, **it is critical to keep both private keys safe!** Store your Signing and Encryption private key files and their passwords in a secure location.
 
 ***
 
