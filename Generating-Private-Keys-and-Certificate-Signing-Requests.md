@@ -1,6 +1,6 @@
 [`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-**IMPORTANT**
+### IMPORTANT
 
 After completing these next steps, public/private key-pairs will be generated. It is important that you **safeguard your private keys**. Store private keys in a secure location. 
 
