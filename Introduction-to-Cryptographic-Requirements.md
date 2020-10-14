@@ -6,6 +6,6 @@ In order to connect your application to the NSLS there are several cryptographic
 
 ## What you need
 
-Using our [2Keys Client Tools application](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools), you'll be able to generate **Private Keys** and **Certificate Signing Requests** (CSRs): one of each for digital signing and encryption. 
+Using the [2Keys Client Tools application](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools), you'll be able to generate **Private Keys** and **Certificate Signing Requests** (CSRs): one of each for digital signing and encryption. 
 
 
