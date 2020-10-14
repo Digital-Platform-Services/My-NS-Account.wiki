@@ -2,7 +2,7 @@
 
 **IMPORTANT**
 
-After completing these next steps, public/private key-pairs will be generated. It is important that you safeguard your private keys. Store private keys in a secure location. 
+After completing these next steps, public/private key-pairs will be generated. It is important that you **safeguard your private keys**. Store private keys in a secure location. 
 
 
 ***
