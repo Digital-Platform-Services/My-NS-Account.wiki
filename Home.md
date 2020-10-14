@@ -10,8 +10,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 ## Cryptographic Requirements
 * [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
-* [What you need](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/What-you-Need)
-* [Loading the Client Toolkit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Loading-the-Client-Toolkit)
+* [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools)
 * [Generating Private Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
 * [Creating a Keystore (JKS)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS))
 * [Creating a Keystore (PKCS12)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
