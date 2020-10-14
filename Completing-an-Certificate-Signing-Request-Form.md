@@ -1,6 +1,6 @@
 [`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-Now that you've generated your private keys and CSR files, you'll need to complete the CSR form.
+After you've generated your private keys and CSR files, you'll need to complete the Certificate Signing Request form.
 
 1. Open [NSLS RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20RFC%20Forms.xlsm) in Excel. You may encounter the following message (to continue, click **Enable Editing**). 
 
