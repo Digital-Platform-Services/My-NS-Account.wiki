@@ -28,11 +28,7 @@ From the menu, select the **SAML Metadata Signing** tab.
 
 5. Enter the **Signing Key Password **
 
-### Validate
-
-6. Click the **Validate** button to validate and sign your metadata file.
-
-## Locating your Signing Alias
+### Locating your Signing Alias
 
 <!--
 There are 3 ways to locate your signing alias. 
@@ -104,23 +100,10 @@ The signing alias **does _NOT_** include the -enc or -e suffix.
 ![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-02.png?raw=true)
 -->
 
-### Ready to validate
+### Validate
 
-Click the Validate button to sign and validate your metadata file!
+6. Click the **Validate** button to validate and sign your metadata file.
 
-You may be prompted for the password for your Private Signing Key. If so, enter the password to continue.
-
-Upon completion of the signing you should see the screen below which allows you to download the newly signed metadata file. 
-
-![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-03.png?raw=true)
-
-## Metadata Review
-
-***
-Question: When I open signed metadata file with text editor, ```&#13;``` was added to the end of a number of lines. It seems ```&#13;``` represents a carriage return. Will this affect the validity of the metadata?
-
-Answer: As of Java Runtime version **jre1.8.0_241**, the NS Metadata toolkit inserts the ```&#13;``` characters when signing the metadata document. This **will not** cause metadata files to fail validation. 
-***
 
 ## Next steps
 
