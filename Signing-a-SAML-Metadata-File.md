@@ -12,6 +12,8 @@ From the menu, select the **SAML Metadata Signing** tab.
 
 ![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-SAML-Metadata-00.png)
 
+## Signing the metadata
+
 ![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-SAML-Metadata-01.png)
 
 ### Select your metadata file
@@ -28,7 +30,7 @@ From the menu, select the **SAML Metadata Signing** tab.
 
 5. Enter the **Signing Key Password **
 
-### Locating your Signing Alias
+### Locating your Signing Key Alias
 
 <!--
 There are 3 ways to locate your signing alias. 
