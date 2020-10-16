@@ -4,39 +4,35 @@
 
 Digitally signing your metadata XML file allows our Identity Provider to verify the authenticity of your metadata file (i.e. no one tampered with it) while providing non-repudiation that you are the issuer of this metadata file.
 
-## Signing your metadata file
+## Run the 2Keys Client Tools app
 
-Start by opening the NS Metadata Toolkit. [Learn more](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/1.2-SAML-Integration-%E2%80%93-Loading-NS-Metadata-Toolkit)
+Start by opening the [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools). 
 
-From the Toolkit, select the **Metadata Validation** tab.
+From the menu, select the **SAML Metadata Signing** tab.
 
-![SAML Integration 1.7 Signing a metadata file-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01.png?raw=true)
+![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-SAML-Metadata-00.png)
 
-### Metadata Details
+![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-SAML-Metadata-01.png)
 
-1. In the **File** tab, select _Browse_ from the **File** text field, to locate your unsigned metadata file
+### Select your metadata file
 
-2. **Entity Type** - choose **SP** as the entity type, from the drop-down list. SP in this case stands for Service Provider and is analogous to Relying Party. Your application is a service provider to your users and a relying party to the NSLS.
+1. Using the **Choose File** button, locate your unsigned metadata file on your computer
 
-3. **CATS Specification** - choose **CATS 2.0** from the drop-down list. 
-  The CATS Specification standard to which the NSLS adheres presently is the Cyber Authentication Technology Solutions 2.0: SAML 2.0 Deployment Profile Final r8.2
-https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final_r8_2_en.pdf
+### Select your container 
 
-4. **Validation Type** - ensure the blue button is set to **_Validate and Sign_**. The Validate and Sign option will (1) set the Toolkit to complete a cursory verification of compliance with the CATS and XML standards and (2) sign the metadata file.
+2. Click **Choose File** to locate your Keystore container
 
-![SAML Integration 1.7 Signing a metadata file-01a](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01-a.png?raw=true)
+3. Enter your **Container Password**
 
-### Key Store
+4. Enter the **Signing Key Alias** - this by default is the Common Name (CN) of your Signing Certificate.
 
-1. From the **File** text field, select _Browse_ and locate your Key Store file 
+5. Enter the **Signing Key Password **
 
-2. In the **Password** text field, enter the password to your Key Store file 
+### Validate
 
-3. In the **Signing Alias** text field, enter the Key Store signing alias in this field. The signing alias tells the NS Metadata Toolkit which key to use to sign the metadata file (signing vs. encryption). 
+6. Click the **Validate** button to validate and sign your metadata file.
 
-![SAML Integration 1.7 Signing a metadata file-01b](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-01-b.png?raw=true)
-
-### Locating your Signing Alias
+## Locating your Signing Alias
 
 <!--
 There are 3 ways to locate your signing alias. 
