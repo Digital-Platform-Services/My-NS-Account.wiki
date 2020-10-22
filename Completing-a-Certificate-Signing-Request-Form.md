@@ -8,7 +8,7 @@ After you've generated your private keys and CSR files, you'll need to complete 
 
 ![NSLS Certificate Signing Request Form Example](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Form-Certificate-Signing-Request.png)
 
-3. **Save** and **close** the Workbook.
+3. **Save** and **close** the form.
 
 4. Send the completed form, Signing ._csr_ and Encryption ._csr_ files to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca).
 
