@@ -5,4 +5,4 @@ Security Assertion Markup Language (SAML) is an XML-based framework for authenti
 
 SAML is a standard single sign-on (SSO) format. Authentication information is exchanged through digitally signed XML documents, enabling seamless authentication.
 
-![Single Sign-on Logic Flow Chart](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/256e2490d030be5ceef4d0549088199f85d24805/img/Single%20Sign-on%20Logic%20Flow%20Chart.svg)
+![Single Sign-on Logic Flow Chart](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Single%20Sign-on%20Logic%20Flow%20Chart.svg)
