@@ -53,6 +53,6 @@ Store your Signing and Encryption private key files and their passwords in a sec
 
 ### Next
 
-Complete the [Certificate Signing Request Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-a-Certificate-Signing-Request-Form). 
++ Complete the [Certificate Signing Request Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-a-Certificate-Signing-Request-Form)
 
-Creating a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
++ Create a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
