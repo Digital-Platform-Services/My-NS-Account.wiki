@@ -4,7 +4,7 @@ After you've generated your private keys and CSR files, you'll need to complete 
 
 1. Open [NSLS Certificate Signing Request Form.xlsx](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20Certificate%20Signing%20Request%20Form.xlsx) in Excel. 
 
-2. Complete the form: include your application details, business and technical contact information. 
+2. Complete the form: include your **application information**, **business contact** and **technical contact** information. 
 
 ![NSLS Certificate Signing Request Form Example](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Form-Certificate-Signing-Request.png)
 
