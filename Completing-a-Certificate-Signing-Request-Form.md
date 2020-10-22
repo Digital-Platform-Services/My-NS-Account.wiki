@@ -14,4 +14,6 @@ After you've generated your private keys and CSR files, you'll need to complete 
 
 ## Next Steps
 
-The Digital Platform Services team will send you Certificates. The timeframe for turnaround on generating the Certificates is generally 2 business days.
+The Digital Platform Services team will send you Certificates. 
+
+The timeframe for turnaround on generating the Certificates is generally 2 business days.
