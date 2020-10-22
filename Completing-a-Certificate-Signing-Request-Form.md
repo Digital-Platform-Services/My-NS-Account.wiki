@@ -2,39 +2,16 @@
 
 After you've generated your private keys and CSR files, you'll need to complete the Certificate Signing Request form.
 
-1. Open [NSLS RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20RFC%20Forms.xlsm) in Excel. You may encounter the following message (to continue, click **Enable Editing**). 
+1. Open [NSLS Certificate Signing Request Form.xlsx](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20Certificate%20Signing%20Request%20Form.xlsx) in Excel. 
 
-![SAML Integration 1.3 Loading NS Metadata Toolkit-04](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
- 
-+ Next, where this Excel workbook contains macros, you will need to click **Enable Content** to allow macros to run.
+2. Complete the form: include your application details, business and technical contact information. 
 
-![SAML Integration 1.3 Loading NS Metadata Toolkit-05](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-05.png?raw=true)
+![NSLS Certificate Signing Request Form Example](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Form-Certificate-Signing-Request.png)
 
-2. From the **Select Form Type** drop-down, select **Certificate Signing Request Form (CSR)**.
+3. **Save** and **close** the Workbook.
 
-3. From the **Select Environment** drop-down, select **TEST** 
+4. Send the completed form, Signing ._csr_ and Encryption ._csr_ files to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca).
 
-4. Next, add the name of _your_ application to the **Application Name** field.
+## Next Steps
 
-![SAML Integration 1.3 Loading NS Metadata Toolkit-06](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-06.png?raw=true)
-
-+ Once completed, click **Create Form** to generate the form. This should bring you to the CSR Workbook in a worksheet named **CSR-[Env]-[AppName]**.
-
-5. Complete the CSR Workbook (ensure to include your application details and contact information). 
-+ **Tip**: the Certificate Type will be **One Signing and One Encryption Certificate** unless you have a specific need otherwise. 
- 
-![SAML Integration 1.3 Loading NS Metadata Toolkit-07](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-07.png?raw=true)
-
-6. **Save** and **close** the Workbook.
-
-+ Send the completed Certificate Signing Request form, Signing ._csr_ and Encryption ._csr_ files to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca)
-
-+ The Digital Platform Services team will send you 2 Certificates, one for signing and one for encryption
-
-|Certificate Type|File Name Format|
-|:---|:---|
-|Signing Certificate | _AppNameUniqueID_-sign.pem|
-|Encryption Certificate | _AppNameUniqueID_-enc.pem|
-
-### Timeframe
-The timeframe for turnaround on generating the Certificates are generally 3 business days.
+The Digital Platform Services team will send you Certificates. The timeframe for turnaround on generating the Certificates is generally 2 business days.
