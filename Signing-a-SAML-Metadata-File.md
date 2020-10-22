@@ -109,8 +109,4 @@ The signing alias **does _NOT_** include the -enc or -e suffix.
 
 ## Next steps
 
-To complete the integration with the NSLS, submit your signed metadata file to Digital Platform Services.
-
-If you are integrating with our test environment, the signed metadata file is the last item needed.
-
-If you are integrating with our production environment, you'll also need to complete a helpdesk form. 
+To complete the integration with the NSLS, submit your signed metadata file to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca).
