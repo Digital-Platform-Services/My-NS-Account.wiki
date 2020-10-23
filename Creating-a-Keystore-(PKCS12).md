@@ -1,9 +1,12 @@
 [`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-### Note
-If you've already created a JKS keystore for use with your application, creating a PKCS12 keystore file is _**not required**_ (optional).
+### About Keystores
 
-### About PKCS12
+KeyStores are repositories for organizing and storing cryptographic keys and certificates in a secure manner. These may take the form of a file, a key management application in your operating system, or a hardware token. This guide will focus on the file format of a keystore.
+
+If you've already created a JKS keystore for use with your application, creating a PKCS12 keystore is _**not required**_ (optional).
+
+## PKCS12 Format
 This implementation of a keystore was developed by RSA Security LLC to support their RSA public key cryptosystem from which most of our public key infrastructure is based. It is used by many cryptographic implementations for storing keys and certificates. 
 
 PKCS12 keystores are commonly used in ASP.Net and PHP.
@@ -14,9 +17,7 @@ PKCS12 keystores are commonly used in ASP.Net and PHP.
 + ._pfx_ 
 
 ### Before you start
-The creation of a PKCS12 keystore requires a tool such as **OpenSSL**. 
-
-For Windows you can download these binaries here:
+The creation of a PKCS12 keystore requires a tool such as **OpenSSL**. For Windows you can download these binaries here:
 https://wiki.openssl.org/index.php/Binaries
 
 ## Creating a PKCS12 keystore
