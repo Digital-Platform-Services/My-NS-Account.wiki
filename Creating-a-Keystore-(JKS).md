@@ -3,7 +3,9 @@
 ### About Keystores
 
 KeyStores are repositories for organizing and storing cryptographic keys and certificates in a secure manner. These may take the form of a file, a key management application in your operating system, or a hardware token. This guide will focus on the file format of a keystore.
- 
+
+If you've already created a PKCS12 keystore for use with your application, creating a JKS keystore is _**not required**_ (optional).
+
 ## Java KeyStore (JKS) Format
 
 This Java implementation of a keystore is used in the NS Metadata Toolkit and is required in later sections of this guide to sign a metadata file.
