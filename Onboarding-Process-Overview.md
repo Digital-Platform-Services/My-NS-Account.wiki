@@ -10,7 +10,7 @@ We **strongly recommend** following these processes to, first, integrate your no
 3. Send both .csr files and the completed NSLS Certificate Signing Request Form to: DigitalPlatformServices@novascotia.ca - **NEVER** send private keys or private key passwords
 4. Certificates are usually generated and returned to you within 2 business days
 
-Certificates generated for _non-production_ integrations will not be accepted for use with _production_ integrations. 
+Certificates generated for _non-production_ integrations are not acceptable for use with _production_ integrations. 
 
 ## Phase 2 – Metadata 
 1.  Generate, then sign your metadata file using the certificates acquired in Phase 1
