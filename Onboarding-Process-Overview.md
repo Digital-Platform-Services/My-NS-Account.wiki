@@ -2,7 +2,7 @@
 
 The Nova Scotia Login Service offers both _non-production_ and _production_ environments.
 
-We **strongly recommend** following these processes to, first, integrate your non-production application(s) into the Nova Scotia Login Service _non-production_ environment. Once a non-production application has been successfully integrated, repeat these processes for a production system integration.
+We **strongly recommend** following these processes to, first, integrate your non-production application(s) into the Nova Scotia Login Service _non-production_ environment. Once a non-production application has been successfully integrated, repeat these processes for a production system integration into the Nova Scotia Login Service _production_ environment.
 
 ## Phase 1 – Generate private keys and certificate signing requests
 1. Using the [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools) follow [these instructions](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests) to generate both signing and encryption private keys and certificate signing requests (.csr)
