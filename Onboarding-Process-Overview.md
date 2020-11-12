@@ -10,6 +10,8 @@ We **strongly recommend** following these processes to, first, integrate your no
 3. Send both .csr files and the completed NSLS Certificate Signing Request Form to: DigitalPlatformServices@novascotia.ca - **NEVER** send private keys or private key passwords
 4. Certificates are usually generated and returned to you within 2 business days
 
+Certificates generated for non-production integrations will not be accepted for use with production environment integrations. 
+
 ## Phase 2 – Metadata 
 1.  Generate, then sign your metadata file using the certificates acquired in Phase 1
 2. Download the [NSLS RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20RFC%20Forms.xlsm) document and follow the “[Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-an-RP-Connectivity-Form)” instructions
