@@ -1,7 +1,9 @@
 [`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-The Nova Scotia Login Service offers both non-production and production environments.
-We strongly recommend following these processes to, first, integrate your non-production application(s) into the Nova Scotia Login Service non-production environment. 
+The Nova Scotia Login Service offers both _non-production_ and _production_ environments.
+
+We **strongly recommend** following these processes to, first, integrate your non-production application(s) into the Nova Scotia Login Service non-production environment. 
+
 Once a non-production application has been successfully integrated, repeat these processes for a production system integration.
 
 ## Phase 1 – Generate Private Keys and Certificate Signing Requests
