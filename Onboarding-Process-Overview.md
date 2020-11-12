@@ -4,7 +4,7 @@ The Nova Scotia Login Service offers both _non-production_ and _production_ envi
 
 We **strongly recommend** following these processes to, first, integrate your non-production application(s) into the Nova Scotia Login Service non-production environment. Once a non-production application has been successfully integrated, repeat these processes for a production system integration.
 
-## Phase 1 – Generate Private Keys and Certificate Signing Requests
+## Phase 1 – Generate private keys and certificate signing requests
 1. Using the [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools) follow [these instructions](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests) to generate both signing and encryption private keys and certificate signing requests (.csr)
 2. Next, complete the [NSLS Certificate Signing Request Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20Certificate%20Signing%20Request%20Form.xlsx)
 3. Send both .csr files and the completed NSLS Certificate Signing Request Form to: DigitalPlatformServices@novascotia.ca
@@ -17,5 +17,5 @@ We **strongly recommend** following these processes to, first, integrate your no
 4. Once your application metadata has been received, an NSLS integration advisor will provide the *IdP Metadata* file your application will need to facilitate secure communicate with the NSLS
 5. The metadata integration process is usually completed within 3 business days. Once integrated, you will be notified, asked to test the integration and provide confirmation
 
-## Production Integration
+## For production integrations
 Prior to the production launch of your service, the [Login Support Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX) must be completed and submitted to: DigitalPlatformServices@novascotia.ca
