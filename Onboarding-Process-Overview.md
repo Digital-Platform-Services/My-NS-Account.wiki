@@ -19,5 +19,5 @@ Certificates generated for _non-production_ integrations are not acceptable for 
 4. Once your application metadata has been received, an NSLS integration advisor will provide the *IdP Metadata* file your application will need to facilitate secure communicate with the NSLS
 5. The metadata integration process is usually completed within 3 business days. Once integrated, you will be notified, asked to test the integration and provide confirmation
 
-### For production integrations
+### Production integrations
 Prior to the launch of your production service, the [Login Support Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX) must be completed and submitted to: DigitalPlatformServices@novascotia.ca. See, [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-the-Helpdesk-Form) for more information.
