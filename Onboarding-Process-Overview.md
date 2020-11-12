@@ -18,4 +18,4 @@ Once a non-production application has been successfully integrated, repeat these
 5. The metadata integration process is usually completed within 3 business days. Once integrated, you will be notified, asked to test the integration and provide confirmation
 
 ## Production Integration
-* Prior to the production launch of your service, the [Login Support Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX) must be completed and submitted to: DigitalPlatformServices@novascotia.ca
+Prior to the production launch of your service, the [Login Support Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX) must be completed and submitted to: DigitalPlatformServices@novascotia.ca
