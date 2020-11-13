@@ -5,7 +5,7 @@ The Nova Scotia Login Service offers both _non-production_ and _production_ envi
 We **strongly recommend** following these processes to, first, integrate your non-production application(s) into the Nova Scotia Login Service _non-production_ environment. Once successfully integrated, simply repeat these processes for a production system integration.
 
 ## Private keys and certificate signing requests
-1. Using the [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools) follow [these instructions](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests) to generate both signing and encryption private keys and certificate signing requests (.csr)
+1. Download the [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools) and follow [these instructions](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests) to generate both signing and encryption private keys and certificate signing requests (.csr)
 2. Next, complete the [NSLS Certificate Signing Request Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-a-Certificate-Signing-Request-Form)
 3. Send both .csr files and the completed NSLS Certificate Signing Request Form to: DigitalPlatformServices@novascotia.ca - **NEVER** send private keys or private key passwords
 4. Certificates are usually generated and returned to you within 2 business days
