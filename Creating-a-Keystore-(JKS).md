@@ -12,9 +12,9 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
  
 ## Creating a Java KeyStore
 
-1. Open the **NS Metadata Toolkit** (http://localhost:8080/) 
+1. Run the **2Keys Clent Tools** (http://localhost:8080/) 
 
-2. Select the **Create JKS** or **P12 File** menu item (along the top of the page).
+2. Select the **Create Container** menu item (along the top of the page).
 
 ![SAML Integration 1.5 Keystores-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-01.png?raw=true)
 
