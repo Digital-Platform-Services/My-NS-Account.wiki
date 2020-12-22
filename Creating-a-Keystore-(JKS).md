@@ -21,12 +21,12 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
 3. **Signing Key and Certificate** section
    + In the **Key** row, click **Browse** and select the Signing Key (*-sign.key) file 
    + In the **Key password** row, enter the Signing Key password 
-   + In the **Certificate** row, click **Browse** and select the Signing Certificate (*sign.pem) 
+   + In the **Certificate** row, click **Browse** and select the Signing Certificate (*sign.pem / *sign.crt) 
 
 4. In the **Encryption Key and Certificate** section
     + In the **Key** row, click **Browse** and select the Encryption Key (*-enc.key)
     + In the **Key** password row, enter the **Encryption Key** password
-    + In the **Certificate** row, click **Browse** and select the Encryption Certificate (*enc.pem)
+    + In the **Certificate** row, click **Browse** and select the Encryption Certificate (*enc.pem / *sign.crt)
 
 5. In the **Container details** section
     + Leave the **Container Type** as **Java KeyStore**
