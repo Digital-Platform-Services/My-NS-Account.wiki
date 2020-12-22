@@ -2,9 +2,10 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 ## Before You Start
 * [NSLS Integration Considerations](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Before-You-Start)
-* [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
 
+## Start HERE
+* [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 
 ## Cryptographic Requirements
 * [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
