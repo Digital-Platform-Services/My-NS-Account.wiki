@@ -11,7 +11,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Introduction-to-Cryptographic-Requirements)
 * [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools)
 * [Generating Private Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
-* Creating a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
+* Creating a Container: [Java Keystore (JKS)](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12 (P12) Container](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
 
 
 ## NSLS Forms
