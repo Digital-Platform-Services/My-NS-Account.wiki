@@ -9,6 +9,10 @@ After completing these next steps, public/private key-pairs will be generated. I
 
 **NEVER SHARE** your private keys. Never. Ever.
 
+Private keys must remain private. Do not transmit your private keys to us. 
+
+Please take some time to consider the security of your private keys. Specifically, how these keys will be securely stored or transmitted and who will have access to them. 
+
 ***
 
 
