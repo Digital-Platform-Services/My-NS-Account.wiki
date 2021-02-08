@@ -2,16 +2,20 @@
 
 ### IMPORTANT
 
-After completing these next steps, public/private key-pairs will be generated. It is important that you **safeguard your private keys**. Store private keys in a secure location. 
-
-
 ***
+After completing these next steps, public/private key-pairs will be generated. 
+
+It is important that you **safeguard your private keys**. Store private keys in a secure location.
 
 **NEVER SHARE** your private keys. Never. Ever.
 
 Private keys must remain private. Do not transmit your private keys to us. 
 
-Please take some time to consider the security of your private keys. Specifically, how these keys will be securely stored or transmitted and who will have access to them. 
+Please take some time to consider the security of your private keys. Specifically:
+
++ how private keys will be securely stored 
++ how will they be securely transmitted 
++ who will have access to them
 
 ***
 
