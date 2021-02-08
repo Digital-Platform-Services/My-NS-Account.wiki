@@ -5,17 +5,15 @@
 ***
 After completing these next steps, public/private key-pairs will be generated. 
 
-It is important that you **safeguard your private keys**. 
-
-**NEVER SHARE** your private keys. Never. Ever.
-
-Private keys must remain private. Do not transmit your private keys to us. 
+It is important that you **safeguard your private keys**. Private keys must remain private. Do not transmit your private keys to us. 
 
 Please take some time to consider the security of your private keys. Specifically:
 
 + how private keys will be securely stored 
 + how will they be securely transmitted 
 + who will have access to them
+
+**NEVER SHARE** your private keys. Never. Ever.
 
 ***
 
