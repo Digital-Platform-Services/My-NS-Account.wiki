@@ -3,9 +3,7 @@
 ### IMPORTANT
 
 ***
-After completing these next steps, public/private key-pairs will be generated. 
-
-It is important that you **safeguard your private keys**. Private keys must remain private. Do not transmit your private keys to us. 
+After completing these next steps, public/private key-pairs will be generated. It is important that you **safeguard your private keys**. Private keys must remain private. Do not transmit your private keys to us. 
 
 Please take some time to consider the security of your private keys. Specifically:
 
