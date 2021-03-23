@@ -1,4 +1,4 @@
-[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
 Once you've signed and validated your metadata file, you'll need to complete and submit an RP Connectivity form.
 
