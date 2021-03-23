@@ -1,9 +1,9 @@
 [`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-### IMPORTANT
+### An IMPORTANT note about Private Keys
 
 ***
-It is important that you **safeguard your private keys**. Private keys must remain private. 
+It is important that you **safeguard your private keys (.key files)**. Private keys must remain private. 
 
 Unless specified, **do NOT transmit your private keys to us**. 
 
