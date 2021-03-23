@@ -1,4 +1,4 @@
-[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
 The Helpdesk workbook is used to support your organization business support model.
 
