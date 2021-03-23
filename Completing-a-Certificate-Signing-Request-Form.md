@@ -3,7 +3,9 @@
 ### IMPORTANT
 
 ***
-It is important that you **safeguard your private keys**. Private keys must remain private. Do not transmit your private keys to us. 
+It is important that you **safeguard your private keys**. Private keys must remain private. 
+
+Unless specified, **do NOT transmit your private keys to us**. 
 
 Please take some time to consider the security of your private keys. Specifically:
 
