@@ -1,4 +1,4 @@
-[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
 ## Confidential Client Specification Details
 The table below outlines all the possible metadata fields, along with the type,
