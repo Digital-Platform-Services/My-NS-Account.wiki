@@ -1,5 +1,20 @@
 [`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
+### IMPORTANT
+
+***
+It is important that you **safeguard your private keys**. Private keys must remain private. Do not transmit your private keys to us. 
+
+Please take some time to consider the security of your private keys. Specifically:
+
++ how private keys will be securely stored 
++ how will they be securely transmitted 
++ who will have access to them
+
+**NEVER SHARE** your private keys. Never. Ever.
+
+***
+
 After you've generated your private keys and CSR files, you'll need to complete the Certificate Signing Request form.
 
 1. Open [NSLS Certificate Signing Request Form.xlsx](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20Certificate%20Signing%20Request%20Form.xlsx) in Excel. 
