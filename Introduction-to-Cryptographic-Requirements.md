@@ -1,4 +1,4 @@
-[`Home`](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
 Securing communication between the Nova Scotia Login Service (NSLS) and your application involves both digital encryption and signing. Encryption is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. Signing ensures the messages came from people or systems that we trust.
 
