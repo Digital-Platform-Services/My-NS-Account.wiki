@@ -1,6 +1,6 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-The [Helpdesk workbook](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX) is used to support your organization business support model.
+The [Helpdesk workbook](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Forms/NSLS%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.XLSX) is used to support your organization business support model.
 
 ### L1 Service Desk - End User Support
 
