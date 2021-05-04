@@ -6,9 +6,6 @@ Credential Level of Assurance (Credential LOA) is a relative measure of the stre
 ### Digital Service
 The term used to describe what is being accessed and needs to be protected (e.g. NS Online).
 
-### Credential Level of Assurance
-Credential Level of Assurance, or LOA, is a relative measure of the strength of the authenticator or authenticators being used to authenticate to a given system. This can range from username and password at LOA2 to strong cryptographic authentication at LOA4.
-
 ### Identity Level of Assurance
 Identity Level of Assurance (Identity LOA) is a relative measure of the strength of assurance that can be placed on an identity claim. Assurance levels correspond directly to the certainty one has with respect to an identity claim.
 
