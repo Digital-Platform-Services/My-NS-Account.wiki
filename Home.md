@@ -5,6 +5,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Glossary](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Glossary)
 
 # Start HERE
+* [Nova Scotia Login System Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/NS-Login-System-Overview)
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
 
 ## Cryptographic Requirements
