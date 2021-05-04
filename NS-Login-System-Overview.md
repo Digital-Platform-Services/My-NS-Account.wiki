@@ -1,6 +1,6 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-## What is the Nova Scotia Login System(NSLS)? 
+## What is the Nova Scotia Login System (NSLS)? 
 The NSLS is an Identity and Access Management system (IAM) designed to provide individuals access to Nova Scotian digital services. 
 
 The NSLS provides a single, centrally managed credential and identity to users. NSLS functionality includes:
@@ -12,6 +12,22 @@ The NSLS provides a single, centrally managed credential and identity to users. 
 * single sign-on
 * global logout 
 * profile management
+
+## Goals
+The NSLS requirements focus on the goal of securely centralizing: 
+
+* Identity and Credential Management;
+* Identity Attribute and Resource Authorization; and 
+* Authentication and Single-Sign-on.
+
+One of the key goals of the NSLS is to decouple customer-facing applications from direct dependency on, and communication with, proprietary back-end infrastructure for authenticating Individuals (citizens, non-citizens and Government of Nova Scotia employees) and the storage and sharing of personal information across government departments.
+
+The NSLS is based on the core concept of separating Identity and Credential from applications, which allows: 
+
+* An Individual the option to use an NSLS credential (citizen) or a government managed credential to access multiple digital services; 
+* An Individual the ability to centrally manage their credential and identity; 
+* The ability for the solution to provide flexibility for future and independent uses for credential and identity; and 
+* Relying Parties to have a more consistent integration interface regardless of the underlying credential used by the Individual. 
 
 ## Who uses the NSLS?
 The system is currently being used by over 100,000 users (citizen, non-citizen and Nova Scotia provincial employees) who require access to online government services. 
