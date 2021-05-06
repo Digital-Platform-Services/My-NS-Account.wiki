@@ -24,6 +24,6 @@ Important note : Due to the privacy and security concern, individuals who are li
 
 This section is used to establish contacts for Incident Management. In this section RPs are able to provide the contact information for resources they wish to have included in any Incident notifications (Test and Production) that are sent by 2Keys regarding on-going Incidents that have the potential to impact the RP service. Additionally, this section is used by the RP to request the addition or removal of authorized representatives. 
 
-L2 support is used for client support and is provided in both email and phone via Toll Free Number: 1-844-322-9375 (dial 7 ). The primary purpose of it, is for Relying Parties (RPs) to report an incident or call requesting an update about an ongoing incident or be included any incident notification. Additionally, this can be used by the RPs to request the addition or removal of authorized representatives.
+L2 support is used for client support and is provided in both email and phone via Toll Free Number: 1-844-322-9375 (dial 7). The primary purpose of it, is for Relying Parties (RPs) to report an incident or call requesting an update about an ongoing incident or be included any incident notification. Additionally, this can be used by the RPs to request the addition or removal of authorized representatives.
 
 Important note : Due to the privacy and security concern, individuals who are listed in this section, will be contacted by NS Login support helpdesk to establish a shared secret with them prior to any communication.
