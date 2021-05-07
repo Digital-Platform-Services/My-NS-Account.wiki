@@ -32,7 +32,7 @@ The NSLS is based on the core concept of separating Identity and Credential from
 ## Who uses the NSLS?
 The system is currently being used by over 100,000 users (citizen, non-citizen and Nova Scotia provincial employees) who require access to online government services. 
 
-Individuals can create an NSLS username and password to login, while employees can use their Active Directory (STS or Health ADFS) credentials. 
+Individuals can create an NSLS username and password to login, while Nova Scotia Provincial Government and Health employees can use their Active Directory (STS or Health ADFS) credentials. 
 
 ## Identity Verification by Username
 
