@@ -34,6 +34,10 @@ The system is currently being used by over 100,000 users (citizen, non-citizen a
 
 Individuals can create an NSLS username and password to login, while employees can use their Active Directory (STS or Health ADFS) credentials. 
 
+## Identity Verification by Username
+
+![Identity Verification by Username](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Identity-Verification-by-Username.png)
+
 ## What features can the NSLS provide Department Applications?
 In addition to the core authentication and identity management features, the NSLS has several configurable features that Department Applications (further defined as Relying Parties) can choose from. These features include:
 
