@@ -14,7 +14,7 @@ Depending on the request, one or both the following sections will be completed.
  
 ### Section 2 and 3
 
-This section is used to collect information about any L1 support services the RP support. This information is made available to the 2Keys Service Desk and will be provided to any end users that have issues related to the RP application or service. This information can include a Service Desk or technical resource contact number or email, hours of operation and the option to have callers warm or cold transferred to an RP Service Desk.
+These sections are used to collect information about any L1 support services the RP support. This information is made available to the 2Keys Service Desk and will be provided to any end users that have issues related to the RP application or service. This information can include a Service Desk or technical resource contact number or email, hours of operation and the option to have callers warm or cold transferred to an RP Service Desk.
 
 If the call is received by NS Login Support Help Desk L1, is related to your application, the call will be transferred to the contact information provided by your organization. This can be a service desk phone number or an individual technical resources contact number. 
 
