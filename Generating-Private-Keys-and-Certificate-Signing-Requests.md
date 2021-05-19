@@ -8,7 +8,7 @@ It is important that you **safeguard your private keys (.key files)**. Private k
 
 Unless specified, **do NOT transmit your private keys to us**. 
 
-Please take some time to consider the security of your private keys. Specifically:
+Please take some time to consider the security of your private keys, specifically:
 
 + how private keys will be securely stored 
 + how will they be securely transmitted 
