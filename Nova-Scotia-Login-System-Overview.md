@@ -38,6 +38,9 @@ Individuals can create an NSLS username and password to login, while Nova Scotia
 
 ![Identity Verification by Username](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Identity-Verification-by-Username.png)
 
+
+
+
 ## Single Sign-on
 
 ![Single Sign-on Logic Flow Chart](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Single%20Sign-on%20Logic%20Flow%20Chart.svg)
