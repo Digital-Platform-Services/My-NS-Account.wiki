@@ -4,6 +4,8 @@
 
 ## General Considerations
 
++ The NSLS is a free service to all Province of Nova Scotia services. As part of the NSLS service, there is periodic maintenance of shared cryptographic tokens which require update on a 3-year cycle. These cryptographic tokens are provided free of charge as part of the NSLS service and are required to be updated in your application. 
+
 + The NSLS uses a persistent identifier for each user, for each system integrated to the NSLS. Sometimes called the RPID, it takes the form of a sixty-four (64) digit hexadecimal number and appears as the NameID in SAML or Subject (sub) in OIDC. This must be stored in your application to identify the user when they authenticate. The RPID will stay consistent for the user even if they change their name, username or email address. The only time that it changes is if their account is deleted or they choose to revoke access to your service through the NSLS. 
 
 + Attribute mapping must happen between the NSLS and your application. This equates to taking the list of all attributes supplied by the NSLS and mapping them to your application taking into account data types and size limitations between the two systems. **[The complete list of attributes supplied by the NSLS can be found here](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)**.
