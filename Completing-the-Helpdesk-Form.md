@@ -8,4 +8,6 @@ NS Login Support Help Desk provides level one (L1), end user support. L1 support
 
 The NS Login Support Help Desk can be reached via *Toll Free Number*: 1-844-322-9375
 
-*Hours of Operation*: The Service Desk is available from 8AM – 8PM (AT) Monday to Friday, with the exception of Nova Scotia Provincial Holidays.
+### Hours of Operation
+
+The Service Desk is available from 8AM – 8PM (AT) Monday to Friday, with the exception of Nova Scotia Provincial Holidays.
