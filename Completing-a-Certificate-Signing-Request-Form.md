@@ -27,7 +27,7 @@ After you've generated your private keys and CSR files, you'll need to complete 
 
 3. **Save** and **close** the form.
 
-4. Send the completed form, signing ._csr_ and encryption ._csr_ files to Digital Platform Services: [DigitalPlatformServices@novascotia.ca](mailto:DigitalPlatformServices@novascotia.ca).
+4. Send the completed form, signing ._csr_ and encryption ._csr_ files to Digital Platform Services: [NSIdentity@novascotia.ca](mailto:NSIdentity@novascotia.ca).
 
 ## Next Steps
 
