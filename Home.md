@@ -1,5 +1,12 @@
 The intended audience for the documentation includes Relying Party Architects, Integrators, Developers and Business stakeholders.
 
+# Update
+Please be advised, the Nova Scotia Login System will enter a restricted change window, effective:
+
+> Sunday, 19 December 2021 at 07:00 AT, until Monday, 10 January 2022 at 01:00 AT
+
+During this time, standard onboarding activities will be avoided. Urgent/critical client-requested changes, within this timeframe, will be assessed on a one-off basis.
+
 # Start HERE
 * [Nova Scotia Login System Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Nova-Scotia-Login-System-Overview)
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Onboarding-Process-Overview)
