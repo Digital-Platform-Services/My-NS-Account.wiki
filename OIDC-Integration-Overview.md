@@ -28,5 +28,5 @@ include a **signed JWT** for client authentication, as specified in [RFC7523](ht
 
 
 ## Public Client Authorization Code Flow
-Public clients must perform **Proof of Key Code Exchange (PKCS)** with an **S256
+Public clients must perform **Proof of Key Code Exchange (PKCE)** with an **S256
 code challenge**, as specified in [iGov.OAuth2](https://openid.net/specs/openid-igov-oauth2-1_0-02.html#rfc.section.3.1.7).
