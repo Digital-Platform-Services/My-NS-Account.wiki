@@ -1,0 +1,112 @@
+[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+
+### What's in a signature
+
+Digitally signing your metadata file allows our Identity Provider to verify the authenticity of your metadata file (i.e. no one tampered with it) while providing non-repudiation that you are the issuer of this metadata file.
+
+## Run the 2Keys Client Tools app
+
+Start by opening the [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools). 
+
+From the menu, select the **OIDC Metadata Signing** tab.
+
+![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-OIDC-Metadata-00.png)
+
+## Signing the metadata
+
+![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-OIDC-Metadata-01.png)
+
+### Select your metadata file
+
+1. Using the **Choose File** button, locate your unsigned metadata file on your computer
+
+### Select your container 
+
+2. Click **Choose File** to locate your Keystore container
+
+3. Enter your **Container Password**
+
+4. Enter the **Signing Key Alias** - this by default is the Common Name (CN) of your Signing Certificate.
+
+5. Enter the **Signing Key Password**
+
+### Locating your Signing Key Alias
+
+<!--
+There are 3 ways to locate your signing alias. 
+
+**Method 1 - Signing PEM file name** 
+
+The signing alias is the first segment before the _-sign.pem_ of the signing PEM file used in your Java Key Store. For example, if **TestApp-Dev-112233445566-sign.pem** was your signing PEM file, the signing alias would be **TestApp-Dev-112233445566**
+
+-->
+
+**Java Keytool Application**
+
+You can use the Java Keytool application located in Java 32 bit installations:
+
+>C:\Program Files (x86)\Java\<java version>\bin\keytool.exe
+
+>**i.e.** C:\Program Files (x86)\Java\jre1.8.0_231\bin\keytool.exe
+
+Or, for 64 bit installations:
+
+>C:\Program Files\Java\<java version>\bin\keytool.exe
+
+>**i.e.** C:\Program Files\Java\jre1.8.0_231\bin\keytool.exe
+
+From a command prompt/terminal window run the following command: 
+
+` keytool -list -v -keystore your-keystore-file.jks `
+
+You should see an output like this: 
+
+```
+Keystore type: jks 
+Keystore provider: SUN
+```
+
+Your keystore should contain at least 2 entries;
+
+```
+Alias name: YOURAPP12345678
+Creation date: 13-Nov-2019
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678
+Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
+
+Alias name: YOURAPP12345678-enc-e
+Creation date: 13-Nov-2019
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=YOURAPP12345678-enc-e
+Issuer: C=CA, O=Province of Nova Scotia, OU=ICAM, CN=TE-ICAMSubCA1
+```
+
+In this example, the signing alias is the Alias name value that **does NOT** include the **-enc** _or_ **-e** suffix.
+
+>
+
+<!--
+**Method 3 - Viewing an encoded Key Store using a text editor**
+
+You can view the encoded contents of your Java Key Store using a text editor (i.e. Notepad) and see the signing alias.
+
+In the following image, you can see the signing alias appears as plain text and should have a name similar to those PEM file certificates that were loaded into the Java key store. 
+
+The signing alias **does _NOT_** include the -enc or -e suffix.
+
+![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-02.png?raw=true)
+-->
+
+### Validate
+
+6. Click the **Validate** button to validate and sign your metadata file.
+
+
+## Next steps
+
+To complete the integration with the NSLS, submit your signed metadata file to Digital Platform Services: [NSIdentity@novascotia.ca](mailto:NSIdentity@novascotia.ca).
