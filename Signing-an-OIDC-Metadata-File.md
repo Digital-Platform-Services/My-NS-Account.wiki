@@ -105,6 +105,7 @@ The signing alias **does _NOT_** include the -enc or -e suffix.
 ### Validate
 
 6. Click the **Validate** button to validate and sign your metadata file. 
+
 Optionally, you can use the website, [JWT.io](https://jwt.io/) to decode and verify your JWT.
 
 ## Next steps
