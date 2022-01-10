@@ -9,7 +9,7 @@
  ],
  "application_type": "web",
  "initiate_login_uri": "https://clientdomain.ca/sampleRPName/login/request/default",
- "jwks_uri": "https://clientdomain.ca/sampleRPName/jwk",
+ "jwks_uri": "https://clientdomain.ca/sampleRPName/jwks",
  "redirect_uris": [
   "https://clientdomain.ca/sampleRPName/login/response"
  ],
