@@ -19,9 +19,11 @@ Using the [2Keys Client Tools application](https://github.com/Digital-Platform-S
 
 ### An IMPORTANT note about Private Keys
 
-It is important that you **safeguard your private keys (.key files)**. Private keys must remain private. 
+It is important that you **safeguard your private keys (.key files)**. 
 
-Unless specified, **do NOT transmit your private keys to us**. 
+Private keys must remain private. Unless specified, **do NOT transmit your private keys to us**. 
+
+While private keys will be used by your application, they are not required when it comes to generating certificates.
 
 Please take some time to consider the security of your private keys, specifically:
 
