@@ -2,7 +2,7 @@
 
 ### EntityDescriptor
 
-**`ID`** - This GUID must be a unique value, which cannot start with a number. Adding an underscore character to the beginning will ensure the metadata passes validation. GUIDs can be generated using an online tool, such as: https://www.guidgenerator.com/online-guid-generator.aspx
+**`ID`** - This globally unique identifier (GUID) must be a unique value, which cannot start with a number. Adding an underscore character to the beginning will ensure the metadata passes validation. GUIDs can be generated using an online tool, such as: https://www.guidgenerator.com/online-guid-generator.aspx
 
 **`entityID`** - each metadata must contain a unique entityID. It is recommended to include terms that name your app and environment. For example: _ca.yourAppName.dev_ - including protocols  such as "https" etc. are not required.
 
