@@ -11,11 +11,7 @@
 Example
 
 ```xml
-<md:EntityDescriptor 
-xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" 
-xmlns:ds="http://www.w3.org/2000/09/xmldsig#" 
-xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" 
-xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+<md:EntityDescriptor [...] 
 ID="_6AF78AE6EB32451BBE2B7F9E9613346E" 
 entityID="ca.yourAppName.dev"
 validUntil="yyyy-mm-ddT00:00:00.000Z">
