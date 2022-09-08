@@ -23,7 +23,7 @@ validUntil="yyyy-mm-ddT00:00:00.000Z">
 
 ### Display Name and Description
 
-Include the unique application name and a brief, one-line description of the application must be included in the metadata, for both English and French. For all non-production (dev/test/stage) application integrations, we recommend including the application environment, in brackets. 
+Include the unique application name and a brief, one-line description of the application, for both English and French. For all non-production (dev/test/stage) application integrations, we recommend including the application environment, in brackets. 
 
 For example: 
 ```xml
@@ -41,20 +41,20 @@ The application name and description will be displayed to NSLS account holders w
 These services must be included in the metadata:
 
 **`ChangeNotifyService`** (change notification)
-+ handled at the _ChangeNotifyService_ URL in the metadata file
-+ informs your application if the user has changed their user information (username, name, email, etc.) in the NSLS
-+ your application is not required to support this service, but it must be included in your metadata file
++ Handled at the _ChangeNotifyService_ URL in the metadata file
++ Informs your application if the user has changed their user information (username, name, email, etc.) in the NSLS
++ Your application is not required to support this service, but it must be included in your metadata file
 
 **`SingleLogoutService`** (sign-out)
-+ handled at the _SingleLogoutService_ URL in the metadata file
-+ allows the user to logout of the service
-+ incites a federated logout which logs the user out of all authenticated applications
-+ we do not require your application to log out on a federated logout that you do not initiate but do require you to return a message to the NSLS noting successful completion
++ Handled at the _SingleLogoutService_ URL in the metadata file
++ Allows the user to logout of the service
++ Incites a federated logout which logs the user out of all authenticated applications
++ We do not require your application to log out on a federated logout that you do not initiate but do require you to return a message to the NSLS noting successful completion
 
 **`ManageNameIDService`** (user revocation notification)
-+ handled at the _ManageNameIDService_ URL in the metadata
-+ informs your application if the user chooses to revoke their access to your application in the NSLS
-+ your application is not required to support this service, but it must be included in your metadata file. 
++ Handled at the _ManageNameIDService_ URL in the metadata
++ Informs your application if the user chooses to revoke their access to your application in the NSLS
++ Your application is not required to support this service, but it must be included in your metadata file. 
 + The _ManageNameIDFormat_ format must be "persistent": 
 
 ```xml
@@ -62,9 +62,9 @@ These services must be included in the metadata:
 ```
 
 **`AssertionConsumerService`** (sign-in)
-+ handled at the _AssertionConsumerService_ URL in the metadata file
-+ allows the user to authenticate to a service
-+ leverages single sign on if the user has already authenticated
++ Handled at the _AssertionConsumerService_ URL in the metadata file
++ Allows the user to authenticate to a service
++ Leverages single sign on if the user has already authenticated
 
 ### Certificates
 
