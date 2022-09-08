@@ -68,9 +68,8 @@ These services must be included in the metadata:
 
 ### Certificates
 
-Ensure your metadata includes both signing and encryption certificates. Your metadata must be signed using the metadata toolkit.
-
-Ensure your signing and encryption certs match the correct parameter
++ Ensure your metadata includes both signing and encryption certificates
++ Ensure your signing and encryption certs match the correct parameter
 
 ```xml
 <md:KeyDescriptor use="signing"> /* contains the signing certificate */
@@ -79,6 +78,6 @@ Ensure your signing and encryption certs match the correct parameter
 
 ### General Recommendations
 
-+ Encoding - ensure metadata files are saved in UTF-8 encoding, prior to attempting to sign and validate the metadata file using the Metadata Toolkit.
++ Encoding - ensure metadata files are saved in UTF-8 encoding, prior to attempting to sign and validate the metadata file using the Metadata Toolkit
 + Secure service endpoint URLs - ensure your service endpoint URLs are using secure protocol 'https' (communicating over port 443)
-+ Ensure you're using the latest versions of the [2Keys Toolkit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/tree/master/Metadata%20Toolkit) and [SAML metadata template](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/tree/master/Metadata%20Template).
++ Ensure you're using the latest versions of the [2Keys Toolkit](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/tree/master/Metadata%20Toolkit) and [SAML metadata template](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/tree/master/Metadata%20Template)
