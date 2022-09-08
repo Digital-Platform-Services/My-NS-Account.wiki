@@ -40,18 +40,18 @@ The application name and description will be displayed to NSLS account holders w
 
 These services must be included in the metadata:
 
-`ChangeNotifyService` (change notification)
+**`ChangeNotifyService`** (change notification)
 + handled at the _ChangeNotifyService_ URL in the metadata file
 + informs your application if the user has changed their user information (username, name, email, etc.) in the NSLS
 + your application is not required to support this service, but it must be included in your metadata file
 
-`SingleLogoutService` (sign-out)
+**`SingleLogoutService`** (sign-out)
 + handled at the _SingleLogoutService_ URL in the metadata file
 + allows the user to logout of the service
 + incites a federated logout which logs the user out of all authenticated applications
 + we do not require your application to log out on a federated logout that you do not initiate but do require you to return a message to the NSLS noting successful completion
 
-`ManageNameIDService` (user revocation notification)
+**`ManageNameIDService`** (user revocation notification)
 + handled at the _ManageNameIDService_ URL in the metadata
 + informs your application if the user chooses to revoke their access to your application in the NSLS
 + your application is not required to support this service, but it must be included in your metadata file. 
@@ -61,7 +61,7 @@ These services must be included in the metadata:
 <md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</md:NameIDFormat> 
 ```
 
-`AssertionConsumerService` (sign-in)
+**`AssertionConsumerService`** (sign-in)
 + handled at the _AssertionConsumerService_ URL in the metadata file
 + allows the user to authenticate to a service
 + leverages single sign on if the user has already authenticated
