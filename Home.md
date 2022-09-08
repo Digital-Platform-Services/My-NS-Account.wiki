@@ -34,3 +34,4 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [SAML Attributes](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)
 * [Creating a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-SAML-Metadata-File)
 * [Signing a SAML Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Signing-a-SAML-Metadata-File)
+* [SAML Metadata Checklist and Recommendations](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/wiki/SAML-Metadata-Checklist-and-Recommendations)
