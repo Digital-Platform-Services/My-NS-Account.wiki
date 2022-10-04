@@ -42,6 +42,7 @@ These services must be included in the metadata:
 + Your application is not required to support this service, but it must be included in your metadata file
 
 **`SingleLogoutService`** (sign-out)
++ Required
 + Handled at the _SingleLogoutService_ URL in the metadata file
 + Allows the user to logout of the service
 + Incites a federated logout which logs the user out of all authenticated applications
@@ -54,6 +55,7 @@ These services must be included in the metadata:
 + Your application is not required to support this service, but it must be included in your metadata file. 
 
 **`AssertionConsumerService`** (sign-in)
++ Required
 + Handled at the _AssertionConsumerService_ URL in the metadata file
 + Allows the user to authenticate to a service
 + Leverages single sign on if the user has already authenticated
