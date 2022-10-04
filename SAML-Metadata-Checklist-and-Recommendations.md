@@ -59,7 +59,7 @@ These services must be included in the metadata:
 + Leverages single sign on if the user has already authenticated
 
 **`NameIDFormat`**
-+ The _ManageNameIDFormat_ format must be "persistent": 
++ The format of _NameIDFormat_ must be set to "persistent": 
 
 ```xml
 <md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</md:NameIDFormat> 
