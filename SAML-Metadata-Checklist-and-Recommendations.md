@@ -52,16 +52,18 @@ These services must be included in the metadata:
 + Handled at the _ManageNameIDService_ URL in the metadata
 + Informs your application if the user chooses to revoke their access to your application in the NSLS
 + Your application is not required to support this service, but it must be included in your metadata file. 
-+ The _ManageNameIDFormat_ format must be "persistent": 
-
-```xml
-<md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</md:NameIDFormat> 
-```
 
 **`AssertionConsumerService`** (sign-in)
 + Handled at the _AssertionConsumerService_ URL in the metadata file
 + Allows the user to authenticate to a service
 + Leverages single sign on if the user has already authenticated
+
+**`NameIDFormat'**
++ The _ManageNameIDFormat_ format must be "persistent": 
+
+```xml
+<md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</md:NameIDFormat> 
+```
 
 ### Certificates
 
