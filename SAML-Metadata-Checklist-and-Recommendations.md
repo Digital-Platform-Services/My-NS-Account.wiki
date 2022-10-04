@@ -58,7 +58,7 @@ These services must be included in the metadata:
 + Allows the user to authenticate to a service
 + Leverages single sign on if the user has already authenticated
 
-**`NameIDFormat'**
+**`NameIDFormat`**
 + The _ManageNameIDFormat_ format must be "persistent": 
 
 ```xml
