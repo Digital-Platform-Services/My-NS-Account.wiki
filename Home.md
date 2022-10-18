@@ -1,3 +1,17 @@
+<!-- --> 
+
+## Notice: Restricted Change Window
+
+Start: `06:00 (ET) 12 December 2022` 
+
+End: `08:00 (ET) 9 January 2023`
+
+Change activities for both non-prod and production integrations will be restricted during this window. 
+
+Please contact nsidentity@novascotia.ca for clarification if required.
+
+***
+
 The intended audience for the documentation includes Relying Party Architects, Integrators, Developers and Business stakeholders.
 
 # Start HERE
