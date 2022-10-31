@@ -110,4 +110,4 @@ Optionally, you can use the website, [JWT.io](https://jwt.io/) to decode and ver
 
 ## Next steps
 
-To complete the integration with the NSLS, submit your signed metadata file to Digital Platform Services: [NSIdentity@novascotia.ca](mailto:NSIdentity@novascotia.ca).
+To complete the integration with the NSiD, submit your signed metadata file to Digital Platform Services: [NSIdentity@novascotia.ca](mailto:NSIdentity@novascotia.ca).
