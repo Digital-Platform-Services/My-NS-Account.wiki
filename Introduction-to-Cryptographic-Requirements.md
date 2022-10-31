@@ -1,11 +1,11 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-Securing communication between the Nova Scotia Login Service (NSLS) and your application involves both digital encryption and signing. 
+Securing communication between NSiD and your application involves both digital encryption and signing. 
 
 * **Encryption** is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. 
 * **Signing** ensures the messages came from people or systems that we trust.
 
-In order to connect your application to the NSLS there are several cryptographic elements that need to be created. These elements ensure secure communication between the NSLS and your application (also known as a Relying Party (RP)).
+In order to connect your application to NSiD there are several cryptographic elements that need to be created. These elements ensure secure communication between NSiD and your application (also known as a Relying Party (RP)).
 
 ## What you need
 
