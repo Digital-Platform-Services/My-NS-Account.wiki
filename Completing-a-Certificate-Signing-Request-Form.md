@@ -23,7 +23,7 @@ After you've generated your private keys and CSR files, you'll need to complete 
 
 2. Complete the form: include your **application information**, **business contact** and **technical contact** information. 
 
-![NSiD Certificate Signing Request Form Example](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Form-Certificate-Signing-Request.png)
+![NSiD Certificate Signing Request Form Example](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSiD-Form-Certificate-Signing-Request.png)
 
 3. **Save** and **close** the form.
 
