@@ -4,7 +4,7 @@ The [Helpdesk workbook](https://github.com/Digital-Platform-Services/Nova-Scotia
 
 ### L1 Service Desk - End User Support
 
-NS Login Support Help Desk provides level one (L1), end user support. L1 support receives general login enquiries from users, unrelated to your application. This service is offered in a bilingual format (English and French) for any service connected to the NSLS Production environment.
+NS Login Support Help Desk provides level one (L1), end user support. L1 support receives general login enquiries from users, unrelated to your application. This service is offered in a bilingual format (English and French) for any service connected to the NSiD Production environment.
 
 The NS Login Support Help Desk can be reached via *Toll Free Number*: 1-844-322-9375
 
