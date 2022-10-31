@@ -1,9 +1,9 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
 
-## What is the Nova Scotia Login System (NSiD)? 
-The NSiD is an Identity and Access Management system (IAM) designed to provide individuals access to Nova Scotian digital services. 
+## What is NSiD? 
+Formerly known as the Nova Scotia Login System, NSiD is an Identity and Access Management system (IAM) designed to provide individuals access to Nova Scotian digital services. 
 
-The NSiD provides a single, centrally managed credential and identity to users. NSiD functionality includes:
+NSiD provides a single, centrally managed credential and identity to users. NSiD functionality includes:
 
 * account creation
 * authentication
@@ -14,22 +14,22 @@ The NSiD provides a single, centrally managed credential and identity to users. 
 * profile management
 
 ## Goals
-The NSiD requirements focus on the goal of securely centralizing: 
+NSiD requirements focus on the goal of securely centralizing: 
 
 * Identity and Credential Management;
 * Identity Attribute and Resource Authorization; and 
 * Authentication and Single-Sign-on.
 
-One of the key goals of the NSiD is to decouple customer-facing applications from direct dependency on, and communication with, proprietary back-end infrastructure for authenticating Individuals (citizens, non-citizens and Government of Nova Scotia employees) and the storage and sharing of personal information across government departments.
+One of the key goals of NSiD is to decouple customer-facing applications from direct dependency on, and communication with, proprietary back-end infrastructure for authenticating Individuals (citizens, non-citizens and Government of Nova Scotia employees) and the storage and sharing of personal information across government departments.
 
-The NSiD is based on the core concept of separating Identity and Credential from applications, which allows: 
+NSiD is based on the core concept of separating Identity and Credential from applications, which allows: 
 
 * An Individual the option to use an NSiD credential (citizen) or a government managed credential to access multiple digital services; 
 * An Individual the ability to centrally manage their credential and identity; 
 * The ability for the solution to provide flexibility for future and independent uses for credential and identity; and 
 * Relying Parties to have a more consistent integration interface regardless of the underlying credential used by the Individual. 
 
-## Who uses the NSiD?
+## Who uses NSiD?
 The system is currently being used by over 100,000 users (citizen, non-citizen and Nova Scotia provincial employees) who require access to online government services. 
 
 Individuals can create an NSiD username and password to login, while Nova Scotia Provincial Government and Health employees can use their Active Directory (STS or Health ADFS) credentials. 
@@ -45,21 +45,21 @@ Individuals can create an NSiD username and password to login, while Nova Scotia
 
 ![Single Sign-on Logic Flow Chart](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Single%20Sign-on%20Logic%20Flow%20Chart.svg)
 
-## What features can the NSiD provide Department Applications?
-In addition to the core authentication and identity management features, the NSiD has several configurable features that Department Applications (further defined as Relying Parties) can choose from. These features include:
+## What features can NSiD provide Department Applications?
+In addition to the core authentication and identity management features, NSiD has several configurable features that Department Applications (further defined as Relying Parties) can choose from. These features include:
 
 * role-based access controls;
 * Relying Party (RP) affiliations and;
 * authentication source control (citizen and/or employee)
 
-## What changes need to be made in order to integrate with the NSiD?
+## What changes need to be made in order to integrate with NSiD?
 Relying Parties will need to implement minor front-end changes to their application to allow users to login and logout of the NSiD, as well as to access their profile. With respect to required back end changes, RPs will need to ensure their application is either SAML 2.0 or OIDC compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. See our [RFP Requirements documentation](./RFP%20Documentation/Digital%20Identity%20-%20RFP%20Requirements%20-%2020190314.docx).
 
-## How does your application integrate with the NSiD?
+## How does your application integrate with NSiD?
 Relying Parties will need to ensure their application is either SAML 2.0 or OIDC 1.0 compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. See our [RFP Requirements documentation](./RFP%20Documentation/Digital%20Identity%20-%20RFP%20Requirements%20-%2020190314.docx).
 
 ## What information is provided in the SAML/OIDC messages?
-The NSiD will send a SAML or OIDC response message back to Relying Parties after a successful authentication. Included in that message is a configurable set of user attributes including:
+NSiD will send a SAML or OIDC response message back to Relying Parties after a successful authentication. Included in that message is a configurable set of user attributes including:
 
 * the user’s name
 * email address
@@ -67,14 +67,14 @@ The NSiD will send a SAML or OIDC response message back to Relying Parties after
 
 Applications will also receive logout, revocation and change notification messages.
 
-## What types of applications can be integrated with the NSiD?
-Any web or mobile application that has access to the internet can be integrated with the NSiD. 
+## What types of applications can be integrated with NSiD?
+Any web or mobile application that has access to the internet can be integrated with NSiD. 
 
 ## What if it is necessary to keep existing users’ accounts?
-While the migration process will vary between RPs, the DPS team will work with any new RR to create a unique, automated user migration process to ensure historic user accounts are not lost when the service is connected to the NSiD.
+While the migration process will vary between RPs, the DPS team will work with any new RR to create a unique, automated user migration process to ensure historic user accounts are not lost when the service is connected to NSiD.
 
-## What other Services are provided with the NSiD?
-As part of the managed service, the NSiD provides: 
+## What other Services are provided with NSiD?
+As part of the managed service, NSiD provides: 
 
 * a bilingual customer facing (Tier 1) Service Desk 8AM – 8PM AT
 * Monday to Friday to provide end user support
@@ -83,7 +83,7 @@ As part of the managed service, the NSiD provides:
 
 ##	High Level  Overview
 
-The NSiD is architected to rely on industry leading technologies which meet and exceed the requirements defined by the Province of Nova Scotia's Digital Platform Services (DPS) team. The architecture has been influenced by relevant Canadian standards such as:
+NSiD is architected to rely on industry leading technologies which meet and exceed the requirements defined by the Province of Nova Scotia's Digital Platform Services (DPS) team. The architecture has been influenced by relevant Canadian standards such as:
 
 * [Pan-Canadian Trust Framework (DRAFT)](https://diacc.ca/pan-canadian-trust-framework/)
 * [Pan-Canadian Assurance Model](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30678&section=html) 
