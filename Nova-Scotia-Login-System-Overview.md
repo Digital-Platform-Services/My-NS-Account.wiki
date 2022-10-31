@@ -36,7 +36,7 @@ Individuals can create an NSiD username and password to login, while Nova Scotia
 
 ## Identity Verification by Username
 
-![Identity Verification by Username](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSiD-Identity-Verification-by-Username.png)
+![Identity Verification by Username](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Identity-Verification-by-Username.png)
 
 
 
