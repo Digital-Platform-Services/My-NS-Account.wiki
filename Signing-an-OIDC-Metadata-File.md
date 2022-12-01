@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 ### What's in a signature
 
@@ -6,15 +6,15 @@ Digitally signing your metadata file allows our Identity Provider to verify the 
 
 ## Run the 2Keys Client Tools app
 
-Start by opening the [2Keys Client Tools](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools). 
+Start by opening the [2Keys Client Tools](https://github.com/Digital-Platform-Services/NSiD/wiki/2Keys-Client-Tools). 
 
 From the menu, select the **OIDC Metadata Signing** tab.
 
-![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-OIDC-Metadata-00.png)
+![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/img/Cryptography-2KEYS-Client-Toolkit-OIDC-Metadata-00.png)
 
 ## Signing the metadata
 
-![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-OIDC-Metadata-01.png)
+![2KEYS Client Tools - SAML Metadata Signing Menu](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/img/Cryptography-2KEYS-Client-Toolkit-OIDC-Metadata-01.png)
 
 ### Select your metadata file
 
@@ -99,7 +99,7 @@ In the following image, you can see the signing alias appears as plain text and 
 
 The signing alias **does _NOT_** include the -enc or -e suffix.
 
-![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-02.png?raw=true)
+![SAML Integration 1.7 Signing a metadata file-02](https://github.com/Digital-Platform-Services/NSiD/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.7%20Signing%20a%20Metadata%20File-02.png?raw=true)
 -->
 
 ### Validate
