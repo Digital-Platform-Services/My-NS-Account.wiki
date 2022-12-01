@@ -1,11 +1,11 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 2Keys Client Tools (the Toolkit) is a Java-based application that runs in your web browser; allowing you to generate the digital signing and encryption files you'll need to integration with NSiD. 
 
 ## What you'll need
 
 * Java Runtime Environment - https://www.java.com/en/download/
-* 2Keys Client Tools - [client-toolkit-ns-1.3.0.M2-SNAPSHOT.jar](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/raw/master/Metadata%20Toolkit/client-toolkit-ns-1.3.0.M2-SNAPSHOT.jar)	
+* 2Keys Client Tools - [client-toolkit-ns-1.3.0.M2-SNAPSHOT.jar](https://github.com/Digital-Platform-Services/NSiD/raw/master/Metadata%20Toolkit/client-toolkit-ns-1.3.0.M2-SNAPSHOT.jar)	
 
 ## Getting Started
 
@@ -21,8 +21,8 @@ Follow these steps to get the Toolkit running on your computer:
 
 4. You should see the following webpage load: 
 
-![2Keys Client Tools Launch](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-00.png)
+![2Keys Client Tools Launch](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/img/Cryptography-2KEYS-Client-Toolkit-00.png)
 
 ### Next
 
-[Generating Private Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
+[Generating Private Keys and Certificate Signing Requests](https://github.com/Digital-Platform-Services/NSiD/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
