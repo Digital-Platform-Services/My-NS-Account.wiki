@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 ## What is NSiD? 
 Formerly known as the Nova Scotia Login System, NSiD is an Identity and Access Management system (IAM) designed to provide individuals access to Nova Scotian digital services. 
@@ -36,14 +36,14 @@ Individuals can create an NSiD username and password to login, while Nova Scotia
 
 ## Identity Verification by Username
 
-![Identity Verification by Username](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/NSLS-Identity-Verification-by-Username.png)
+![Identity Verification by Username](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/img/NSLS-Identity-Verification-by-Username.png)
 
 
 
 
 ## Single Sign-on
 
-![Single Sign-on Logic Flow Chart](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Single%20Sign-on%20Logic%20Flow%20Chart.svg)
+![Single Sign-on Logic Flow Chart](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/img/Single%20Sign-on%20Logic%20Flow%20Chart.svg)
 
 ## What features can NSiD provide Department Applications?
 In addition to the core authentication and identity management features, NSiD has several configurable features that Department Applications (further defined as Relying Parties) can choose from. These features include:
