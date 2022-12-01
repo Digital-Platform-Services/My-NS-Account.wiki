@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 OpenID Connect 1.0 is a simple identity layer on top of the OAuth 2.0 protocol. It
 enables Clients to verify the identity of the End-User based on the authentication
