@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 ### An IMPORTANT note about Private Keys
 
@@ -33,11 +33,11 @@ With the Toolkit loaded into your web browser, the next steps will show you how 
 
 5. Once the form is completed as per below, click **Create Keys**: your browser initiate a .zip file download of both the Keys and CSRs. Save this file to your computer.
 
-![Cryptography 2KEYS Client Tools](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-01.png)
+![Cryptography 2KEYS Client Tools](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/img/Cryptography-2KEYS-Client-Toolkit-01.png)
 
 6. Next, open File Explorer (My Computer) and navigate to the folder where the .zip file was saved. 
 
-![Cryptography private keys and CSR files](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-Service/master/img/Cryptography-2KEYS-Client-Toolkit-02.png)
+![Cryptography private keys and CSR files](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/img/Cryptography-2KEYS-Client-Toolkit-02.png)
 
 ## Generated Files
 
@@ -60,6 +60,6 @@ Store your Signing and Encryption private key files and their passwords in a sec
 
 ### Next
 
-+ Complete the [Certificate Signing Request Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Completing-a-Certificate-Signing-Request-Form)
++ Complete the [Certificate Signing Request Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-a-Certificate-Signing-Request-Form)
 
-+ Create a Keystore: [JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12))
++ Create a Keystore: [JKS](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(PKCS12))
