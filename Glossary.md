@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 ### Credential Level of Assurance
 Credential Level of Assurance (Credential LOA) is a relative measure of the strength of the authenticator or authenticators being used to authenticate to a given system. This can range from username and password at LOA2 to strong cryptographic authentication at LOA4.
