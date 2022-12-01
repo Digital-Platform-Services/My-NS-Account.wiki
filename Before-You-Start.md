@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 # NSiD Integration Considerations
 
@@ -8,7 +8,7 @@
 
 + NSiD uses a persistent identifier for each user, for each application integrated with NSiD. Sometimes called the RPID, it takes the form of a sixty-four (64) digit hexadecimal number and appears as the NameID in SAML or Subject (sub) in OIDC. This must be stored in your application to identify the user when they authenticate. The RPID will stay consistent for the user even if they change their name, username or email address. The only time that it changes is if their account is deleted or they choose to revoke access to your service through NSiD. 
 
-+ Attribute mapping must happen between NSiD and your application. This equates to taking the list of all attributes supplied by NSiD and mapping them to your application taking into account data types and size limitations between the two systems. **[The complete list of attributes supplied by NSiD can be found here](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)**.
++ Attribute mapping must happen between NSiD and your application. This equates to taking the list of all attributes supplied by NSiD and mapping them to your application taking into account data types and size limitations between the two systems. **[The complete list of attributes supplied by NSiD can be found here](https://github.com/Digital-Platform-Services/NSiD/wiki/SAML-Attributes)**.
 
 + A link to an NSiD user profile (or Active Directory profile) is made available as an attribute to all user authentications. You may wish to share this link in your application to allow the user to update their user profile in NSiD and subsequently your application. It should be noted that few if any attributes stored in Active Directory identities are editable for the user but the link will at least provide the user with an idea of where their identity information is stored should they wish to update this information through an internal update to their Active Directory profile. 
 
@@ -38,7 +38,7 @@ You will need a way to map a user from NSiD to an already existing user record i
 
 ## User Attribute Update
 
-+ At any time, a user may update one of various user attributes (**[see Attributes List](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/SAML-Attributes)**) in NSiD. Depending on your application, this may have various down stream effects that you want to consider. 
++ At any time, a user may update one of various user attributes (**[see Attributes List](https://github.com/Digital-Platform-Services/NSiD/wiki/SAML-Attributes)**) in NSiD. Depending on your application, this may have various down stream effects that you want to consider. 
 
 + Updates to user attributes will not affect the RPID assigned to the user or your application. 
 
@@ -55,4 +55,3 @@ At any time, a user of the NSiD may either (1) sever their relationship with you
 2. User deletes their NSiD profile entirely
 
     + The NSiD user record will be purged from the system and all relationships between federated applications and that user will be severed. If your application is set up to receive SAML user revocation notices (ManageNameIDService), you will receive a message when this happens informing you to revoke the user with a given RPID. If the user creates a new NSiD identity and attempts to access your application again, a new RPID will be generated and passed along. Identity resolution may be required to match the new RPID to the previous record (if present) or a new user record will need to be generated in your application. 
-
