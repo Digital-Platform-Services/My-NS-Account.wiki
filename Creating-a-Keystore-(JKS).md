@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 ### About Keystores
 
@@ -16,7 +16,7 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
 
 2. Select the **Create Container** menu item (along the top of the page).
 
-![SAML Integration 1.5 Keystores-01](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-01.png?raw=true)
+![SAML Integration 1.5 Keystores-01](https://github.com/Digital-Platform-Services/NSiD/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-01.png?raw=true)
 
 3. **Signing Key and Certificate** section
    + In the **Key** row, click **Browse** and select the Signing Key (*-sign.key) file 
@@ -36,11 +36,11 @@ This Java implementation of a keystore is used in the NS Metadata Toolkit and is
 
 6. Once the form is completed as per below, click **Create**.
 
-![SAML Integration 1.5 Keystores-02](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-02.png?raw=true)
+![SAML Integration 1.5 Keystores-02](https://github.com/Digital-Platform-Services/NSiD/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-02.png?raw=true)
 
 You should get a screen (below) noting that the Keys and CSRs were successfully generated and saved to your computer. 
 
-![SAML Integration 1.5 Keystores-03](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-03.png?raw=true)
+![SAML Integration 1.5 Keystores-03](https://github.com/Digital-Platform-Services/NSiD/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-03.png?raw=true)
 
 7. Open **File Explorer** (**My Computer**) and navigate to the folder noted 
 
@@ -48,7 +48,7 @@ The folder should be:
 
 > C:\Users\<Username>\2K-Toolkit\
 
-![SAML Integration 1.5 Keystores-04](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-04.png?raw=true)
+![SAML Integration 1.5 Keystores-04](https://github.com/Digital-Platform-Services/NSiD/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.5%20Keystores-04.png?raw=true)
 
 ### Generated Keystore
 
