@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 Securing communication between NSiD and your application involves both digital encryption and signing. 
 
@@ -9,10 +9,10 @@ In order to connect your application to NSiD there are several cryptographic ele
 
 ## What you need
 
-Using the [2Keys Client Tools application](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/2Keys-Client-Tools), you'll be able to:
+Using the [2Keys Client Tools application](https://github.com/Digital-Platform-Services/NSiD/wiki/2Keys-Client-Tools), you'll be able to:
 
 * generate **Private Keys** and **Certificate Signing Requests** (CSRs): one of each for digital signing and encryption
-* create a **Keystore** ([JKS](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki/Creating-a-Keystore-(PKCS12)))
+* create a **Keystore** ([JKS](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(PKCS12)))
 *  **sign** and **validate** your application's metadata file (whether you're using SAML 2.0 or OIDC 1.0)
 
 ***
