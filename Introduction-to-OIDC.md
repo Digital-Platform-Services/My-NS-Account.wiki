@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-Service/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
 ## Purpose
 The purpose of this document is to help Government of Nova Scotia Departments and
