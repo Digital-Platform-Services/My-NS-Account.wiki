@@ -57,4 +57,4 @@ AssertionConsumerService | HTTP-POST
 Extensions > ChangeNotifyService | SOAP
 
 ## Next steps
-[Signing a SAML metadata file](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/wiki/Signing-a-SAML-Metadata-File).
+[Signing a SAML metadata file](https://github.com/Digital-Platform-Services/NSiD/wiki/Signing-a-SAML-Metadata-File)
