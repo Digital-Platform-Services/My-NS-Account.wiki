@@ -29,7 +29,7 @@ To generate a PKCS12 keystore (containing the certificate and private key), foll
 2. Run the following command for the **signing key** and **signing certificate**:
 
 ```
-openssl pkcs12 -export -CSP “Microsoft Enhanced RSA and AES Cryptographic Provider” -out XXX-pppp.pfx -inkey XXX-pppp.key -in xxx-pppp.pem 
+openssl pkcs12 -export -CSP "Microsoft Enhanced RSA and AES Cryptographic Provider" -out <XXX-pppp-container>.pfx -inkey <XXX-pppp-private>.key -in <xxx-pppp-certificate>.pem -passin pass:<PRIVATE-KEY-PASSWORD> -passout pass:<CONTAINER-PASSWORD>
 ```
 
 Where: 
