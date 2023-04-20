@@ -4,7 +4,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 # Start HERE
 * [Nova Scotia Login System Overview](https://github.com/Digital-Platform-Services/NSiD/wiki/Nova-Scotia-Login-System-Overview)
-* Before You Start - [NSiD Integration Considerations](https://github.com/Digital-Platform-Services/NSiD/wiki/Before-You-Start)
+* Before You Start - [My NS Account Integration Considerations](https://github.com/Digital-Platform-Services/NSiD/wiki/Before-You-Start)
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/NSiD/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/NSiD/wiki/Glossary)
 
@@ -15,7 +15,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 * Creating a Container: [Java Keystore (JKS)](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(JKS)) or [PKCS12 (P12) Container](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(PKCS12))
 
 
-## NSiD Forms
+## My NS Account Forms
 *  [Completing a Certificate Signing Request Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-a-Certificate-Signing-Request-Form)
 *  [Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-an-RP-Connectivity-Form)
 *  [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-the-Helpdesk-Form)
@@ -28,7 +28,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Metadata Specifications](https://github.com/Digital-Platform-Services/NSiD/wiki/OIDC-Metadata-Specifications)
 * [Example OIDC Metadata](https://github.com/Digital-Platform-Services/NSiD/wiki/Example-OIDC-Metadata)
 * [Signing an OIDC Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/wiki/Signing-an-OIDC-Metadata-File)
-* [NSiD IdP Metadata](https://github.com/Digital-Platform-Services/NSiD/wiki/OIDC-NSiD-IDP-Metadata)
+* [My NS Account IdP Metadata](https://github.com/Digital-Platform-Services/NSiD/wiki/OIDC-NSiD-IDP-Metadata)
 
 
 ## SAML 2.0 Integration Guide
