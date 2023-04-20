@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
 # My NS Account Integration Considerations
 
@@ -8,7 +8,7 @@
 
 + My NS Account uses a persistent identifier for each user, for each application integrated with My NS Account. Sometimes called the RPID, it takes the form of a sixty-four (64) digit hexadecimal number and appears as the NameID in SAML or Subject (sub) in OIDC. This must be stored in your application to identify the user when they authenticate. The RPID will stay consistent for the user even if they change their name, username or email address. The only time that it changes is if their account is deleted or they choose to revoke access to your service through My NS Account. 
 
-+ Attribute mapping must happen between My NS Account and your application. This equates to taking the list of all attributes supplied by My NS Account and mapping them to your application taking into account data types and size limitations between the two systems. **[The complete list of attributes supplied by My NS Account can be found here](https://github.com/Digital-Platform-Services/NSiD/wiki/SAML-Attributes)**.
++ Attribute mapping must happen between My NS Account and your application. This equates to taking the list of all attributes supplied by My NS Account and mapping them to your application taking into account data types and size limitations between the two systems. **[The complete list of attributes supplied by My NS Account can be found here](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/SAML-Attributes)**.
 
 + A link to an My NS Account user profile (or Active Directory profile) is made available as an attribute to all user authentications. You may wish to share this link in your application to allow the user to update their user profile in My NS Account and subsequently your application. It should be noted that few if any attributes stored in Active Directory identities are editable for the user but the link will at least provide the user with an idea of where their identity information is stored should they wish to update this information through an internal update to their Active Directory profile. 
 
@@ -38,7 +38,7 @@ You will need a way to map a user from My NS Account to an already existing user
 
 ## User Attribute Update
 
-+ At any time, a user may update one of various user attributes (**[see Attributes List](https://github.com/Digital-Platform-Services/NSiD/wiki/SAML-Attributes)**) in My NS Account. Depending on your application, this may have various down stream effects that you want to consider. 
++ At any time, a user may update one of various user attributes (**[see Attributes List](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/SAML-Attributes)**) in My NS Account. Depending on your application, this may have various down stream effects that you want to consider. 
 
 + Updates to user attributes will not affect the RPID assigned to the user or your application. 
 
