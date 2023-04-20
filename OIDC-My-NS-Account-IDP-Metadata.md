@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
 The IDP metadata for the Nova Scotia Login Services can be found at the following
 links.
