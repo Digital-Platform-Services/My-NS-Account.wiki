@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
 ## Confidential Client Metadata Specification
 The table below outlines all the possible metadata fields, along with the type,
