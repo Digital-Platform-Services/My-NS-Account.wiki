@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
 ### About Single Sign-on and Metadata
 
@@ -13,7 +13,7 @@ As part of the My NS Account integration process, we provide you with the IdP me
 
 ### My NS Account Integration - RP Metadata
 
-To complete the integration with My NS Account, you provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection. There are many applications/frameworks/modules that have the ability to automatically create a metadata file for SAML integration. In cases where you have to build your own metadata file from scratch, our **[metadata template](https://github.com/Digital-Platform-Services/NSiD/blob/master/Metadata%20Template/Metadata%20Template.xml)** is a freely available resource to assist you.
+To complete the integration with My NS Account, you provide us with XML data about your application that will define your application and how best to communicate with it for the SAML connection. There are many applications/frameworks/modules that have the ability to automatically create a metadata file for SAML integration. In cases where you have to build your own metadata file from scratch, our **[metadata template](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/Metadata%20Template/Metadata%20Template.xml)** is a freely available resource to assist you.
 
 
 ## Creating a custom metadata file
@@ -57,4 +57,4 @@ AssertionConsumerService | HTTP-POST
 Extensions > ChangeNotifyService | SOAP
 
 ## Next steps
-[Signing a SAML metadata file](https://github.com/Digital-Platform-Services/NSiD/wiki/Signing-a-SAML-Metadata-File)
+[Signing a SAML metadata file](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Signing-a-SAML-Metadata-File)
