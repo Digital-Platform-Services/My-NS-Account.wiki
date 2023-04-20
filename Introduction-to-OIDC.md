@@ -2,10 +2,10 @@
 
 ## Purpose
 The purpose of this document is to help Government of Nova Scotia Departments and
-Agencies to successfully integrate their program’s on-line service applications with NSiD.
+Agencies to successfully integrate their program’s on-line service applications with My NS Account.
 
 ## Scope
-This integration guide includes an overview of NSiD and its services, explains how
+This integration guide includes an overview of My NS Account and its services, explains how
 federated authentication works, provides information to help departments make
 informed architecture and technology choices, and outlines all of the major steps
 required to successfully integrate an on- line service application into the federation.
