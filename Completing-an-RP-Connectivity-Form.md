@@ -1,14 +1,14 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
 Once you've signed and validated your metadata file, you'll need to complete and submit an RP Connectivity form.
 
 1. Open the [My NS Account RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/NSiD%20-%20RFC%20Forms.xlsx) in Excel. You may encounter the following message (to continue, click **Enable Editing**). 
 
-![SAML Integration - Submitting your Metadata](https://github.com/Digital-Platform-Services/NSiD/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
+![SAML Integration - Submitting your Metadata](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
  
 + As this Excel workbook contains macros, you will need to click **Enable Content** to allow macros to run.
 
-![SAML Integration - Submitting your Metadata](https://github.com/Digital-Platform-Services/NSiD/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-05.png?raw=true)
+![SAML Integration - Submitting your Metadata](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-05.png?raw=true)
 
 2. From the **Select Form Type** drop-down, select **RP Connectivity Form (CON)**.
 
@@ -16,13 +16,13 @@ Once you've signed and validated your metadata file, you'll need to complete and
 
 4. Add the name of _your_ application to the **Application Name** field.
 
-![SAML Integration - Submitting your Metadata](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/SAML%20Integration%20Images/SAML%20Integration%201.8%20RP%20Connectivity-01.png)
+![SAML Integration - Submitting your Metadata](https://raw.githubusercontent.com/Digital-Platform-Services/My-NS-Account/master/SAML%20Integration%20Images/SAML%20Integration%201.8%20RP%20Connectivity-01.png)
 
 + Once completed, click **Create Form** to generate the form. This should bring you to the Connectivity Workbook in a worksheet named **CON-[Env]-[AppName]**.
 
 5. Complete the RP Connectivity Workbook, using the inline help to assist you. Ensure to include your application details and contact information. 
 
-![SAML Integration - Submitting your Metadata](https://raw.githubusercontent.com/Digital-Platform-Services/NSiD/master/SAML%20Integration%20Images/SAML%20Integration%201.8%20RP%20Connectivity-02.png)
+![SAML Integration - Submitting your Metadata](https://raw.githubusercontent.com/Digital-Platform-Services/My-NS-Account/master/SAML%20Integration%20Images/SAML%20Integration%201.8%20RP%20Connectivity-02.png)
 
 6. **Save** and **close** the Workbook.
 
