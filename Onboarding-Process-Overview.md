@@ -6,8 +6,8 @@ We **strongly recommend** following these processes to, first, integrate your no
 
 ## Private keys and certificate signing requests
 1. Download the [2Keys Client Tools](https://github.com/Digital-Platform-Services/NSiD/wiki/2Keys-Client-Tools) and follow [these instructions](https://github.com/Digital-Platform-Services/NSiD/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests) to generate both signing and encryption private keys and certificate signing requests (.csr)
-2. Next, complete the [NSiD Certificate Signing Request Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-a-Certificate-Signing-Request-Form)
-3. Send both .csr files and the completed NSiD Certificate Signing Request Form to: NSIdentity@NovaScotia.ca - **NEVER** send private keys or private key passwords
+2. Next, complete the [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-a-Certificate-Signing-Request-Form)
+3. Send both .csr files and the completed My NS Account Certificate Signing Request Form to: NSIdentity@NovaScotia.ca - **NEVER** send private keys or private key passwords
 4. Certificates are usually generated and returned to you within 2 business days
 
 Certificates generated for _non-production_ integrations are not acceptable for use with _production_ integrations. 
@@ -15,9 +15,9 @@ Certificates generated for _non-production_ integrations are not acceptable for 
 ## Metadata 
 1. Using the 2Keys Client Tools, your private keys, private key passwords and certificates, create a Keystore (either [JKS](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/NSiD/wiki/Creating-a-Keystore-(PKCS12)))
 2. Generate, then sign your metadata file (a [metadata template can be found here](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/blob/master/Metadata%20Template/Metadata%20Template.xml))
-3. Download the [NSiD RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/NSiD%20-%20RFC%20Forms.xlsx) document and follow the “[Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-an-RP-Connectivity-Form)” instructions
-4. Send the signed metadata file and completed NSiD RFC Form to: NSIdentity@NovaScotia.ca
-5. Once your application metadata has been received, an NSiD integration advisor will provide the *IdP Metadata* file your application will need to facilitate secure communicate with NSiD
+3. Download the [My NS Account RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/NSiD%20-%20RFC%20Forms.xlsx) document and follow the “[Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/NSiD/wiki/Completing-an-RP-Connectivity-Form)” instructions
+4. Send the signed metadata file and completed My NS Account RFC Form to: NSIdentity@NovaScotia.ca
+5. Once your application metadata has been received, an My NS Account integration advisor will provide the *IdP Metadata* file your application will need to facilitate secure communicate with My NS Account 
 6. The metadata integration process is usually completed within 3 business days. Once integrated, you will be notified, asked to test the integration and provide confirmation
 
 ### Production integrations
