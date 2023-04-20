@@ -109,4 +109,4 @@ The signing alias **does _NOT_** include the -enc or -e suffix.
 
 ## Next steps
 
-To complete the integration with NSiD, submit your signed metadata file to Digital Platform Services: [NSIdentity@novascotia.ca](mailto:NSIdentity@novascotia.ca).
+To complete the integration with My NS Account, submit your signed metadata file to us: [NSIdentity@novascotia.ca](mailto:NSIdentity@novascotia.ca).
