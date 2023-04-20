@@ -1,6 +1,6 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
+[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
-The [Helpdesk workbook](https://github.com/Digital-Platform-Services/NSiD/raw/master/Forms/NSiD%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.xlsx) is used to support your organization business support model.
+The [Helpdesk workbook](https://github.com/Digital-Platform-Services/My-NS-Account/raw/master/Forms/NSiD%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.xlsx) is used to support your organization business support model.
 
 ### L1 Service Desk - End User Support
 
