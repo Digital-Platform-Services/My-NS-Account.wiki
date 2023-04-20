@@ -3,7 +3,7 @@
 The intended audience for the documentation includes Relying Party Architects, Integrators, Developers and Business stakeholders.
 
 # Start HERE
-* [Nova Scotia Login System Overview](https://github.com/Digital-Platform-Services/NSiD/wiki/Nova-Scotia-Login-System-Overview)
+* [My NS Account Overview](https://github.com/Digital-Platform-Services/NSiD/wiki/My-NS-Account--Overview)
 * Before You Start - [My NS Account Integration Considerations](https://github.com/Digital-Platform-Services/NSiD/wiki/Before-You-Start)
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/NSiD/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/NSiD/wiki/Glossary)
