@@ -28,7 +28,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Metadata Specifications](https://github.com/Digital-Platform-Services/NSiD/wiki/OIDC-Metadata-Specifications)
 * [Example OIDC Metadata](https://github.com/Digital-Platform-Services/NSiD/wiki/Example-OIDC-Metadata)
 * [Signing an OIDC Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/wiki/Signing-an-OIDC-Metadata-File)
-* [My NS Account IdP Metadata](https://github.com/Digital-Platform-Services/NSiD/wiki/OIDC-NSiD-IDP-Metadata)
+* [My NS Account IdP Metadata](https://github.com/Digital-Platform-Services/NSiD/wiki/OIDC-My-NS-Account-IDP-Metadata)
 
 
 ## SAML 2.0 Integration Guide
