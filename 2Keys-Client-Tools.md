@@ -1,6 +1,6 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/NSiD/wiki)
 
-2Keys Client Tools (the Toolkit) is a Java-based application that runs in your web browser; allowing you to generate the digital signing and encryption files you'll need to integration with NSiD. 
+2Keys Client Tools (the Toolkit) is a Java-based application that runs in your web browser; allowing you to generate the digital signing and encryption files you'll need to integration with My NS Account. 
 
 ## What you'll need
 
