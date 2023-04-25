@@ -7,8 +7,8 @@ My NS Account follows single logout principles. Here are two scenarios which exp
 While logged into both "Service A" and "Service B", the user selects logout from "Service A". The expected result, aligning with single logout expectations, is that:
 
 1. The user is logged out of Service A
-2. The user is logged out of My NS Account
-3. The user is logged out of Service B
+2. The user is logged out of Service B
+3. The user is logged out of My NS Account
 
 ## Logout From My NS Account
 
