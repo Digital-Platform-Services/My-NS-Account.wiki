@@ -5,6 +5,7 @@ The intended audience for the documentation includes Relying Party Architects, I
 # Start HERE
 * [My NS Account Overview](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/My-NS-Account--Overview)
 * Before You Start - [My NS Account Integration Considerations](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Before-You-Start)
+* [How does the single logout process function?])https://github.com/Digital-Platform-Services/My-NS-Account/wiki/How-Does-Single-Log-Out-Function%3F(
 * [Onboarding Process Overview](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Onboarding-Process-Overview)
 * [Glossary](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Glossary)
 
