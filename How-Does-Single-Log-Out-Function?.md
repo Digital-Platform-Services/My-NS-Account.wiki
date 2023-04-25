@@ -18,7 +18,7 @@ While logged into both "Service A" and "Service B", the user selects logout from
 2. The user is logged out of Service A
 3. The user is logged out of Service B
 
-### Caveats
+## Caveats
 
 My NS Account will send logout messages to all services that it understands to have an active session, and the service is expected to acknowledge the logout request and process it. However, there are instances where they are not processed nor acknowledge:
 
