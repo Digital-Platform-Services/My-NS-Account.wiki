@@ -20,7 +20,7 @@ While logged into both "Service A" and "Service B", the user selects logout from
 
 ## Caveats
 
-My NS Account will send logout messages to all services that it understands to have an active session, and the service is expected to acknowledge the logout request and process it. However, there are instances where they are not processed nor acknowledge:
+My NS Account will send logout messages to all services that it understands to have an active session, and the service is expected to acknowledge the logout request at a minimum. However, there are instances where logout messages are not processed nor acknowledge:
 
 1. If acknowledged but not processed by the service (or the logout fails in the service), there is no notification to the user
 2. If not acknowledged and the user logs out from the service, there is no notification to the user that other services did not logout
