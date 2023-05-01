@@ -19,7 +19,7 @@ Please take some time to consider the security of your private keys. Specificall
 
 After you've generated your private keys and CSR files, you'll need to complete the Certificate Signing Request form.
 
-1. Open [My NS Account Certificate Signing Request Form.xlsx](https://github.com/Digital-Platform-Services/My-NS-Account/raw/master/Forms/NSiD%20Certificate%20Signing%20Request%20Form.xlsx) in Excel. 
+1. Open [My NS Account Certificate Signing Request Form.xlsx](https://github.com/Digital-Platform-Services/My-NS-Account/raw/master/Forms/MyNSAccount%20Certificate%20Signing%20Request%20Form.xlsx) in Excel. 
 
 2. Complete the form: include your **application information**, **business contact** and **technical contact** information. 
 
