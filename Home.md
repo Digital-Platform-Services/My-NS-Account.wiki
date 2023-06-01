@@ -1,5 +1,3 @@
-***
-
 The intended audience for the documentation includes Relying Party Architects, Integrators, Developers and Business stakeholders.
 
 # Start HERE
