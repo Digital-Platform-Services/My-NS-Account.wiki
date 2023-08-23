@@ -4,14 +4,14 @@ My NS Account offers both _non-production_ and _production_ environments.
 
 We **strongly recommend** following these processes to, first, integrate your non-production application(s) into _non-production_ environment. Once successfully integrated, simply repeat these processes for a production integration.
 
-## Private keys and certificate signing requests
+## Request Certificates and Keystores
 
-1. Generate both signing and encryption private keys and certificate signing request (.csr) files by following [these instructions](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Generating-Private-Keys-and-Certificate-Signing-Requests)
-2. Next, complete the [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form)
-3. Send both .csr files and the completed My NS Account Certificate Signing Request Form to: NSIdentity@NovaScotia.ca - **NEVER** send private keys or private key passwords
-4. Certificates are usually generated and returned to you within 2 business days
+Complete the [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form)
+
+Certificates, Private Keys and Keystores (JKS and PKCS12 formats) are usually generated and returned to you within 2 business days.
 
 Certificates generated for _non-production_ integrations are not acceptable for use with _production_ integrations. 
+
 
 ## Metadata 
 
