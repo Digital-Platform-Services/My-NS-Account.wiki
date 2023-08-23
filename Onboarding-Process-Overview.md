@@ -15,10 +15,10 @@ Certificates generated for _non-production_ integrations are not acceptable for 
 1. Download the [My NS Account RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/NSiD%20-%20RFC%20Forms.xlsx) document and follow the “[Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-an-RP-Connectivity-Form)” instructions
 2. Create an RP metadata file that includes the end-points of your application. Choose either: [SAML metadata template](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/blob/master/Metadata%20Template/Metadata%20Template.xml) or view our [OIDC templates](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Example-OIDC-Metadata)
 3. Send the metadata file and completed My NS Account RFC Form to: NSIdentity@NovaScotia.ca
-4. Once your application metadata has been received, an My NS Account integration advisor will provide the *IdP Metadata* file your application will need to facilitate secure communicate with My NS Account 
-5. The metadata integration process is usually completed within 3 business days. Once integrated, you will be notified, asked to test the integration and provide confirmation
 
-If your application requires one, create either a  [JKS](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Creating-a-Keystore-(PKCS12)) using your private keys, private key passwords and certificates.
+Once your application metadata has been received, an My NS Account integration advisor will provide the *IdP Metadata* file your application will need to facilitate secure communicate with My NS Account 
+
+The metadata integration process is usually completed within 3 business days. Once integrated, you will be notified, asked to test the integration and provide confirmation
 
 ### Production integrations
 
