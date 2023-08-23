@@ -6,7 +6,7 @@ We **strongly recommend** following these processes to, first, integrate your no
 
 ## Request Certificates and Keystores
 
-Complete the [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form). Certificates, Private Keys and Keystores (JKS and PKCS12 formats) are usually turned around within 2 business days.
+1. Complete the [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form). Certificates, Private Keys and Keystores (JKS and PKCS12 formats) are usually turned around within 2 business days.
 
 Certificates generated for _non-production_ integrations are not acceptable for use with _production_ integrations. Please request a separate set of cryptographic documents for production integrations.
 
