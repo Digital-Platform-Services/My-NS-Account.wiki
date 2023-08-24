@@ -2,8 +2,8 @@
 
 Securing communication between My NS Account and your application involves both digital signing and encryption. 
 
-* **Encryption** is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. 
 * **Signing** ensures the messages came from people or systems that we trust.
+* **Encryption** is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. 
 
 In order to connect your application to My NS Account there are several cryptographic elements that need to be created. These elements ensure secure communication between My NS Account and your application (also known as a Relying Party (RP)).
 
