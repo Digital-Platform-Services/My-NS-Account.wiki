@@ -1,6 +1,6 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
-Securing communication between My NS Account and your application involves both digital encryption and signing. 
+Securing communication between My NS Account and your application involves both digital signing and encryption. 
 
 * **Encryption** is the process of encoding messages in order to ensure that the message is only accessed by authorized people or systems. 
 * **Signing** ensures the messages came from people or systems that we trust.
