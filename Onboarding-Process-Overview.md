@@ -1,8 +1,6 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
-My NS Account offers both _non-production_ and _production_ environments.
-
-We **strongly recommend** integrating your non-production application(s) into our _non-production_ environment. Once successfully integrated, simply repeat these processes for a production integration.
+My NS Account offers both _non-production_ and _production_ environments. We **strongly recommend** integrating your non-production application(s) into our _non-production_ environment. Once successfully integrated, simply repeat these processes for a production integration.
 
 ## Request Signing/Encryption Certificates and Keystores
 
