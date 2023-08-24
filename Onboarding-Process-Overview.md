@@ -2,7 +2,7 @@
 
 My NS Account offers both _non-production_ and _production_ environments.
 
-We **strongly recommend** you integrate your non-production application(s) into _non-production_ environment. Once successfully integrated, simply repeat these processes for a production integration.
+We **strongly recommend** integrating your non-production application(s) into our _non-production_ environment. Once successfully integrated, simply repeat these processes for a production integration.
 
 ## Request Certificates and Keystores
 
