@@ -10,8 +10,5 @@
 
 4. Send the completed form to: [NSIdentity@novascotia.ca](mailto:NSIdentity@novascotia.ca).
 
-## Next Steps
-
-The Digital Identity and Trust team will send you Certificates. 
-
 The timeframe for generating and returning certificates and keystores is generally 2 business days.
+
