@@ -7,14 +7,6 @@ Securing communication between My NS Account and your application involves both 
 
 In order to connect your application to My NS Account there are several cryptographic elements that need to be created. These elements ensure secure communication between My NS Account and your application (also known as a Relying Party (RP)).
 
-## What you need
-
-Using the [2Keys Client Tools application](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/2Keys-Client-Tools), you'll be able to:
-
-* generate **Private Keys** and **Certificate Signing Requests** (CSRs): one of each for digital signing and encryption
-* create a **Keystore** ([JKS](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Creating-a-Keystore-(JKS)) or [PKCS12](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Creating-a-Keystore-(PKCS12)))
-*  **sign** and **validate** your application's metadata file (whether you're using SAML 2.0 or OIDC 1.0)
-
 ***
 
 ### An IMPORTANT note about Private Keys
