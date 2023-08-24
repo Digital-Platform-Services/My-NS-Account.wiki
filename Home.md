@@ -9,8 +9,6 @@ The intended audience for the documentation includes Relying Party Architects, I
 
 ## Cryptographic Requirements
 * [Introduction to Cryptographic Requirements](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Introduction-to-Cryptographic-Requirements)
-* Creating a Container: [Java Keystore (JKS)](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Creating-a-Java-Keystore-(JKS)) or [PKCS12 (P12) Container](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Creating-a-Keystore-(PKCS12))
-
 
 ## My NS Account Forms
 *  [Completing a Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form)
