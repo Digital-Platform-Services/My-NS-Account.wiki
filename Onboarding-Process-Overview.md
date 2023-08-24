@@ -8,7 +8,7 @@ We **strongly recommend** integrating your non-production application(s) into ou
 
 1. Download and complete a copy of our [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form). 
 
-2. Return the completed form to ==NSIdentity@novascotia.ca==
+2. Return the completed form to NSIdentity@novascotia.ca
 
 Certificates, Private Keys and Keystores (JKS and PKCS12 formats) are usually turned around within 2 business days.
 
