@@ -14,7 +14,7 @@ Certificates generated for _non-production_ integrations are not acceptable for 
 ## Metadata 
 
 1. Download the [My NS Account RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/NSiD%20-%20RFC%20Forms.xlsx) document and follow the “[Completing an RP Connectivity Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-an-RP-Connectivity-Form)” instructions
-2. Create an RP metadata file (either SAML or OIDC) that includes the end-points of your application. Choose either: [SAML metadata template](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/blob/master/Metadata%20Template/Metadata%20Template.xml) or view our [OIDC templates](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Example-OIDC-Metadata)
+2. Create an RP metadata file that includes the end-points of your application. Choose either: [SAML metadata template](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/blob/master/Metadata%20Template/Metadata%20Template.xml) or view our [OIDC templates](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Example-OIDC-Metadata)
 3. Send the metadata file and completed My NS Account RFC Form to: NSIdentity@NovaScotia.ca
 
 Once your application metadata has been received, an My NS Account integration advisor will provide the *IdP Metadata* file your application will need to facilitate secure communicate with My NS Account 
