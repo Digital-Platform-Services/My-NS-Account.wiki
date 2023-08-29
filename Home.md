@@ -22,7 +22,6 @@ The intended audience for the documentation includes Relying Party Architects, I
 * [Technology Options for OIDC](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Technology-Options-for-OIDC)
 * [Metadata Specifications](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/OIDC-Metadata-Specifications)
 * [Example OIDC Metadata](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Example-OIDC-Metadata)
-* [Signing an OIDC Metadata File](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/wiki/Signing-an-OIDC-Metadata-File)
 * [My NS Account IdP Metadata](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/OIDC-My-NS-Account-IDP-Metadata)
 
 
