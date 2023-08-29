@@ -55,6 +55,3 @@ SingleLogoutService | _HTTP-Redirect_ and _SOAP_
 ManageNameIDService | SOAP
 AssertionConsumerService | HTTP-POST
 Extensions > ChangeNotifyService | SOAP
-
-## Next steps
-[Signing a SAML metadata file](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Signing-a-SAML-Metadata-File)
