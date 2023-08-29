@@ -81,4 +81,3 @@ These services must be included in the metadata:
 
 + Encoding - ensure metadata files are saved in UTF-8 encoding, prior to attempting to sign and validate the metadata file using the Metadata Toolkit
 + Secure service endpoint URLs - ensure your service endpoint URLs are using secure protocol 'https' (communicating over port 443)
-+ Ensure you're using the latest versions of the [2Keys Toolkit](https://github.com/Digital-Platform-Services/My-NS-Account/tree/master/Metadata%20Toolkit) and [SAML metadata template](https://github.com/Digital-Platform-Services/My-NS-Account/tree/master/Metadata%20Template)
