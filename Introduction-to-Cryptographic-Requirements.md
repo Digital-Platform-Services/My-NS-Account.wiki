@@ -7,7 +7,7 @@ Securing communication between My NS Account and your application involves both 
 
 In order to connect your application to My NS Account there are several cryptographic elements that need to be created. These elements ensure secure communication between My NS Account and your application (also known as a Relying Party (RP)).
 
-## Request Signing/Encryption Certificates and Keystores
+## Request Signing/Encryption Certificates
 
 1. Download and complete a copy of our [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form)
 
