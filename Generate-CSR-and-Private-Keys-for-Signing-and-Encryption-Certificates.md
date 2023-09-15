@@ -15,7 +15,7 @@ Using OpenSSL, generate private keys (._key_) and Certificate signing request fi
 
 3. When ready, send both CSR files and a copy of the completed [Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form) to [NSIdentity@novascotia.ca](mailto:nsidentity@novascotia.ca)
 
-Certificates, Private Keys and Keystores (JKS and PKCS12 formats) are usually turned around within 2 business days.
+Certificates are typically turned around within 2 business days.
 
 ### An IMPORTANT note about Private Keys
 
