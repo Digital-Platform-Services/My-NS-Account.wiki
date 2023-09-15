@@ -7,7 +7,7 @@ My NS Account offers both _non-production_ and _production_ environments. We **s
 1. Download and complete a copy of our [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form)
 2. Return the completed form to [NSIdentity@novascotia.ca](mailto:nsidentity@novascotia.ca)
 
-Certificates, Private Keys and Keystores (JKS and PKCS12 formats) are usually turned around within 2 business days.
+Certificates, are usually turned around within 2 business days.
 
 Certificates generated for _non-production_ integrations are not acceptable for use with _production_ integrations. Please request a separate set of cryptographic documents for production integrations.
 
