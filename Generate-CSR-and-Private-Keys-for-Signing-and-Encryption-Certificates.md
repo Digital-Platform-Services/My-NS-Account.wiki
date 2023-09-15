@@ -12,7 +12,6 @@ Using OpenSSL, generate private keys (._key_) and Certificate signing request fi
 ```
 >openssl req -out Encryption.csr -new -newkey rsa:2048 -keyout privateKey-Enc.key -passout pass:<password>
 ```
-
 ***
 ### An IMPORTANT note about Private Keys
 
