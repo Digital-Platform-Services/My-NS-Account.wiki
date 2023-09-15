@@ -13,13 +13,8 @@ Using OpenSSL, generate private keys (._key_) and Certificate signing request fi
 >openssl req -out Encryption.csr -new -newkey rsa:2048 -keyout privateKey-Enc.key -passout pass:<password>
 ```
 
-3. When ready, send both CSR files and a copy of the completed [Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form) to [NSIdentity@novascotia.ca](mailto:nsidentity@novascotia.ca)
-
-Certificates are typically turned around within 2 business days.
-
-### An IMPORTANT note about Private Keys
-
 ***
+### An IMPORTANT note about Private Keys
 
 It is important that you **safeguard your private keys (.key files)**. 
 
@@ -34,6 +29,8 @@ Please take some time to consider the security of your private keys, specificall
 + who will have access to them
 
 **NEVER SHARE** your private keys. Never. Ever.
-
 ***
 
+3. When ready, send both CSR files and a copy of the completed [Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form) to [NSIdentity@novascotia.ca](mailto:nsidentity@novascotia.ca)
+
+Certificates are typically turned around within 2 business days.
