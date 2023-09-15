@@ -20,7 +20,6 @@ Certificates are typically turned around within 2 business days.
 Certificates generated for _non-production_ integrations are not acceptable for use with _production_ integrations. Please request a separate set of cryptographic documents for production integrations.
 
 ***
-
 ### An IMPORTANT note about Private Keys
 
 It is important that you **safeguard your private keys (.key files)**. 
@@ -36,3 +35,4 @@ Please take some time to consider the security of your private keys, specificall
 + who will have access to them
 
 **NEVER SHARE** your private keys. Never. Ever.
+***
