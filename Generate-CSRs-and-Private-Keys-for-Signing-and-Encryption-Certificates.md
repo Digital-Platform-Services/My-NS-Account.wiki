@@ -4,7 +4,7 @@ Using OpenSSL, generate private keys (._key_) and Certificate signing request fi
  
 1. If not installed, download and install OpenSSL
 
-2. From a command prompt run the following command
+2. From a command prompt run the following commands:
 
 ```
 openssl req -out Signing.csr -new -newkey rsa:2048 -nodes -keyout privateKey-Sign.key -passout pass:<password> 
