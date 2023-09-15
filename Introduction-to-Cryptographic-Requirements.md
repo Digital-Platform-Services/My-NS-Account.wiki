@@ -13,7 +13,7 @@ In order to connect your application to My NS Account there are several cryptogr
 
 2. [Generate CSR and Private Keys for Signing and Encryption Certificates](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Generate-CSR-and-Private-Keys-for-Signing-and-Encryption-Certificates)
 
-3. Return the completed form and CSR files to [NSIdentity@novascotia.ca](mailto:nsidentity@novascotia.ca)
+3. Return both CSR files and the completed Certificate Signing Request Form to [NSIdentity@novascotia.ca](mailto:nsidentity@novascotia.ca)
 
 Certificates, Private Keys and Keystores (JKS and PKCS12 formats) are usually turned around within 2 business days.
 
