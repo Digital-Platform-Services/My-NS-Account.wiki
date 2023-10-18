@@ -4,4 +4,4 @@ Security Assertion Markup Language (SAML) is an XML-based framework for authenti
 
 SAML is a standard single sign-on (SSO) format. Authentication information is exchanged through digitally signed XML documents, enabling seamless authentication.
 
-In addition, the NS Login Service utilizes HTTP Redirect binding and SAML SOAP Binding.
+In addition, My NS Account utilizes HTTP Redirect binding and SAML SOAP Binding.
