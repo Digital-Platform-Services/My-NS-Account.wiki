@@ -22,7 +22,7 @@ SAML message signing ensures that:
 * The messages are sent by the legitimate parties
 * The messages are not replayed by malicious actors
 
-## Message Encryption
+## Message encryption
 
 SAML message encryption is a way to protect the confidentiality and integrity of SAML messages between an identity provider (IdP) and a service provider (SP). Just like SAML message signing, message encryption also uses public key cryptography, which means that each party has a pair of keys: a public key and a private key. The public key can be shared with anyone, while the private key is kept secret.
 
