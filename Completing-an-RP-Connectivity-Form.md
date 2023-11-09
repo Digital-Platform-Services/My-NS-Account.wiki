@@ -2,7 +2,7 @@
 
 Once you've signed and validated your metadata file, you'll need to complete and submit an RP Connectivity form.
 
-1. Open the [My NS Account RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/MyNSAccount%20-%20RFC%20Forms.xlsx) in Excel. You may encounter the following message (to continue, click **Enable Editing**). 
+1. Open the [My NS Account RFC Forms.xlsm](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/MyNSAccount%20-%20RFC%20Form.xlsx) in Excel. You may encounter the following message (to continue, click **Enable Editing**). 
 
 ![SAML Integration - Submitting your Metadata](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/SAML%20Integration%20Images/SAML%20Integration%201.3%20Loading%20NS%20Metadata%20Toolkit-04.png?raw=true)
  
