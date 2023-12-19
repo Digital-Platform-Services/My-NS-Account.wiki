@@ -30,7 +30,7 @@ For example:
 <mdui:Description xml:lang="en">Description of your application (DEV)</mdui:Description>
 <mdui:Description xml:lang="fr">Description de votre candidature (DEV)</mdui:Description>
 ```
-The application name and description will be displayed to NSLS account holders when managing their accounts.
+The application name and description will be displayed to My NS Account holders when managing their accounts.
 
 ### Services
 
@@ -41,7 +41,7 @@ These services must be included in the metadata:
 + Handled at the _SingleLogoutService_ URL in the metadata file
 + Allows the user to logout of the service
 + Incites a federated logout which logs the user out of all authenticated applications
-+ We do not require your application to log out on a federated logout that you do not initiate but do require you to return a message to the NSLS noting successful completion
++ We do not require your application to log out on a federated logout that you do not initiate but do require you to return a message to My NS Account noting successful completion
 + Presently there are two Single Logout Bindings supported: `SOAP` and `HTTP-Redirect`. Choose one binding for _SingleLogoutService_ and remove the other from the file, before signing
 
 **`AssertionConsumerService`** (sign-in)
@@ -52,12 +52,12 @@ These services must be included in the metadata:
 
 **`ChangeNotifyService`** (change notification)
 + Handled at the _ChangeNotifyService_ URL in the metadata file
-+ Informs your application if the user has changed their user information (username, name, email, etc.) in the NSLS
++ Informs your application if the user has changed their user information (username, name, email, etc.) in My NS Account
 + Your application is _not required_ to support this service, but it must be included in your metadata file
 
 **`ManageNameIDService`** (user revocation notification)
 + Handled at the _ManageNameIDService_ URL in the metadata
-+ Informs your application if the user chooses to revoke their access to your application in the NSLS
++ Informs your application if the user chooses to revoke their access to your application in My NS Account
 + Your application is _not required_ to support this service, but it must be included in your metadata file 
 
 **`NameIDFormat`**
