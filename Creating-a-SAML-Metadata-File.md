@@ -28,15 +28,13 @@ To complete the integration with My NS Account, you provide us with XML data abo
 No matter how you go about generating your metadata file, there are a few minimum requirements:
 1. A unique EntityID
 
-2. The DisplayName needs to be included in Extensions > UIInfo > DisplayName
-
-3. The Signature shall use:
+2. The Signature shall use:
    + xml-enc-c14n canonicalization
    + rsa-sha256 signature method
    + the following transforms: `enveloped signature` AND  `xml-enc-c14n`
    + sha256 digest method
 
-4. In the SPSSODescriptor:
+3. In the SPSSODescriptor:
    + AuthnRequestsSigned must be true
 
    + WantAssertionsSigned must be true
