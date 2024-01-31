@@ -17,21 +17,6 @@ entityID="ca.yourAppName.dev"
 validUntil="yyyy-mm-ddT00:00:00.000Z">
 ```
 
-### Display Name and Description
-
-Include the unique application name and a brief, one-line description of the application, for both English and French. For all non-production (dev/test/stage) application integrations, we recommend including the application environment, in brackets. 
-
-For example: 
-```xml
-<mdui:DisplayName xml:lang="en">Application name (DEV)</mdui:DisplayName>
-<mdui:DisplayName xml:lang="fr">Nom de l'application (DEV)</mdui:DisplayName>
-```
-```xml
-<mdui:Description xml:lang="en">Description of your application (DEV)</mdui:Description>
-<mdui:Description xml:lang="fr">Description de votre candidature (DEV)</mdui:Description>
-```
-The application name and description will be displayed to My NS Account holders when managing their accounts.
-
 ### Services
 
 These services must be included in the metadata:
