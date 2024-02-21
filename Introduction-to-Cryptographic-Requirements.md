@@ -11,7 +11,7 @@ In order to connect your application to My NS Account, cryptographic elements ar
 
 1. Download and complete a copy of our [My NS Account Certificate Signing Request Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-a-Certificate-Signing-Request-Form)
 
-2. [Generate CSR and Private Keys for Signing and Encryption Certificates](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Generate-CSR-and-Private-Keys-for-Signing-and-Encryption-Certificates)
+2. [Generate CSR and Private Keys for Signing and Encryption Certificates](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Generate-CSRs-and-Private-Keys-for-Signing-and-Encryption-Certificates)
 
 3. Return both CSR files and the completed Certificate Signing Request Form to [NSIdentity@novascotia.ca](mailto:nsidentity@novascotia.ca)
 
