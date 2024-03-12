@@ -53,11 +53,11 @@ In addition to the core authentication and identity management features, My NS A
 * authentication source control (citizen and/or employee)
 
 ## What changes need to be made in order to integrate with My NS Account?
-Relying Parties will need to implement minor front-end changes to their application to allow users to login and logout of My NS Account, as well as to access their profile. With respect to required back end changes, RPs will need to ensure their application is either SAML 2.0 or OIDC compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. See our [RFP Requirements documentation](./RFP%20Documentation/Digital%20Identity%20-%20RFP%20Requirements%20-%2020190314.docx).``````
+Relying Parties will need to implement minor front-end changes to their application to allow users to login and logout of My NS Account, as well as to access their profile. With respect to required back end changes, RPs will need to ensure their application is either SAML 2.0 or OIDC compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. See our [RFP Requirements documentation](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/RFP%20Documentation/Identity%20-%20RFP%20Requirements%20-%2020231027.pdf).``````
 
 ## How does your application integrate with My NS Account?
-Relying Parties will need to ensure their application is either SAML 2.0 or OIDC 1.0 compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. See our [RFP Requirements documentation](./RFP%20Documentation/Digital%20Identity%20-%20RFP%20Requirements%20-%2020190314.docx).
-https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/RFP%20Documentation/Identity%20-%20RFP%20Requirements%20-%2020231027.pdf
+Relying Parties will need to ensure their application is either SAML 2.0 or OIDC 1.0 compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. See our [RFP Requirements documentation](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/RFP%20Documentation/Identity%20-%20RFP%20Requirements%20-%2020231027.pdf).
+
 
 
 ## What information is provided in the SAML/OIDC messages?
