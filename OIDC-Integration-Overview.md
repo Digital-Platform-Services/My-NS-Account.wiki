@@ -34,3 +34,5 @@ code challenge**, as specified in [iGov.OAuth2](https://openid.net/specs/openid-
 ## Authorization Code Flow Overview
 
 ![Authorization Code Flow](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-System/master/img/OIDC-Authorization-Code-Flow.png)
+
+[Latest OIDC Specification Doc](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/docs/My%20NS%20Account%20OIDC%20Integration%20Guide_v1.4.pdf)
