@@ -19,6 +19,7 @@ My NS Account supports both confidential and public clients using the **Authoriz
 requirements.
 
 Refer to [OIDC](http://openid.net/specs/openid-connect-core-1_0.html) for complete details of the OpenID Connect protocol.
+[**Latest OIDC Specification Doc**](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/docs/My%20NS%20Account%20OIDC%20Integration%20Guide_v1.4.pdf)
 
 ## Confidential Client Authorization Code Flow
 Confidential clients must pass the authentication request parameters as a JWT as
@@ -35,4 +36,3 @@ code challenge**, as specified in [iGov.OAuth2](https://openid.net/specs/openid-
 
 ![Authorization Code Flow](https://raw.githubusercontent.com/Digital-Platform-Services/Nova-Scotia-Login-System/master/img/OIDC-Authorization-Code-Flow.png)
 
-[Latest OIDC Specification Doc](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/docs/My%20NS%20Account%20OIDC%20Integration%20Guide_v1.4.pdf)
