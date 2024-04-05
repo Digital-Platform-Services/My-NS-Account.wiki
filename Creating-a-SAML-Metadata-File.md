@@ -40,6 +40,8 @@ No matter how you go about generating your metadata file, there are a few minimu
    + WantAssertionsSigned must be true
 
    + NameIDFormat must be persistent
+   + NameIDPolicy must be AllowCreate="true"
+
 
    + KeyDescriptors 
         + Signing and Encryption use must be supplied 
