@@ -22,6 +22,7 @@ Source|URL
 ------------|------------
 [OIDC]|[http://openid.net/specs/openid-connect-core-1_0.html](http://openid.net/specs/openid-connect-core-1_0.html)
 [iGov.OIDC]|[https://openid.bitbucket.io/iGov/openid-igov-profile-id1.html](https://openid.bitbucket.io/iGov/openid-igov-profile-id1.html)
+[iGov.OIDC latest]|[latest https://openid.net/specs/openid-igov-openid-connect-1_0-04.html]
 [iGov.OAuth2]|[https://openid.net/specs/openid-igov-oauth2-1_0-02.html#rfc.section.3.1.7](https://openid.net/specs/openid-igov-oauth2-1_0-02.html#rfc.section.3.1.7)
 [iGov.OAuth2] latest|Doc 2023 https://openid.net/specs/openid-igov-oauth2-1_0.html
 [CATS 3.0] OpenID Connect 1.0 Deployment Profile|[https://canada-ca.github.io/CATS-STAE/oidc1-en.html](https://canada-ca.github.io/CATS-STAE/oidc1-en.html)
