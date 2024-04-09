@@ -15,8 +15,9 @@ as OpenID Providers (OPs). OAuth 2.0 Clients using OpenID Connect are also refer
 to as Relying Parties (RPs).
 
 
-My NS Account supports both confidential and public clients using the **Authorization Code Flow**. The Implicit and Hybrid Flows are **not** supported, as per [iGov.OAuth2](https://openid.net/specs/openid-igov-oauth2-1_0-02.html#rfc.section.3.1.7) and [CATS 3](https://canada-ca.github.io/CATS-STAE/oidc1-en.html)
-requirements.
+My NS Account supports both confidential and public clients using the **Authorization Code Flow**. The Implicit and Hybrid Flows are **not** supported, as per [iGov.OAuth2](https://openid.net/specs/openid-igov-oauth2-1_0-02.html#rfc.section.3.1.7) 
+and [CATS 3](https://canada-ca.github.io/CATS-STAE/oidc1-en.html)
+requirements. latest doc https://openid.net/specs/openid-igov-oauth2-1_0.html
 
 Refer to [OIDC](http://openid.net/specs/openid-connect-core-1_0.html) for complete details of the OpenID Connect protocol.
 
