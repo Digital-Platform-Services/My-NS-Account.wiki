@@ -33,5 +33,7 @@ SAML encryption can be applied to two parts of a SAML message: the assertion and
 To encrypt the assertion, the RP uses the IdP's public key to encrypt the data, and the IdP uses its private key to decrypt it. To encrypt the entire message, the IdP uses the SP's public key to encrypt the data, and the SP uses its private key to decrypt it.
 
 
+## Certificates Issuer for RPs
+Supports both Internal and Trusted Issuers
 
-
+Note: When registering RP with non-internal certs, cross-sign those RP metadata certs using internal certs and update the new RP metadata on IDP portal. This has no changes on the RP side, as the same private key and public key will work on the RP side. 
