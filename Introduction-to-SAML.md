@@ -34,6 +34,7 @@ To encrypt the assertion, the RP uses the IdP's public key to encrypt the data, 
 
 
 ## Certificates Issuer for RPs
-Supports both Internal and Trusted Issuers
+For security reasons, we allow only certificates that are issued internally.
 
+Supports both Internal and Trusted Issuers
 Note: When registering RP with non-internal certs, cross-sign those RP metadata certs using internal certs and update the new RP metadata on IDP portal. This has no changes on the RP side, as the same private key and public key will work on the RP side. 
