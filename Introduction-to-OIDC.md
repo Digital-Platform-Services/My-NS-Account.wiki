@@ -25,5 +25,6 @@ Source|URL
 [iGov.OIDC latest]|Aug 2023 https://openid.net/specs/openid-igov-openid-connect-1_0-04.html
 [iGov.OAuth2]|[https://openid.net/specs/openid-igov-oauth2-1_0-02.html#rfc.section.3.1.7](https://openid.net/specs/openid-igov-oauth2-1_0-02.html#rfc.section.3.1.7)
 [iGov.OAuth2] latest|Aug 2023 https://openid.net/specs/openid-igov-oauth2-1_0.html
-[CATS 3.0] OpenID Connect 1.0 Deployment Profile|[https://canada-ca.github.io/CATS-STAE/oidc1-en.html]|latest Feb 2024 https://canada-ca.github.io/CATS-STAE/oidc1-en.pdf(https://canada-ca.github.io/CATS-STAE/oidc1-en.html)
+[CATS 3.0] OpenID Connect 1.0 Deployment Profile|[https://canada-ca.github.io/CATS-STAE/oidc1-en.html]|(https://canada-ca.github.io/CATS-STAE/oidc1-en.html)
+[]
 [RFC7523] JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants.|[https://tools.ietf.org/html/rfc7523](https://tools.ietf.org/html/rfc7523)
