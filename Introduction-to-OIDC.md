@@ -28,3 +28,4 @@ Source|URL
 [CATS 3.0] OpenID Connect 1.0 Deployment Profile|https://canada-ca.github.io/CATS-STAE/oidc1-en.html|(https://canada-ca.github.io/CATS-STAE/oidc1-en.html)
 [CATS 3.0] Latest doc 2024 Feb| https://canada-ca.github.io/CATS-STAE/oidc1-en.pdf
 [RFC7523] JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants.|[https://tools.ietf.org/html/rfc7523](https://tools.ietf.org/html/rfc7523)
+[OIDC Confidential Client Auth Request ]|https://www.rfc-editor.org/rfc/rfc9101.html
