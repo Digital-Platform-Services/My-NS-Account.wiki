@@ -76,3 +76,6 @@
  "default_acr_values": “urn:gc-ca:cyber-auth:assurance:loa2”
 }
 ```
+
+
+Latest Link https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/docs/My%20NS%20Account%20OIDC%20Integration%20Guide_v1.4.pdf
