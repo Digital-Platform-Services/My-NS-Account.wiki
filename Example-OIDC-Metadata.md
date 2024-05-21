@@ -78,4 +78,4 @@
 ```
 
 
-Latest Link https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/docs/My%20NS%20Account%20OIDC%20Integration%20Guide_v1.4.pdf
+Latest Link https://github.com/Digital-Platform-Services/My-NS-Account/wiki/OIDC-Metadata-Specifications
