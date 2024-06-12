@@ -29,6 +29,8 @@ defined in [OIDC](http://openid.net/specs/openid-connect-core-1_0.html) section 
 client_assertion_type of **urn:ietf:params:oauth:client-assertion-type:jwt-bearer** and
 include a **signed JWT** for client authentication, as specified in [RFC7523](https://tools.ietf.org/html/rfc7523).
 
+Note: RP should host  jwks_uri which includes public key from RP side needs to reachable to IDP 
+
 
 ## Public Client Authorization Code Flow
 Public clients must perform **Proof of Key Code Exchange (PKCE)** with an **S256
