@@ -58,3 +58,4 @@ Extensions > ChangeNotifyService | SOAP
 
 
 [Cyber Authentication Technology Solutions (CATS 2.0)](https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final_r8_2_en.pdf)
+docs/CATS_V2_0_Deployment_Profile_Final_r8_2_en.pdf
