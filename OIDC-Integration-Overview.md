@@ -29,10 +29,10 @@ defined in [OIDC](http://openid.net/specs/openid-connect-core-1_0.html) section 
 client_assertion_type of **urn:ietf:params:oauth:client-assertion-type:jwt-bearer** and
 include a **signed JWT** for client authentication, as specified in [RFC7523](https://tools.ietf.org/html/rfc7523).
 
-Note: 
-Confidential Client
-1.RP should host  jwks_uri which includes public key from RP side needs to reachable to IDP.
-2.Encryption is Optional and only applicable for Auth Request and Not for Token request and needs to be updated on jwks.
+**Note: **
+**Confidential Client**
+1. 1.RP should host  jwks_uri which includes public key from RP side needs to reachable to IDP.
+1. 2.Encryption is Optional and only applicable for Auth Request and Not for Token request and needs to be updated on jwks.
 
 
 ## Public Client Authorization Code Flow
