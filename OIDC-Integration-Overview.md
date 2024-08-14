@@ -31,7 +31,7 @@ include a **signed JWT** for client authentication, as specified in [RFC7523](ht
 
 **Note: **
 **Confidential Client**
-1. RP should host  jwks_uri which includes public key from RP side needs to reachable to IDP.
+1. RP should host  jwks_uri which includes public key from RP side and this needs to be reachable to IDP.
 1. Signing is MUST.
 1. Encryption is Optional also only applicable for Auth Request and Not for Token request and needs to be updated on RP metadata.
 
