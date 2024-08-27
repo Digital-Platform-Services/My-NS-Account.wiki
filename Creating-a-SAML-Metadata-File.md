@@ -60,6 +60,9 @@ Extensions > ChangeNotifyService | SOAP
 4.Single Logout Request 
 * HTTP Redirect and HTTP SOAP Binding only.
 * Sign and  Encrypt NameID assertion
+The <saml:NameID> element SHOULD be encrypted via
+the <saml:EncryptedID> element
+
 
 
 [Cyber Authentication Technology Solutions (CATS 2.0)](https://canada-ca.github.io/CATS-STAE/archive/CATS_V2_0_Deployment_Profile_Final_r8_2_en.pdf)
