@@ -1,4 +1,4 @@
-[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
+````[**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
 ### About Single Sign-on and Metadata
 
@@ -69,5 +69,6 @@ the <saml:EncryptedID> element
 
 
 [docs/CATS_V2_0_Deployment_Profile_Final_r8_2_en.pdf](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/docs/CATS_V2_0_Deployment_Profile_Final_r8_2_en.pdf)
-Latest
+``
+`Latest`
 https://canada-ca.github.io/CATS-STAE/archive/CATS_IAS_V2_0_Deployment_Profile_Final_r8_4_en.pdf
