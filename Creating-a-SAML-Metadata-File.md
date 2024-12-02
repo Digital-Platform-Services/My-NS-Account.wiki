@@ -60,8 +60,7 @@ Extensions > ChangeNotifyService | SOAP
 4.Single Logout Request 
 * HTTP Redirect and HTTP SOAP Binding only.
 * Sign and  Encrypt NameID assertion
-The <saml:NameID> element SHOULD be encrypted via
-the <saml:EncryptedID> element
+* The <saml:NameID> element SHOULD be encrypted via the <saml:EncryptedID> element
 
 
 
