@@ -30,7 +30,7 @@ My NS Account is based on the core concept of separating Identity and Credential
 * Relying Parties to have a more consistent integration interface regardless of the underlying credential used by the Individual. 
 
 ## 2-Step Verification
-2-Step verification also known as Multi-Factor Authentication (MFA) adds an extra layer of security to a user’s account by leveraging a combination of two different factors: 
+2-Step verification, also known as Multi-Factor Authentication (MFA) adds an extra layer of security to a user’s account by leveraging a combination of two different factors: 
 
 * something they know, such as a password 
 * something they have, such as a phone  
@@ -49,7 +49,7 @@ There is no additional setup or configuration required to enable 2SV. It will be
 * Improved Account Integrity
 
 When registering for 2SV, users will be prompted to choose both a primary and a recovery method. Three options are available for the primary method: Text Message (SMS), Voice Call, or Authenticator App. 
-For screenshots of what 2SV looks like from a user perspective, see [link to user guide]. Click this link for How-To videos
+To see what 2SV looks like from a user's perspective, click the links below.
 * [Step-by-Step Guide](https://mynsid.novascotia.ca/2SV_User_Guide_%2B_FAQ.pdf)
 * [Tutorial Video (web version)](https://vimeo.com/1071790378/d28c145827?share=copy)
 * [Tutorial Video (mobile version)](https://vimeo.com/1071790944/4e579a34d7?share=copy)
