@@ -29,30 +29,6 @@ My NS Account is based on the core concept of separating Identity and Credential
 * The ability for the solution to provide flexibility for future and independent uses for credential and identity; and 
 * Relying Parties to have a more consistent integration interface regardless of the underlying credential used by the Individual. 
 
-## 2-Step Verification
-2-Step verification, also known as Multi-Factor Authentication (MFA) adds an extra layer of security to a user’s account by leveraging a combination of two different factors: 
-
-* something they know, such as a password 
-* something they have, such as a phone  
-
-2SV is aimed at improving the security of user accounts to protect users’ information and prevents privacy and security breaches.
-With 2SV, users will be asked to provide their 2-step verification upon each login. Once users enter their valid My NS Account Username and Password, the system will prompt them for their 2-step verification code to complete the authentication process.
-There is no additional setup or configuration required to enable 2SV. It will be on by default in Production integrations, and you can choose to have it on or off in non-production integrations. However, for UAT, we recommend you have 2SV enabled.
-
-###  Benefits of 2SV
-* Enhanced Security
-* Reduced Risk of Data Breaches
-* Protection Against Phishing Attacks
-* Increased User Trust
-* Flexibility
-* Mitigation of Credential Theft
-* Improved Account Integrity
-
-When registering for 2SV, users will be prompted to choose both a primary and a recovery method. Three options are available for the primary method: Text Message (SMS), Voice Call, or Authenticator App. 
-To see what 2SV looks like from a user's perspective, click the links below.
-* [Step-by-Step Guide](https://mynsid.novascotia.ca/2SV_User_Guide_%2B_FAQ.pdf)
-* [Tutorial Video (web version)](https://vimeo.com/1071790378/d28c145827?share=copy)
-* [Tutorial Video (mobile version)](https://vimeo.com/1071790944/4e579a34d7?share=copy)
 
 ## Who uses My NS Account?
 The system is currently being used by over 100,000 users (citizen, non-citizen and Nova Scotia provincial employees) who require access to online government services. 
@@ -107,6 +83,31 @@ As part of the managed service, My NS Account provides:
 * Monday to Friday to provide end user support
 * online self-serve options
 * group membership management
+
+## 2-Step Verification
+2-Step verification, also known as Multi-Factor Authentication (MFA) adds an extra layer of security to a user’s account by leveraging a combination of two different factors: 
+
+* something they know, such as a password 
+* something they have, such as a phone  
+
+2SV is aimed at improving the security of user accounts to protect users’ information and prevents privacy and security breaches.
+With 2SV, users will be asked to provide their 2-step verification upon each login. Once users enter their valid My NS Account Username and Password, the system will prompt them for their 2-step verification code to complete the authentication process.
+There is no additional setup or configuration required to enable 2SV. It will be on by default in Production integrations, and you can choose to have it on or off in non-production integrations. However, for UAT, we recommend you have 2SV enabled.
+
+###  Benefits of 2SV
+* Enhanced Security
+* Reduced Risk of Data Breaches
+* Protection Against Phishing Attacks
+* Increased User Trust
+* Flexibility
+* Mitigation of Credential Theft
+* Improved Account Integrity
+
+When registering for 2SV, users will be prompted to choose both a primary and a recovery method. Three options are available for the primary method: Text Message (SMS), Voice Call, or Authenticator App. 
+To see what 2SV looks like from a user's perspective, click the links below.
+* [Step-by-Step Guide](https://mynsid.novascotia.ca/2SV_User_Guide_%2B_FAQ.pdf)
+* [Tutorial Video (web version)](https://vimeo.com/1071790378/d28c145827?share=copy)
+* [Tutorial Video (mobile version)](https://vimeo.com/1071790944/4e579a34d7?share=copy)
 
 ##	High Level  Overview
 
