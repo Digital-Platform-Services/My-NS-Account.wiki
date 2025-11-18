@@ -49,15 +49,15 @@ Individuals can create a My NS Account username and password to login, while Nov
 ## What features can a My NS Account provide Department Applications?
 In addition to the core authentication and identity management features, My NS Account has several configurable features that Department Applications (further defined as Relying Parties) can choose from. These features include:
 
-* role-based access controls;
-    - In terms of User Group Management, we use  2Keys Identity Manager (IDM) for group invitation functionality (course-grained authorizations) . 
+* Role-based access controls
+    - In terms of User Group Management, we use 2Keys Identity Manager (IDM) for group invitation functionality (course-grained authorizations) 
     - IDM has 3 tiers of users:
-        1. Operational admin ( Identity Platform team)
-        1. The group admin (RP administrators)
-        1. The group users (citizens/ employees).
-    - Platform team can create groups for RPs and assign that group to administrator of that application or RP side so that RP Administrators can invite users via email and provides an Authorization code to the user to complete the invitation and join a Group
+        1. Operational admins (Identity Platform team)
+        1. Group admins (RP administrators)
+        1. Group users (citizens/ employees).
+    - The Platform team can create groups for RPs and assign them to RP Administrators, who in turn can use the IDM to invite users. The Identity Manager sends the invited users an email and provides an authorization code to the admin. Users can accept the invitation by following the email link and entering the authorization code.
 * Relying Party (RP) affiliations and;
-* authentication source control (citizen and/or employee)
+* Authentication source control (citizen and/or employee)
 
 ## What changes need to be made in order to integrate with My NS Account?
 Relying Parties will need to implement minor front-end changes to their application to allow users to login and logout of My NS Account, as well as to access their profile. With respect to required back end changes, RPs will need to ensure their application is either SAML 2.0 or OIDC compliant, i.e. they must have the ability to send, receive and process SAML or OIDC requests/responses. See our [RFP Requirements documentation](https://github.com/Digital-Platform-Services/My-NS-Account/blob/master/RFP%20Documentation/Identity-RFP-Requirements_May-2025.pdf).
