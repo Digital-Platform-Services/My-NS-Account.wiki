@@ -50,6 +50,10 @@ Individuals can create a My NS Account username and password to login, while Nov
 In addition to the core authentication and identity management features, My NS Account has several configurable features that Department Applications (further defined as Relying Parties) can choose from. These features include:
 
 * role-based access controls;
+    - In terms of User Group Management, we use  2Keys Identity Manager (IDM) for group invitation functionality (course-grained authorizations) . 
+    - IDM has 3 tiers of users:
+        - Operational admin ( Identity Platform team), The group admin (RP administrators), The group users (citizens/ employees).
+    - Platform team can create groups for RPs and assign that group to administrator of that application or RP side so that RP Administrators can invite users via email and provides an Authorization code to the user to complete the invitation and join a Group
 * Relying Party (RP) affiliations and;
 * authentication source control (citizen and/or employee)
 
