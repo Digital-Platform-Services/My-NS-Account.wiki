@@ -41,25 +41,6 @@
 "sector_identifier_uri": "https://clientdomain.ca/sampleRPName/"
 }
 ```
-## Minimal Public Client Metadata
-
-```
-{
- "post_logout_redirect_uris": [
-  "https://clientdomain.ca/sampleRPName"
- ],
- "application_type": "native",
- "initiate_login_uri": "https://clientdomain.ca/sampleRPName/login/request/default",
- "redirect_uris": [
-  "https://clientdomain.ca/sampleRPName/login/response"
- ],
- "client_name": "OIDC RPSim",
- "client_id": "https://clientdomain.ca/sampleRPName",
- "token_endpoint_auth_method": "none",
- "sector_identifier_uri": "https://clientdomain.ca/sampleRPName/"
-}
-```
-
 ## Verbose Confidential Client Metadata
 
 ```
@@ -95,6 +76,26 @@
  "default_acr_values": “urn:gc-ca:cyber-auth:assurance:loa2”
 }
 ```
+## Minimal Public Client Metadata
+
+```
+{
+ "post_logout_redirect_uris": [
+  "https://clientdomain.ca/sampleRPName"
+ ],
+ "application_type": "native",
+ "initiate_login_uri": "https://clientdomain.ca/sampleRPName/login/request/default",
+ "redirect_uris": [
+  "https://clientdomain.ca/sampleRPName/login/response"
+ ],
+ "client_name": "OIDC RPSim",
+ "client_id": "https://clientdomain.ca/sampleRPName",
+ "token_endpoint_auth_method": "none",
+ "sector_identifier_uri": "https://clientdomain.ca/sampleRPName/"
+}
+```
+
+
 
 
 Latest Link https://github.com/Digital-Platform-Services/My-NS-Account/wiki/OIDC-Metadata-Specifications
