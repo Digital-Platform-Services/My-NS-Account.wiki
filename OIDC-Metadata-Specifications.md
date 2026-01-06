@@ -17,7 +17,7 @@ requirement, and value restrictions for full Confidential Clients.
 |8|client_uri|URL|Unsupported|
 |9|policy_uri|URL|Unsupported|
 |10|tos_uri|URL|Unsupported|
-|11|jwks_uri|URL|Optional|Required if jwks (ID #12) not provided|
+|11|jwks_uri|URL|Optional|Required if private_key_jwt is the client authentication method
 |12|jwks|JSON JWK|Unsupported|
 |13|sector_identifier_uri|URL|Optional|Defaulted to client_ID if not provided|
 |14|subject_type|Char. String|Optional|If given, must be pairwise|
