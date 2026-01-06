@@ -18,7 +18,7 @@ requirement, and value restrictions for full Confidential Clients.
 |9|policy_uri|URL|Unsupported|
 |10|tos_uri|URL|Unsupported|
 |11|jwks_uri|URL|Optional|Required if jwks (ID #12) not provided|
-|12|jwks|JSON JWK|Optional|Required if jwks_uri (ID #11) not provided|
+|12|jwks|JSON JWK|Unsupported|
 |13|sector_identifier_uri|URL|Optional|Defaulted to client_ID if not provided|
 |14|subject_type|Char. String|Optional|If given, must be pairwise|
 |15|id_token_signed_response_alg|Char. String|Optional|If given, must be one of:<br />RS256 (_default_),<br />RS384,<br />RS512|
