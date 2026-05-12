@@ -28,6 +28,4 @@ The metadata integration process is usually completed within 3 business days. On
 
 ### Production integrations
 
-Prior to launching your production service, complete the [Login Support Helpdesk Form](https://github.com/Digital-Platform-Services/Nova-Scotia-Login-System/raw/master/Forms/NSiD%20-%20Login%20Support%20Help%20Desk%20Forms_APPNAME.xlsx) and send to: NSIdentity@NovaScotia.ca. 
-
-See [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-the-Helpdesk-Form) for more information.
+Prior to launching your production service, complete the Login Support Helpdesk Form and send to: NSIdentity@NovaScotia.ca. See [Completing the Helpdesk Form](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/Completing-the-Helpdesk-Form) for more information.
