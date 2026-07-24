@@ -22,25 +22,6 @@
  "sector_identifier_uri": "https://clientdomain.ca/sampleRPName/"
 }
 ```
-## Minimal Confidential Client Metadata(client secret based)
-
-```
-{
- "post_logout_redirect_uris": [
-  "https://clientdomain.ca/sampleRPName"
-],
-"application_type": "web",
-"initiate_login_uri": "https://clientdomain.ca/sampleRPName/login/request/default",
-"redirect_uris": [
-  "https://clientdomain.ca/sampleRPName/login/response"
-],
-"backchannel_logout_uri": "https://clientdomain.ca/sampleRPName/logout/init",
-"client_name": "OIDC RPSim",
-"client_id": "https://clientdomain.ca/sampleRPName",
-"token_endpoint_auth_method": "client_secret_basic",
-"sector_identifier_uri": "https://clientdomain.ca/sampleRPName/"
-}
-```
 ## Verbose Confidential Client Metadata
 
 ```
