@@ -4,7 +4,7 @@
 
 **`ID`** - This globally unique identifier (GUID) must be a unique value, which cannot start with a number. Adding an underscore character to the beginning will ensure the metadata passes validation. GUIDs can be generated using an online tool, such as: [Online GUID / UUID Generator](https://www.guidgenerator.com/online-guid-generator.aspx).
 
-**`entityID`** - each metadata must contain a unique _entityID_. It is recommended to include terms that name your app and environment. For example: _ca.yourAppName.dev_ - including protocols  such as "https" etc. are not required.
+**`entityID`** - each metadata must contain a unique _entityID_. It is recommended to include terms that name your app and environment. For example: _ca.yourAppName.dev_ - including protocols  such as "https" etc. are not required. You will use the same value as the Issuer in your authentication requests.
 
 **`validUntil`** - the metadata must contain a _validUntil_ expiry date. It is recommend to align the metadata expiry date to the expiry date of the certificates used to sign and encrypt (this will simplify renewal of certificates and metadata, as both will expire at the same time).
 
