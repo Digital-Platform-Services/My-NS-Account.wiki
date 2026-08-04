@@ -62,4 +62,4 @@ Extensions > ChangeNotifyService | SOAP
 * Sign and  Encrypt NameID assertion
 * The <saml:NameID> element SHOULD be encrypted via the <saml:EncryptedID> element
 
-**[CATS - Cyber Authentication Technology Solutions Interface Architecture and Specification Version 2.0: Deployment Profile](https://canada-ca.github.io/CATS-STAE/archive/CATS_IAS_V2_0_Deployment_Profile_Final_r8_4_en.pdf)**
+See [CATS 2](https://canada-ca.github.io/CATS-STAE/archive/CATS_IAS_V2_0_Deployment_Profile_Final_r8_4_en.pdf): (Cyber Authentication Technology Solutions Interface Architecture and Specification Version 2.0: Deployment Profile)
