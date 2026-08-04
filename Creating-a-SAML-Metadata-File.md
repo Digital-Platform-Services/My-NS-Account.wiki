@@ -26,7 +26,7 @@ To complete the integration with My NS Account, you provide us with XML data abo
  
 ### Minimum metadata requirements
 No matter how you go about generating your metadata file, there are a few minimum requirements:
-1. A unique EntityID
+1. A unique EntityID (which you will use as the Issuer on your authentication requests)
 
 2. The Signature shall use:
    + xml-enc-c14n canonicalization
