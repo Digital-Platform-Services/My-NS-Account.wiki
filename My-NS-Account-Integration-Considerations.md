@@ -1,8 +1,6 @@
 [**`Home`**](https://github.com/Digital-Platform-Services/My-NS-Account/wiki)
 
-# My NS Account Integration Considerations
-
-## General Considerations
+# General Considerations
 
 + My NS Account is a free service to all Province of Nova Scotia services. As part of the My NS Account service, there is periodic maintenance of shared cryptographic tokens which require update on a 3-year cycle. These cryptographic tokens are provided free of charge as part of the My NS Account service and are required to be updated in your application. 
 
@@ -14,17 +12,17 @@
 
 + My NS Account is available in both English and French languages. Provide the name of your application and a short, one (1) line description of it in both French and English. This will allow users of both languages to identify your application in My NS Account .
 
-## New User Provisioning
+# New User Provisioning
 
 + My NS Account provides authentication and to some extent authorization based on authentication source. If there are authorization restrictions required by your application that can not be handled by limiting the authentication source in My NS Account or by leveraging the My NS Account group functionality, your application is responsible for providing its own access control. 
 
 + Unless your business need requires, most My NS Account authentications should be supported by just in time provisioning of new users in your application. This means that after authenticating into My NS Account and attempting to access your application for the first time, your application should handle access requests. This may take the form of a user record that either has direct access to your application or that requires administrative approval from one of your administrators before the user accesses your application. Your application is responsible for delegating and managing it’s own role based access control mechanisms but may leverage attributes supplied by My NS Account. 
 
-## Integration into a Net-New System
+# Integration into a Net-New System
 
 It’s always easier to start with a fresh and new application. Be sure to allow for the storage of the RPID from My NS Account in your user record and treat it as the identifying factor for any user authenticated through My NS Account. 
 
-## Integration into a Pre-Existing System
+# Integration into a Pre-Existing System
 
 Identity resolution is a key element. 
 
@@ -36,7 +34,7 @@ You will need a way to map a user from My NS Account to an already existing user
 
 + **Secondary Attribute Mapping** – if your application is the system of record for some shared information that is not publicly available like a certificate number or account number, you may ask the user for this secondary information to identify the previously used user record in your application and attach the RPID to that record. The key here is that this secondary piece of information should not easily be able to be discovered by outside sources using social media or an educated guess. Attributes like date of birth or street address, which are widely available, are poor selections. 
 
-## User Attribute Update
+# User Attribute Update
 
 + At any time, a user may update one of various user attributes (**[see Attributes List](https://github.com/Digital-Platform-Services/My-NS-Account/wiki/SAML-Attributes)**) in My NS Account. Depending on your application, this may have various down stream effects that you want to consider. 
 
@@ -44,7 +42,7 @@ You will need a way to map a user from My NS Account to an already existing user
 
 + If you are a SAML user and your application supports this functionality, you can expect an update via a SAML change notify message (ChangeNotifyService) informing your application of changes to a particular user record identified by RPID. There may be a business imperative to keep the user record in your application up to date and you should do so accordingly based on these update messages. 
 
-## User Revocation / Termination of Service 
+# User Revocation / Termination of Service 
 
 At any time, a user of My NS Account may either (1) sever their relationship with your application or (2) delete their profile entirely. 
 
