@@ -20,7 +20,7 @@
  "token_endpoint_auth_method": "private_key_jwt",
  "token_endpoint_auth_signing_alg": "RS256",
  "sector_identifier_uri": "https://clientdomain.ca/sampleRPName/",
- "request_object_signing_alg": "RS256",
+ "request_object_signing_alg": "RS256"
 }
 ```
 ## Verbose Confidential Client Metadata
